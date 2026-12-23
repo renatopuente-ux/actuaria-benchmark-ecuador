@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Búsqueda y demanda a nivel nacional</title>
+<link rel="icon" type="image/png" href="https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a9883c0a48926ccd2c2e1f4_Light.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&family=Prompt:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+<style>
+@font-face{font-family:"Lemon Milk Pro";src:url("https://webflow-files-prod.global.ssl.fastly.net/6967c96e0fba2ea4f94d3c69/fonts/6aeba20ae9d18b17fe9e2840-lemon-milk-pro-400.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Lemon Milk Pro";src:url("https://webflow-files-prod.global.ssl.fastly.net/6967c96e0fba2ea4f94d3c69/fonts/6aeba20a563b6dd8d197f85f-lemon-milk-pro-700.woff2") format("woff2");font-weight:700;font-display:swap}
+:root{--f-display:"Lemon Milk Pro",Tahoma,sans-serif;--f-sub:Nunito,system-ui,sans-serif;--f-body:Prompt,system-ui,sans-serif;
+--navy:#151f47;--indigo:#4c64d9;--blue:#3061aa;--orange:#df5e2d;--orange-text:#a8431c;--orange-soft:#ffbba1;--bg:#f3f6fc;--box:#e8ecf4;--page:#e6eaf2;
+--ink-2:rgba(21,31,71,.78);--ink-3:rgba(21,31,71,.58);--line:rgba(21,31,71,.1);
+--ok:#1b5e20;--ok-bg:rgba(76,175,80,.16);--warn:#663c00;--warn-bg:rgba(255,179,0,.2);--bad:#5f2120;--bad-bg:rgba(229,57,53,.13);--info:#2f5fcc;--info-bg:rgba(76,100,217,.13);
+--neu:10px 10px 26px rgba(15,23,42,.08),-10px -10px 24px rgba(255,255,255,.9);--neu-sm:4px 4px 10px rgba(15,23,42,.07),-4px -4px 10px rgba(255,255,255,.9)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--page);color:var(--navy);font:400 15.5px/1.7 var(--f-body);-webkit-font-smoothing:antialiased}
+a{color:var(--blue);text-underline-offset:3px}a:hover{color:var(--indigo)}
+a[target=_blank]::after{content:"\f35d";font-family:"Font Awesome 6 Free";font-weight:900;font-size:.7em;margin-left:.35em;opacity:.7}
+code{font-family:ui-monospace,Consolas,monospace;font-size:.84em;background:rgba(21,31,71,.06);border-radius:6px;padding:.1em .4em;overflow-wrap:anywhere}
+h1,h2,h3,h4{margin:0;color:var(--navy);line-height:1.2;font-family:var(--f-sub)}
+p{margin:0 0 12px}ul,ol{margin:0 0 12px;padding-left:22px}li{margin-bottom:6px}strong{font-weight:600}
+/* cover */
+.cover{position:relative;overflow:hidden;background:var(--bg)}
+.cover_bg{position:absolute;inset:0;background:url("https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a831672361773e17ee3358b_background.png") center/620px;opacity:.5}
+.cover_glow{position:absolute;inset:0;background:radial-gradient(900px 520px at 90% -10%,rgba(76,100,217,.18),transparent 60%),radial-gradient(700px 420px at -5% 105%,rgba(223,94,45,.14),transparent 60%)}
+.cover_in{position:relative;max-width:1240px;margin:0 auto;padding:30px 28px 56px}
+.cover_top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:46px}
+.cover_logo{height:36px;width:auto;display:block}
+.pill{display:inline-flex;align-items:center;gap:9px;padding:10px 18px;border-radius:999px;background:var(--navy);color:#fff;font:800 14px var(--f-sub);text-decoration:none;box-shadow:var(--neu-sm)}
+.pill:hover{background:var(--indigo);color:#fff}.pill.alt{background:var(--bg);color:var(--navy)}.pill.alt:hover{background:var(--box);color:var(--navy)}
+.pill::after{display:none!important}
+.cover_grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center}
+.eyebrow{display:flex;align-items:center;gap:14px;font:900 11px var(--f-sub);letter-spacing:.22em;text-transform:uppercase;color:var(--orange-text);margin:0 0 12px}
+.eyebrow::before{content:"";width:36px;height:2px;background:var(--orange)}
+.cover h1{font:700 clamp(32px,4.6vw,56px)/1.08 var(--f-display);letter-spacing:-.5px;margin:0 0 18px}
+.cover h1 span{color:var(--orange)}
+.cover_lead{font-size:18px;color:var(--ink-2);max-width:620px;margin:0 0 26px}
+.cover_cta{display:flex;flex-wrap:wrap;gap:12px}
+.video{background:var(--box);border-radius:24px;box-shadow:var(--neu);padding:12px}
+.video video{display:block;width:100%;border-radius:16px;background:var(--navy);aspect-ratio:16/9}
+.video figcaption{display:flex;align-items:center;gap:10px;padding:12px 6px 2px;font:700 13.5px var(--f-sub);color:var(--ink-2)}
+.video figcaption i{color:var(--orange)}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:40px}
+.kpi{position:relative;background:var(--box);border-radius:18px;padding:18px 18px 16px;box-shadow:var(--neu-sm)}
+.kpi>i{position:absolute;top:16px;right:16px;color:rgba(223,94,45,.6);font-size:17px}
+.kpi b{display:block;font:700 34px/1.05 var(--f-display);color:var(--navy)}
+.kpi span{display:block;margin-top:6px;font-size:13.5px;color:var(--ink-2);line-height:1.4}
+/* layout */
+.layout{max-width:1320px;margin:0 auto;padding:34px 24px 40px;display:grid;grid-template-columns:240px minmax(0,1fr);gap:34px;align-items:start}
+.layout.solo{grid-template-columns:minmax(0,1fr)}
+main{min-width:0;overflow-wrap:anywhere}
+.toc{position:sticky;top:18px;max-height:calc(100vh - 36px);overflow:auto;padding:18px 12px;background:var(--bg);border-radius:18px;box-shadow:var(--neu-sm)}
+.toc_title{font:900 11px var(--f-sub);letter-spacing:.2em;text-transform:uppercase;color:var(--ink-3);margin:0 8px 10px}
+.toc ol{list-style:none;margin:0;padding:0;counter-reset:toc}.toc li{margin:0;counter-increment:toc}
+.toc a{display:flex;gap:10px;align-items:baseline;padding:6px 8px;border-radius:10px;font:700 13.5px var(--f-sub);color:var(--ink-2);text-decoration:none}
+.toc a::before{content:counter(toc,decimal-leading-zero);font-size:11px;font-weight:900;color:var(--ink-3);min-width:18px}
+.toc a:hover{background:var(--box);color:var(--navy)}.toc a.on{background:var(--navy);color:#fff}.toc a.on::before{color:var(--orange-soft)}
+/* sheets */
+.sec{background:var(--bg);border-radius:22px;box-shadow:var(--neu);padding:24px 44px 30px;margin-bottom:28px}
+.sheet_head{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-bottom:14px;margin-bottom:26px;border-bottom:1px solid var(--line)}
+.sheet_head img{height:22px;width:auto;display:block}
+.sheet_head span{font:900 11px var(--f-sub);letter-spacing:.22em;text-transform:uppercase;color:var(--ink-3)}
+.sec h2{display:flex;align-items:center;gap:16px;font:700 30px/1.15 var(--f-display);letter-spacing:-.5px;margin:0 0 20px}
+.h2_ico,.foda_ico{flex:none;width:48px;height:48px;border-radius:50%;display:inline-grid;place-items:center;background:rgba(223,94,45,.12);color:var(--orange);font-size:20px}
+.sec h3{display:flex;align-items:center;gap:12px;font:800 20px/1.25 var(--f-sub);margin:30px 0 10px}
+.sec h3::before{content:"\f111";font-family:"Font Awesome 6 Free";font-weight:900;font-size:9px;color:var(--orange)}
+#cada-competidor-en-detalle h3::before,#competencia-por-zona h3::before{content:"\f1ad";font-size:15px;width:34px;height:34px;border-radius:50%;display:inline-grid;place-items:center;background:rgba(223,94,45,.12)}
+.sec h4{font:800 16px var(--f-sub);color:var(--blue);margin:20px 0 6px}
+.sec>p,.sec>ul,.sec>ol{color:var(--ink-2)}
+.sec_resumen>ol{counter-reset:r;list-style:none;padding:0;display:grid;gap:12px}
+.sec_resumen>ol>li{counter-increment:r;position:relative;background:var(--box);border-radius:16px;box-shadow:var(--neu-sm);padding:16px 18px 14px 64px;margin:0}
+.sec_resumen>ol>li::before{content:counter(r);position:absolute;left:16px;top:14px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:var(--orange-soft);font:900 15px var(--f-sub)}
+hr{border:0;border-top:1px solid var(--line);margin:26px 0}
+blockquote{margin:14px 0;padding:6px 16px;border-left:4px solid var(--orange);background:rgba(223,94,45,.08);border-radius:0 12px 12px 0}
+.tabla{overflow-x:auto;margin:16px 0;border-radius:16px;background:var(--box);box-shadow:var(--neu-sm)}
+table{border-collapse:collapse;width:100%;font-size:13.8px;min-width:600px}
+th{background:var(--navy);color:#fff;text-align:left;padding:11px 14px;font:800 12.5px var(--f-sub);letter-spacing:.04em}
+td{padding:10px 14px;border-top:1px solid var(--line);vertical-align:top;color:var(--ink-2)}td:first-child{color:var(--navy);font-weight:600}
+tr:nth-child(even) td{background:rgba(255,255,255,.45)}
+.tag{display:inline-flex;align-items:center;gap:6px;font:800 11.5px var(--f-sub);letter-spacing:.03em;padding:2px 10px;border-radius:999px;margin:0 2px;vertical-align:middle;white-space:nowrap}
+.tag i{font-size:11px}.tag_rest{color:var(--ink-3);font-size:.82em;margin-left:2px}
+.tag-ok{background:var(--ok-bg);color:var(--ok)}.tag-warn{background:var(--warn-bg);color:var(--warn)}.tag-bad{background:var(--bad-bg);color:var(--bad)}.tag-info{background:var(--info-bg);color:var(--info)}
+.foda{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:10px 0 6px}
+.foda_card{position:relative;background:var(--box);border-radius:18px;box-shadow:var(--neu-sm);padding:20px 22px 12px;border-top:4px solid var(--orange)}
+.foda_card h3{margin-top:0;font-family:var(--f-display);font-weight:700;font-size:19px}.foda_card h3::before{display:none}
+.foda_card .foda_ico{position:absolute;right:16px;top:14px;width:42px;height:42px;font-size:17px}
+.foda_card ul{padding-left:20px;color:var(--ink-2);font-size:14.5px}
+.foda_f{border-color:#2e7d32}.foda_f .foda_ico{background:var(--ok-bg);color:var(--ok)}
+.foda_o{border-color:var(--indigo)}.foda_o .foda_ico{background:var(--info-bg);color:var(--info)}
+.foda_d{border-color:#ffb300}.foda_d .foda_ico{background:var(--warn-bg);color:var(--warn)}
+.foda_a{border-color:#e53935}.foda_a .foda_ico{background:var(--bad-bg);color:var(--bad)}
+.foot{max-width:1320px;margin:0 auto;padding:0 24px 50px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;color:var(--ink-3);font-size:13px}
+.foot b{font:900 13px var(--f-sub);color:var(--orange-text)}
+.dhead{background:var(--bg);box-shadow:var(--neu-sm)}.dhead .cover_in{padding:22px 28px}.dhead .cover_top{margin:0}
+@media(max-width:980px){.cover_grid{grid-template-columns:minmax(0,1fr)}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.layout{grid-template-columns:minmax(0,1fr);padding:20px 12px}.toc{position:static;max-height:none}.toc ol{display:flex;flex-wrap:wrap;gap:2px 6px}.foda{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.sec{padding:18px 18px 22px}.sec h2{font-size:22px;gap:12px}.h2_ico{width:40px;height:40px;font-size:16px}.cover_in{padding:22px 16px 40px}.cover_top{margin-bottom:30px}.pill{padding:9px 14px;font-size:13px}.sec_resumen>ol>li{padding:14px 14px 12px 56px}.kpi b{font-size:28px}}
+.dato{background:var(--bg);border-radius:22px;box-shadow:var(--neu);padding:14px 40px 34px}.dato h1{font:700 30px/1.15 var(--f-display);margin:20px 0}.dato h2{font:800 22px var(--f-sub);margin:34px 0 10px;padding-top:18px;border-top:1px solid var(--line)}@media(max-width:640px){.dato{padding:8px 16px 24px}}</style>
+</head>
+<body>
+<header class="dhead"><div class="cover_in"><div class="cover_top"><img class="cover_logo" src="https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a70bbec17f7fc765c2ea5d9_logo-actuaria.svg" alt="Actuaria Consultores"><a class="pill" href="../index.html"><i class="fa-solid fa-arrow-left"></i> Volver al informe</a></div></div></header>
+<div class="layout solo"><main><article class="dato"><h1 id="benchmark-nacional-panorama-de-busqueda-y-demanda-por-ciudad-y-provincia">Benchmark nacional: panorama de búsqueda y demanda por ciudad y provincia</h1>
+<p>Fecha: 23-dic-2026. Complementa <code>mercado-y-busqueda.md</code> (Quito). No repite lo ya cubierto allí: consultas de Quito, regulación del SRI, reforma de la jubilación patronal, ficha de las firmas de Quito.
+Solo información pública; no se contactó a nadie.</p>
+<p>Etiquetas: <strong><span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></strong> = leído en la fuente citada (PDF o página abierta por mí) o texto del resultado del buscador (se indica «resumen del buscador» cuando no abrí la fuente). <strong><span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span></strong> = deducción mía, con la cuenta o el motivo a la vista. <strong><span class="tag tag-info"><i class="fa-solid fa-circle-question"></i>no encontrado</span></strong> = lo busqué y no apareció.</p>
+<h2 id="resumen">Resumen</h2>
+<ol>
+<li>Las consultas con nombre de ciudad <strong>no discriminan</strong>: para Cuenca, Ambato, Manta/Portoviejo, Machala y Loja devuelven lo mismo que para el país (tesis, trámites del Ministerio de Trabajo, IESS, prensa) y, cuando hay firmas, son siempre las mismas cinco o seis. <strong>Ninguna firma tiene una página pensada para una de esas cinco ciudades</strong> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en esta cesta; herramienta no es Google</small>.</li>
+<li><strong>Guayaquil</strong> es la única ciudad con señales de oferta local propia: Actuaria (oficina), ABALT (oficina), ENIIF Consulting (oficina, firma nueva) y un homónimo dudoso (Actupacsa).</li>
+<li>La demanda está muy concentrada: <strong>Pichincha + Guayas = 49,0 % de las empresas activas y 62,6 % del empleo registrado</strong> <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span><small class="tag_rest">cuenta en la sección 3</small>. Aun así, <strong>632.779 empresas y 1,12 millones de plazas de empleo registrado están fuera de esas dos provincias</strong> <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span>.</li>
+<li>Hay segmentos nacionales con obligación o práctica anual que no dependen del mercado corporativo de Quito: <strong>universidades públicas</strong> (estudio de pasivos laborales actualizado cada año, citado en una resolución de julio de 2026), <strong>fondos complementarios previsionales cerrados y cesantía</strong> (estudio actuarial al menos cada dos años, norma de la Superintendencia de Bancos), <strong>municipios</strong> (jubilación patronal por ordenanza; sin norma general de estudio que haya encontrado) y <strong>cooperativas</strong> (395 cooperativas y mutualistas; sin norma específica hallada).</li>
+<li>En el canal, el competidor visible que sale de Quito es <strong>Iceberg Actuarial</strong>, que colocó una nota en El Mercurio de Cuenca y en EKOS (nov-2023). No encontré un congreso actuarial propio de AEACT, FEDESEG o ASOBANCA para 2026 con fecha confirmada.</li>
+<li>Lo que no se pudo medir: posición real en Google por ciudad, antigüedad de los trabajadores (el filtro de &gt;10 y &gt;25 años) y cuántas compañías usan NIIF completas frente a NIIF pymes.</li>
+</ol>
+<hr>
+<h2 id="metodo-y-limites">1. Método y límites</h2>
+<ul>
+<li>WebSearch es una API de búsqueda web (la ayuda de la herramienta dice «US-only»), <strong>no una página de resultados de Google con ubicación</strong>. Poner «Cuenca» en el texto de la consulta no equivale a buscar desde Cuenca. El orden que se anota es el que devolvió la herramienta, no un ranking. Anuncios pagados, mapa local y «Otras preguntas»: <span class="tag tag-info"><i class="fa-solid fa-circle-question"></i>no encontrado</span>, la herramienta no los expone.</li>
+<li>Varias consultas se repitieron excluyendo <code>edu.ec</code>, <code>gob.ec</code>, <code>iess.gob.ec</code>, <code>redalyc.org</code>, <code>dialnet</code>, LinkedIn y prensa para ver qué firmas hay detrás del ruido académico. Se indica en cada fila.</li>
+<li>Lectura de páginas: scripts de Node con <code>fetch</code> (WebFetch bloqueado). Abrí y leí: PDFs del INEC (REEM 2025), norma de la Superintendencia de Bancos (Libro II, Título IV, Cap. II), presentación de la SEPS (nov-2025), resolución del Consejo Universitario de la UTMACH (15-jul-2026), sitios de Patco, ABALT, UR Global, Logaritmo, Actuaria, el directorio AiYellow, EMIS, y notas de Primicias, El Comercio y El Mercurio. El resto se cita del resumen del buscador.</li>
+<li>Los datos provinciales del INEC están en <strong>domicilio fiscal</strong> de la empresa (nota 1 del propio PDF). Una empresa con casa matriz en Guayaquil y personal en Cuenca cuenta en Guayas. Esto sobrerrepresenta a Pichincha y Guayas <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span><small class="tag_rest">de esa nota</small>.</li>
+</ul>
+<hr>
+<h2 id="panorama-de-busqueda-por-ciudad">2. Panorama de búsqueda por ciudad</h2>
+<h3 id="2-1-tabla-ciudad-dominios-de-firmas-que-aparecen">2.1 Tabla ciudad × dominios de firmas que aparecen</h3>
+<p>«Firmas» = sitios comerciales de estudios actuariales. «Ruido» = tesis, trámites, prensa, IESS.</p>
+<div class="tabla"><table><thead><tr>
+<th>Ciudad</th>
+<th>Consultas ejecutadas</th>
+<th>Dominios de firmas que aparecen (orden de la herramienta)</th>
+<th>¿actuaria.com?</th>
+<th>Ruido dominante</th>
+</tr>
+</thead><tbody><tr>
+<td><strong>Guayaquil</strong></td>
+<td>«estudio actuarial Guayaquil»; «jubilación patronal estudio actuarial Guayaquil»; «actuario Guayaquil cotizar estudio actuarial»; consulta ampliada «consultora actuarial Guayaquil … NIC 19» con exclusión de dominios académicos</td>
+<td>En las tres primeras, <strong>ninguna firma</strong> (solo fichas de EMIS y un directorio). En la ampliada: patco.com.ec (3 páginas), actuaria.com (2 páginas), iceberg-actuarial.com (2), ecuadorpapers.org (informe de auditoría con estudio de una firma), aiyellow.com, abaltecuador.com</td>
+<td><strong>Solo en la consulta ampliada</strong> (2.ª posición). En las tres naturales: no</td>
+<td>ESPOL, PUCE, UDLA, trámite SB (oficina Guayaquil, Chimborazo 412 y Aguirre), Expreso, El Universo, tesis sobre la Terminal Terrestre de Guayaquil</td>
+</tr>
+<tr>
+<td><strong>Cuenca</strong></td>
+<td>«estudio actuarial Cuenca»; «jubilación patronal estudio actuarial Cuenca actuario»; «actuarios Cuenca Azuay consultoría … pasivos laborales empresa» (con exclusión)</td>
+<td>En las dos naturales, <strong>ninguna firma</strong>. En la tercera: logaritmoec.com (2 páginas), actuaria.com/servicios-actuaria, iceberg-actuarial.com (artículo de 2020). El resto: firmas de México (bfactuarios, gbsconsultaactuarial, ayces)</td>
+<td>Solo en la tercera (6.º lugar; Logaritmo ocupa el 1.º y el 9.º)</td>
+<td>Universidad de Cuenca (tesis y resolución 263 de Estudio de Pasivos Laborales), Universidad del Azuay, IESS</td>
+</tr>
+<tr>
+<td><strong>Quito</strong> (solo la consulta transaccional nueva)</td>
+<td>«cotizar estudio actuarial Quito jubilación patronal» (con exclusión)</td>
+<td>iceberg-actuarial.com (2), actuaria.com, logaritmoec.com (página «cuánto cuesta»), ecuadorpapers.org, patco.com.ec (3), 593dp.com, tagline-soluciones.com</td>
+<td>Sí (3.er lugar)</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>Ambato</strong></td>
+<td>«estudio actuarial Ambato jubilación patronal»; «actuario Ambato Tungurahua estudios actuariales»</td>
+<td><strong>Ninguna firma</strong> en ambas. La segunda devolvió carreras de la UBA (Argentina)</td>
+<td>No</td>
+<td>Tesis PUCE/PUCESA, UDLA, trámite del Ministerio de Trabajo (Regional 3, Ambato)</td>
+</tr>
+<tr>
+<td><strong>Manta / Portoviejo</strong></td>
+<td>«estudio actuarial Manta Portoviejo jubilación patronal»; «actuario Manabí Portoviejo Manta consultor actuarial …»</td>
+<td>En la primera, <strong>ninguna firma</strong>. En la segunda: actuaria.com (2 páginas), patco.com.ec, iceberg-actuarial.com</td>
+<td>Solo en la segunda (2.º y 5.º lugar)</td>
+<td>ULEAM, trámite del Ministerio de Trabajo (Regional 4 Portoviejo, delegación Manta), <strong>El Diario (Manta)</strong>: plan para jubilar a 40 obreros del municipio (mar-2026) y ~90 exfuncionarios con atrasos (dic-2025)</td>
+</tr>
+<tr>
+<td><strong>Machala</strong></td>
+<td>«estudio actuarial Machala jubilación patronal»; «actuario Machala El Oro Loja consultoría …»</td>
+<td>En la primera, <strong>ninguna firma</strong>. En la segunda: actuaria.com (4 páginas), iceberg-actuarial.com (2), ecuadorpapers.org, aiyellow.com, abaltecuador.com</td>
+<td>Solo en la segunda (1.º, 2.º, 3.º y 4.º)</td>
+<td>UTMACH (resolución sobre pasivos laborales), ordenanza de jubilación patronal del GAD de Machala (2012), Corte Constitucional</td>
+</tr>
+<tr>
+<td><strong>Loja</strong></td>
+<td>«estudio actuarial Loja jubilación patronal» (y la consulta conjunta con Machala, arriba)</td>
+<td><strong>Ninguna firma</strong> en la natural</td>
+<td>No (solo en la conjunta)</td>
+<td>Universidad Nacional de Loja (tesis), trámite del Ministerio de Trabajo con oficina en Loja</td>
+</tr>
+<tr>
+<td><strong>Nacional</strong></td>
+<td>«estudio actuarial Ecuador empresa servicios actuariales a nivel nacional» (con exclusión); «cuánto cuesta estudio actuarial Ecuador» (con exclusión); «mejor empresa de estudios actuariales Ecuador» (con exclusión); «calculadora jubilación patronal Ecuador»</td>
+<td>Nacional: logaritmoec.com (1.º; 3 páginas), iceberg-actuarial.com, actuaria.com, abaltecuador.com, urglobal.com, aeact.org.ec. Precio: <strong>logaritmoec.com/estudio-actuarial-en-ecuador-cuanto-cuesta/ en 1.º lugar</strong>. Mejor empresa: logaritmoec.com (2 páginas), actuaria.com.ec/es/conocenos, urglobal.com, abaltecuador.com, actuaria.com (3 páginas), LinkedIn de Actuaria. Calculadora: gob.ec/mt, hacecuentas.com, eldiario.ec, elcomercio.com/datos, expreso.ec</td>
+<td>Sí en nacional y «mejor empresa»; <strong>no</strong> en «calculadora» sin exclusiones</td>
+<td>Prensa y trámites</td>
+</tr>
+</tbody></table></div>
+<p>Nota: la consulta «actuario Ambato Tungurahua» devolvió el plan de estudios de actuario de la UBA (Argentina) y obras viales: no hay oferta local indexable <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en el resultado</small>. De las páginas de firmas que salieron en las consultas de las ciudades de provincia, ninguna lleva la ciudad en su título o dirección visible en el resultado <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en títulos y URL; no abrí cada página</small>.</p>
+<h3 id="2-2-lectura">2.2 Lectura</h3>
+<ol>
+<li><strong>Ninguna firma compite con una página local en las cinco ciudades de provincia</strong> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en esta cesta de unas 14 consultas por ciudad; no equivale a un SERP real</small>. En las consultas naturales de esas ciudades solo salen tesis, trámites y prensa. Cuando se fuerza a la herramienta a mostrar firmas, salen las de siempre, sin nada que las vincule con la ciudad.</li>
+<li><strong>Oferta local verificable solo en Guayaquil</strong>:<ul>
+<li><strong>Actuaria</strong>: oficina en Av. José Santiago Castillo y Av. Francisco de Orellana, Edif. Millenium, of. 1107 <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en <a href="https://actuaria.com/estudio-actuarial-jubilacion-patronal</small>" target="_blank" rel="noopener">https://actuaria.com/estudio-actuarial-jubilacion-patronal]</a>.</li>
+<li><strong>ABALT</strong>: oficina en Lomas de Urdesa, Av. Lomas 1.ª, Edif. Terraquil, of. 02 <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en <a href="https://www.abaltecuador.com/serv_10.html</small>" target="_blank" rel="noopener">https://www.abaltecuador.com/serv_10.html]</a>.</li>
+<li><strong>ENIIF Consulting</strong>: Edif. Induauto, Av. Quito 806 y Av. 9 de Octubre, piso 4, of. 402 <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en el directorio AiYellow</small> (firma nueva, ver 2.4).</li>
+</ul>
+</li>
+<li><strong>Logaritmo domina la consulta de precio nacional</strong> («cuánto cuesta estudio actuarial Ecuador», 1.er resultado). Su página explica los factores del precio (número de empleados, tipo de beneficios, NIC 19, estado de la información histórica) y <strong>no publica cifras</strong> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">leyendo <a href="https://logaritmoec.com/estudio-actuarial-en-ecuador-cuanto-cuesta/</small>" target="_blank" rel="noopener">https://logaritmoec.com/estudio-actuarial-en-ecuador-cuanto-cuesta/]</a>. Es el mismo hueco que ya se vio en Quito, ahora confirmado a escala nacional: nadie publica tarifas. En las respuestas del buscador, UR Global afirma que el estudio es obligatorio «para empresas con más de 20 empleados» (<a href="https://urglobal.com/gestion-empresarial/estudios-actuariales-en-ecuador/" target="_blank" rel="noopener">https://urglobal.com/gestion-empresarial/estudios-actuariales-en-ecuador/</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">como afirmación comercial</small>); Actuaria y Logaritmo dicen otra cosa (obligación para quien lleva contabilidad con trabajadores en relación de dependencia y deba reconocer el pasivo o quiera deducirlo). <strong>La afirmación de «más de 20 empleados» no la encontré respaldada por una norma</strong>; no usarla.</li>
+<li><strong>«Mejor empresa» y precio los captan dos firmas con relato de antigüedad</strong>: Logaritmo («más de 32 años», «a nivel nacional» según el resumen del buscador) y Actuaria («28 años de operaciones» en dic-2014, ISO 9001 y «primera firma calificada» por la Superintendencia de Bancos y Seguros <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en <a href="https://ekosnegocios.com/articulo/consultoria-de-alto-nivel-en-el-campo-actuarial</small>" target="_blank" rel="noopener">https://ekosnegocios.com/articulo/consultoria-de-alto-nivel-en-el-campo-actuarial]</a>; «desde 1986», más de 6.000 clientes y premio EKOS 2014 [resumen del buscador]). El dominio antiguo <strong>actuaria.com.ec</strong> sigue indexado (aparece en «mejor empresa»; su ruta <code>/es/conocenos/</code> hoy responde 404 con la página nueva); conviene confirmar que redirija con 301 <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">el 404; que sea el mismo dueño lo indican los contactos idénticos del pie de la página de error</small>.</li>
+<li><strong>Contenido de Quito que ya existía</strong> (calculadora de Actuaria en el primer lugar de «calculadora» con exclusiones) se mantiene a escala nacional: sin restringir dominios, actuaria.com no sale en «calculadora jubilación patronal Ecuador» <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en el resultado</small>.</li>
+<li><strong>Ruido útil</strong>: en cada ciudad aparece el trámite gratuito del Ministerio de Trabajo con oficina local (Guayaquil Regional 5, Portoviejo Regional 4 y delegación en Manta, Machala, Loja, Ambato Regional 3) <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en fichas gob.ec del resultado</small>. Para las consultas de «cálculo de jubilación patronal» el competidor local es el Estado, gratis, y es presencial.</li>
+</ol>
+<h3 id="2-3-cobertura">2.3 Cobertura</h3>
+<p>Cubrí Guayaquil, Cuenca, Quito (una consulta nueva), Ambato, Manta, Portoviejo, Machala y Loja, más cuatro consultas nacionales. No consulté Ibarra, Riobamba, Santo Domingo, Esmeraldas ni Latacunga.</p>
+<h3 id="2-4-firmas-nuevas-detectadas-para-que-otro-colega-las-ficha">2.4 Firmas nuevas detectadas (para que otro colega las ficha)</h3>
+<p>No estaban en la tabla del informe de Quito.</p>
+<div class="tabla"><table><thead><tr>
+<th>Firma</th>
+<th>Ciudad</th>
+<th>URL / fuente</th>
+<th>Qué se vio</th>
+<th>Confianza</th>
+</tr>
+</thead><tbody><tr>
+<td><strong>ENIIF Consulting</strong></td>
+<td>Guayaquil (Edif. Induauto, Av. Quito 806 y 9 de Octubre, piso 4, of. 402; tel. 04 6047007)</td>
+<td><a href="https://www.aiyellow.com/search/EC/especialistas+estudios+actuariales?lang=es" target="_blank" rel="noopener">https://www.aiyellow.com/search/EC/especialistas+estudios+actuariales?lang=es</a></td>
+<td>«Consultores en Estudios Actuariales»: cálculo de jubilación patronal e indemnización por desahucio, más implementación de NIIF y conciliación del patrimonio</td>
+<td>Directorio de terceros; no encontré sitio propio. Fichar con LinkedIn y Superintendencias</td>
+</tr>
+<tr>
+<td><strong>UR Global (filial Ecuador)</strong></td>
+<td>Red internacional (oficina en Ecuador; ciudad no leída)</td>
+<td><a href="https://urglobal.com/gestion-empresarial/estudios-actuariales-en-ecuador/" target="_blank" rel="noopener">https://urglobal.com/gestion-empresarial/estudios-actuariales-en-ecuador/</a></td>
+<td>Página de servicio que ofrece «acompañamiento» en estudios actuariales; afirma obligatoriedad con más de 20 empleados (sin respaldo normativo hallado)</td>
+<td><span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span> la página; no se sabe si el estudio lo hace un actuario propio o lo subcontrata</td>
+</tr>
+<tr>
+<td><strong>Calculos Actuariales del Pacifico S.A. (ACTUPACSA)</strong></td>
+<td>Guayaquil (Calle Miguel H. Alcívar)</td>
+<td><a href="https://www.emis.com/php/company-profile/EC/Calculos_Actuariales_del_Pacifico_SA_Actupacsa_en_4122119.html" target="_blank" rel="noopener">https://www.emis.com/php/company-profile/EC/Calculos_Actuariales_del_Pacifico_SA_Actupacsa_en_4122119.html</a></td>
+<td>Constituida el 14-abr-2011. <strong>La ficha de EMIS que leí clasifica su actividad como comercio al por mayor de fármacos</strong>, no consultoría actuarial; el resumen del buscador la daba como «consultoría de gestión» y 7 empleados (2024)</td>
+<td><strong>Dudosa</strong>: homonimia por nombre. No confirmé que venda estudios actuariales. Revisar en Supercias antes de tratarla como competidora</td>
+</tr>
+<tr>
+<td><strong>Patco Consultores</strong> (ya listada en el informe de Quito sin ciudad)</td>
+<td>Sin ciudad en su sitio; clientes en Guayaquil, Guayas y Ambato</td>
+<td><a href="https://www.patco.com.ec/experiencia.html" target="_blank" rel="noopener">https://www.patco.com.ec/experiencia.html</a></td>
+<td>«Alrededor de 300 clientes por año»; «aproximadamente 300 empresas por año» en estudios de jubilación patronal y desahucio; clientes: FCPC de profesores de la Universidad Técnica de Ambato (2013), Caja de Cesantía del Cuerpo de Vigilancia de la Comisión de Tránsito (2012), Fondo de Cesantía de empleados civiles de la Comisión de Tránsito del Guayas (2012), Banco de Guayaquil (2012), Asociación de Bancos Privados (2011-2013)</td>
+<td><span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span> pero el sitio es de 2013 (pie «Copyright - 2013»); es la <strong>única firma con clientes verificables fuera de Quito</strong>, de hace más de diez años. Útil como dato de que el mercado de fondos fuera de Quito existe</td>
+</tr>
+</tbody></table></div>
+<p>Firmas ya conocidas que aparecen con presencia fuera de Quito: <strong>Actuaria (Guayaquil)</strong>, <strong>ABALT (Guayaquil)</strong>.</p>
+<h3 id="2-5-senal-de-canal-competitivo-en-regiones">2.5 Señal de canal competitivo en regiones</h3>
+<ul>
+<li><strong>Iceberg Actuarial</strong> publicó «Desafíos tributarios en Ecuador: ¿cómo los estudios actuariales pueden proteger a las empresas ante las rigurosas revisiones del SRI?» en <strong>El Mercurio (Cuenca), 16-nov-2023</strong>, y en EKOS Negocios (9-nov-2023), con su gerente de operaciones como vocero, vendiendo el RHST <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">leyendo ambas páginas</small>: <a href="https://elmercurio.com.ec/tendencia/2023/11/16/desafios-tributarios-en-ecuador-como-los-estudios-actuariales-pueden-proteger-a-las-empresas-ante-las-rigurosas-revisiones-del-sri/" target="_blank" rel="noopener">https://elmercurio.com.ec/tendencia/2023/11/16/desafios-tributarios-en-ecuador-como-los-estudios-actuariales-pueden-proteger-a-las-empresas-ante-las-rigurosas-revisiones-del-sri/</a> . Es el único caso hallado de una firma de Quito con prensa en una ciudad de provincia.</li>
+<li>No encontré equivalentes de Actuaria, Volrisk o Logaritmo en prensa regional <span class="tag tag-info"><i class="fa-solid fa-circle-question"></i>no encontrado</span><small class="tag_rest">en esta cesta</small>.</li>
+</ul>
+<hr>
+<h2 id="demanda-por-provincia">3. Demanda por provincia</h2>
+<h3 id="3-1-fuente-base">3.1 Fuente base</h3>
+<p><strong>INEC, Registro Estadístico de Empresas (REEM) 2025, base semidefinitiva</strong> (el REEM sustituye desde 2023 al Directorio de Empresas y Establecimientos). Páginas «Dinámica del número de empresas por provincia» y «Dinámica de plazas de empleo por provincia».</p>
+<ul>
+<li>Principales resultados: <a href="https://www.ecuadorencifras.gob.ec/documentos/web-inec/Estadisticas_Economicas/Registro_Empresas_Establecimientos/2025/Semestre_II/Principales_Resultados_REEM_2025.pdf" target="_blank" rel="noopener">https://www.ecuadorencifras.gob.ec/documentos/web-inec/Estadisticas_Economicas/Registro_Empresas_Establecimientos/2025/Semestre_II/Principales_Resultados_REEM_2025.pdf</a></li>
+<li>Boletín técnico: <a href="https://www.ecuadorencifras.gob.ec/documentos/web-inec/Estadisticas_Economicas/Registro_Empresas_Establecimientos/2025/Semestre_II/2025_Boletin_REEM.pdf" target="_blank" rel="noopener">https://www.ecuadorencifras.gob.ec/documentos/web-inec/Estadisticas_Economicas/Registro_Empresas_Establecimientos/2025/Semestre_II/2025_Boletin_REEM.pdf</a></li>
+<li>Las cifras provinciales están en gráficos de imagen; las leí con zoom de la tabla del propio PDF <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">recomiendo que otra persona las contraste visualmente</small>.</li>
+</ul>
+<p>Totales nacionales 2025 <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span>: <strong>1.241.279 empresas activas</strong> (+44.734, +3,7 % frente a 2024); composición: RIMPE 635.184 (51,2 %), solo plazas de empleo registrado 447.207 (36,0 %), ventas y plazas en actividades productivas 89.101 (7,2 %), solo ventas 56.289 (4,5 %), solo comercio exterior 7.578 (0,6 %), ventas y plazas en actividades no productivas 5.920 (0,5 %). Por tamaño (empresas, 2025): micro 1.151.931; pequeña 65.508; mediana A 10.548; mediana B 7.351; grande 5.941. Nota del INEC: el RIMPE (obligatorio desde 2022) infla el número de «empresas» sin ser creación de empleadores <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span>.</p>
+<h3 id="3-2-tabla-por-provincia-inec-reem-2025">3.2 Tabla por provincia (INEC REEM 2025)</h3>
+<div class="tabla"><table><thead><tr>
+<th>Provincia</th>
+<th>Empresas activas 2025 (miles)</th>
+<th>% del total nacional</th>
+<th>Var. 2024/25</th>
+<th>Plazas de empleo registrado (IESS) 2025</th>
+<th>% del empleo registrado</th>
+<th>Plazas por empresa</th>
+</tr>
+</thead><tbody><tr>
+<td>Pichincha</td>
+<td>337,6</td>
+<td>27,2 %</td>
+<td>+3,2 %</td>
+<td>986.486</td>
+<td>33,1 %</td>
+<td>2,92</td>
+</tr>
+<tr>
+<td>Guayas</td>
+<td>270,9</td>
+<td>21,8 %</td>
+<td>+2,9 %</td>
+<td>879.973</td>
+<td>29,5 %</td>
+<td>3,25</td>
+</tr>
+<tr>
+<td>Manabí</td>
+<td>89,0</td>
+<td>7,2 %</td>
+<td>+6,0 %</td>
+<td>161.756</td>
+<td>5,4 %</td>
+<td>1,82</td>
+</tr>
+<tr>
+<td>Azuay</td>
+<td>78,8</td>
+<td>6,3 %</td>
+<td>+4,1 %</td>
+<td>169.205</td>
+<td>5,7 %</td>
+<td>2,15</td>
+</tr>
+<tr>
+<td>Tungurahua</td>
+<td>56,5</td>
+<td>4,6 %</td>
+<td>+4,4 %</td>
+<td>82.162</td>
+<td>2,8 %</td>
+<td>1,45</td>
+</tr>
+<tr>
+<td>El Oro</td>
+<td>54,6</td>
+<td>4,4 %</td>
+<td>+3,5 %</td>
+<td>115.272</td>
+<td>3,9 %</td>
+<td>2,11</td>
+</tr>
+<tr>
+<td>Imbabura</td>
+<td>39,1</td>
+<td>3,1 %</td>
+<td>+10,4 %</td>
+<td>59.782</td>
+<td>2,0 %</td>
+<td>1,53</td>
+</tr>
+<tr>
+<td>Santo Domingo de los Tsáchilas</td>
+<td>38,6</td>
+<td>3,1 %</td>
+<td>+10,4 %</td>
+<td>47.759</td>
+<td>1,6 %</td>
+<td>1,24</td>
+</tr>
+<tr>
+<td>Loja</td>
+<td>36,8</td>
+<td>3,0 %</td>
+<td>−0,5 %</td>
+<td>59.148</td>
+<td>2,0 %</td>
+<td>1,61</td>
+</tr>
+<tr>
+<td>Los Ríos</td>
+<td>33,5</td>
+<td>2,7 %</td>
+<td>+1,9 %</td>
+<td>67.851</td>
+<td>2,3 %</td>
+<td>2,03</td>
+</tr>
+<tr>
+<td>Chimborazo</td>
+<td>33,3</td>
+<td>2,7 %</td>
+<td>+1,0 %</td>
+<td>49.402</td>
+<td>1,7 %</td>
+<td>1,48</td>
+</tr>
+<tr>
+<td>Cotopaxi</td>
+<td>30,1</td>
+<td>2,4 %</td>
+<td>+5,5 %</td>
+<td>53.899</td>
+<td>1,8 %</td>
+<td>1,79</td>
+</tr>
+<tr>
+<td>Esmeraldas</td>
+<td>20,6</td>
+<td>1,7 %</td>
+<td>+4,3 %</td>
+<td>38.360</td>
+<td>1,3 %</td>
+<td>1,86</td>
+</tr>
+<tr>
+<td>Santa Elena</td>
+<td>16,3</td>
+<td>1,3 %</td>
+<td>+3,1 %</td>
+<td>28.381</td>
+<td>1,0 %</td>
+<td>1,74</td>
+</tr>
+<tr>
+<td>Cañar</td>
+<td>15,5</td>
+<td>1,2 %</td>
+<td>+1,4 %</td>
+<td>27.709</td>
+<td>0,9 %</td>
+<td>1,79</td>
+</tr>
+<tr>
+<td>Sucumbíos</td>
+<td>14,1</td>
+<td>1,1 %</td>
+<td>+4,0 %</td>
+<td>21.693</td>
+<td>0,7 %</td>
+<td>1,54</td>
+</tr>
+<tr>
+<td>Orellana</td>
+<td>11,9</td>
+<td>1,0 %</td>
+<td>+5,9 %</td>
+<td>25.619</td>
+<td>0,9 %</td>
+<td>2,15</td>
+</tr>
+<tr>
+<td>Morona Santiago</td>
+<td>11,7</td>
+<td>0,9 %</td>
+<td>+3,5 %</td>
+<td>17.819</td>
+<td>0,6 %</td>
+<td>1,52</td>
+</tr>
+<tr>
+<td>Carchi</td>
+<td>11,0</td>
+<td>0,9 %</td>
+<td>+5,2 %</td>
+<td>17.659</td>
+<td>0,6 %</td>
+<td>1,61</td>
+</tr>
+<tr>
+<td>Bolívar</td>
+<td>10,2</td>
+<td>0,8 %</td>
+<td>+0,9 %</td>
+<td>15.314</td>
+<td>0,5 %</td>
+<td>1,50</td>
+</tr>
+<tr>
+<td>Zamora Chinchipe</td>
+<td>9,7</td>
+<td>0,8 %</td>
+<td>+3,0 %</td>
+<td>22.446</td>
+<td>0,8 %</td>
+<td>2,31</td>
+</tr>
+<tr>
+<td>Pastaza</td>
+<td>8,7</td>
+<td>0,7 %</td>
+<td>+11,9 %</td>
+<td>11.883</td>
+<td>0,4 %</td>
+<td>1,37</td>
+</tr>
+<tr>
+<td>Napo</td>
+<td>7,9</td>
+<td>0,6 %</td>
+<td>+2,9 %</td>
+<td>13.995</td>
+<td>0,5 %</td>
+<td>1,77</td>
+</tr>
+<tr>
+<td>Galápagos</td>
+<td>5,3</td>
+<td>0,4 %</td>
+<td>−7,5 %</td>
+<td>9.809</td>
+<td>0,3 %</td>
+<td>1,85</td>
+</tr>
+<tr>
+<td><strong>Total (suma de provincias)</strong></td>
+<td>1.241,7*</td>
+<td>100 %</td>
+<td></td>
+<td>2.983.382**</td>
+<td>100 %</td>
+<td>2,40</td>
+</tr>
+</tbody></table></div>
+<p>* Suma de las cifras redondeadas del gráfico; el total oficial es 1.241.279 <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span>.
+** <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span>: suma mía de las 24 plazas provinciales; el PDF no da el total en esas páginas.</p>
+<p>Cuentas <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span>, mostradas para poder revisarlas:</p>
+<ul>
+<li>% empresas = empresas de la provincia ÷ 1.241,279 mil (ej. Pichincha: 337,6 ÷ 1.241,279 = 27,2 %).</li>
+<li>% empleo = plazas provinciales ÷ 2.983.382 (ej. Pichincha: 986.486 ÷ 2.983.382 = 33,1 %).</li>
+<li>Plazas por empresa = plazas ÷ (empresas × 1.000) (ej. Guayas: 879.973 ÷ 270.900 = 3,25).</li>
+<li><strong>Pichincha + Guayas</strong>: 337,6 + 270,9 = 608,5 mil ÷ 1.241,279 = <strong>49,0 %</strong> de empresas; (986.486 + 879.973) ÷ 2.983.382 = <strong>62,6 %</strong> del empleo registrado.</li>
+<li><strong>Fuera de ambas</strong>: 1.241,279 − 608,5 = <strong>632,8 mil empresas</strong> y 2.983.382 − 1.866.459 = <strong>1.116.923 plazas</strong>.</li>
+<li>Cinco provincias (Pichincha, Guayas, Azuay, Manabí, El Oro): (337,6 + 270,9 + 78,8 + 89,0 + 54,6) ÷ 1.241,279 = <strong>66,9 %</strong> de las empresas.</li>
+<li>Cinco provincias de las ciudades consultadas (Cuenca, Ambato, Manta, Machala, Loja): <strong>Azuay 78,8 mil + Tungurahua 56,5 + El Oro 54,6 + Manabí 89,0 + Loja 36,8 = 315,7 mil empresas</strong> y <strong>587.543 plazas</strong> (169.205 + 82.162 + 115.272 + 161.756 + 59.148), es decir 25,4 % de las empresas y 19,7 % del empleo registrado <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span><small class="tag_rest">315,7 ÷ 1.241,279; 587.543 ÷ 2.983.382</small>.</li>
+</ul>
+<h3 id="3-3-cuantas-de-esas-empresas-probablemente-deben-provisionar-filtro-nacional">3.3 Cuántas de esas empresas probablemente deben provisionar (filtro nacional)</h3>
+<ul>
+<li><strong>Empleadores con personal afiliado</strong>: de las 1.241.279 empresas activas, las que tienen plazas de empleo registrado son las categorías «solo plazas» + «ventas y plazas productivas» + «ventas y plazas no productivas» = 447.207 + 89.101 + 5.920 = <strong>542.228</strong> (43,7 %) <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span><small class="tag_rest">suma de tres categorías del boletín del INEC</small>. Las otras 699.051 son RIMPE (635.184), solo ventas (56.289) o solo comercio exterior (7.578), sin personal registrado en el IESS <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">el desglose; la lectura «no tienen trabajadores afiliados» es inferida</small>.</li>
+<li><strong>Compañías bajo control de la Superintendencia de Compañías</strong>: 172.641 compañías activas en 2025 (corte del ranking; 149.165 con información financiera ya cargada) <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en <a href="https://www.elcomercio.com/lideres/ranking-empresarial-ventas-millones-dolares/</small>" target="_blank" rel="noopener">https://www.elcomercio.com/lideres/ranking-empresarial-ventas-millones-dolares/]</a>. Para el año de estados financieros 2024: 126.157 presentaron sobre 173.945 registradas [resumen del buscador: Expreso/El Comercio, no abrí la fuente]. Estas son las que deben aplicar NIIF completas o NIIF para pymes (ver 4.1).</li>
+<li><strong>Tamaño</strong> (INEC, empresas 2025): grande 5.941 + mediana B 7.351 + mediana A 10.548 = <strong>23.840</strong> (1,9 % del total) <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">cifras; la suma es inferida</small>. Ojo: la clasificación del INEC (CAN: ventas y personal) no coincide con el criterio de la Superintendencia (activos).</li>
+<li><strong>Sociedades por acciones simplificadas (SAS)</strong> creadas entre 2020 y el 16-jun-2025: 75.576 en total; Pichincha 27.401, Guayas 23.431, Azuay 4.986, Manabí 3.201 <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en <a href="https://www.primicias.ec/economia/empresas/empresas-sas-ecuador-balance-2025-companias-superintendencia-98759/</small>" target="_blank" rel="noopener">https://www.primicias.ec/economia/empresas/empresas-sas-ecuador-balance-2025-companias-superintendencia-98759/]</a>. Pichincha + Guayas = 50.832 = <strong>67,3 %</strong> de esas SAS <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span><small class="tag_rest">50.832 ÷ 75.576</small>; el resto (Azuay + Manabí + otras) 24.744. Sirve como indicio de empresas nuevas que todavía no tienen trabajadores con 10 o 25 años de antigüedad <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span>.</li>
+<li><strong>Filtro de antigüedad (&gt;10 y &gt;25 años)</strong>: <span class="tag tag-info"><i class="fa-solid fa-circle-question"></i>no encontrado</span>. No hay fuente pública por provincia que cruce antigüedad del trabajador con empleador. El REEM no la trae. La regla que lo hace relevante: la jubilación patronal se causa con <strong>25 años continuos con el mismo empleador</strong> (Código del Trabajo, art. 216) <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en resumen del buscador de Primicias</small> y, para la deducibilidad de la provisión, la norma tributaria antigua exigía <strong>10 años</strong> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en resumen del buscador; el informe de Quito ya cubre el régimen vigente del SRI</small>. El desahucio no depende de esa antigüedad. <strong>Consecuencia práctica <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span></strong>: el estudio de la empresa con poca antigüedad sigue siendo obligatorio contablemente (NIC 19 incluye el desahucio y la jubilación proyectada), aunque la jubilación patronal aún no se haya causado.</li>
+<li><strong>Indicio de brecha de cumplimiento fuera de las dos grandes</strong>: un estudio de 2023 sobre pymes de Cotopaxi halló que la mayoría no provisionó ni hizo estudio actuarial <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en resumen del buscador: dialnet.unirioja.es/descarga/articulo/9124196.pdf; no abrí la fuente</small>. Una tesis de la PUCE sede Ambato halla correlación entre las provisiones de jubilación patronal/desahucio y el impuesto causado en empresas industriales [resumen del buscador].</li>
+</ul>
+<hr>
+<h2 id="normativa-nacional-y-segmentos-nacionales">4. Normativa nacional y segmentos nacionales</h2>
+<h3 id="4-1-quien-exige-que-solo-lo-que-no-cambia-por-ciudad-y-no-estaba-en-el-informe-de-quito">4.1 Quién exige qué (solo lo que no cambia por ciudad y no estaba en el informe de Quito)</h3>
+<div class="tabla"><table><thead><tr>
+<th>Entidad</th>
+<th>Qué exige o qué ofrece</th>
+<th>Estado</th>
+<th>Fuente</th>
+</tr>
+</thead><tbody><tr>
+<td><strong>Superintendencia de Compañías (SCVS)</strong></td>
+<td>Control de las compañías: NIIF completas o NIIF para pymes. Resolución <strong>SCVS-INC-DNCDN-2019-0009</strong> (13-sep-2019): instructivo para aplicar NIIF completas y NIIF para pymes y pasar de una a otra. Umbrales de pyme citados por varias fuentes: activos &lt; USD 4 millones, ventas hasta USD 5 millones, menos de 200 trabajadores (promedio anual), origen en la resolución SC.Q.ICI.CPAIFRS.11.01 de 2011. Una resolución <strong>SCVS-INC-DNCDN-2025-0005 (5-sep-2025)</strong> existe; su contenido no lo leí</td>
+<td><span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span> la resolución de 2019 (nota de NMS Law); umbrales [resumen del buscador, sin abrir la norma primaria]; efecto de la resolución de 2025 <span class="tag tag-info"><i class="fa-solid fa-circle-question"></i>no encontrado</span></td>
+<td>Ver nota (1) debajo de la tabla</td>
+</tr>
+<tr>
+<td><strong>Superintendencia de Bancos (SB)</strong>: seguridad social</td>
+<td>Norma de estudios actuariales de las entidades de seguridad social: el actuario debe estar calificado por la SB y <strong>citar su número de calificación; la omisión invalida el estudio</strong> (art. 14). Horizonte no inferior a 30 años para regímenes de largo plazo (art. 15). Estudios con estados financieros auditados al 31-dic (art. 16); informes a la SB <strong>hasta el 31 de mayo</strong> del año siguiente (art. 17). <strong>Fondos complementarios previsionales cerrados (FCPC): estudio actuarial con periodicidad mínima de dos años</strong> (art. 21). Para IESS, ISSFA, ISSPOL y el Servicio de Cesantía de la Policía Nacional la periodicidad la fija la SB</td>
+<td><span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">leyendo el PDF</small></td>
+<td><a href="https://www.superbancos.gob.ec/bancos/wp-content/uploads/downloads/2020/06/L2_IV_cap_II.pdf" target="_blank" rel="noopener">https://www.superbancos.gob.ec/bancos/wp-content/uploads/downloads/2020/06/L2_IV_cap_II.pdf</a> (Libro II, Título IV, Cap. II, resolución SB-2020-0531)</td>
+</tr>
+<tr>
+<td><strong>SRI</strong></td>
+<td>Ya cubierto en el informe de Quito</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>IESS</strong></td>
+<td>No exige estudio actuarial a los empleadores. Es <strong>cliente y fuente de normas técnicas</strong> (tablas de mortalidad 2020, valuaciones con consultoras externas)</td>
+<td>Cubierto en Quito</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>SEPS (cooperativas)</strong></td>
+<td><strong>No encontré una norma de la SEPS que obligue a un estudio actuarial de jubilación patronal o desahucio del personal de las cooperativas</strong>; el catálogo único de cuentas y las resoluciones de beneficios sociales no aparecieron</td>
+<td><span class="tag tag-info"><i class="fa-solid fa-circle-question"></i>no encontrado</span>. Las cooperativas son empleadores sujetos al Código del Trabajo; que apliquen NIC 19 o pymes depende de su marco contable <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span></td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>Ministerio de Trabajo</strong></td>
+<td>Cálculo oficial <strong>gratuito y presencial</strong> del valor de la jubilación patronal para trabajadores del Código del Trabajo (sector privado y público), con oficinas regionales (Quito, Guayaquil, Portoviejo, Ambato, Machala, Loja, entre otras). Su rol de «competidor» es en el cálculo individual, no en el estudio de provisión</td>
+<td><span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en fichas gob.ec del resultado</small></td>
+<td><a href="https://www.gob.ec/mt/tramites/calculo-valor-correspondiente-jubilacion-patronal-trabajadores-servicio-privado" target="_blank" rel="noopener">https://www.gob.ec/mt/tramites/calculo-valor-correspondiente-jubilacion-patronal-trabajadores-servicio-privado</a></td>
+</tr>
+<tr>
+<td><strong>LOES / Consejo de Educación Superior</strong></td>
+<td><strong>Las universidades y escuelas politécnicas públicas deben contar con un estudio de pasivos laborales por compensación de jubilación, aprobado por el órgano colegiado superior; debe actualizarse y ajustarse anualmente; es requisito previo para promoción del personal académico y concursos de ingreso</strong> (Disposición General Primera del RCEPASES, transcrita en la resolución del Consejo Universitario de la UTMACH del 15-jul-2026)</td>
+<td><span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">leyendo la resolución</small></td>
+<td><a href="https://www.utmachala.edu.ec/archivos/filesportal/2026/Resoluciones_CU/JULIO/15-07-26/0439_2026_CU_SE_24.pdf" target="_blank" rel="noopener">https://www.utmachala.edu.ec/archivos/filesportal/2026/Resoluciones_CU/JULIO/15-07-26/0439_2026_CU_SE_24.pdf</a></td>
+</tr>
+</tbody></table></div>
+<p>Nota (1): resolución 2019 de la SCVS vía NMS Law: <a href="https://nmslaw.com.ec/blog/2019/09/23/la-scvs-expidio-el-instructivo-para-la-aplicacion-de-niif-para-las-pymes/" target="_blank" rel="noopener">https://nmslaw.com.ec/blog/2019/09/23/la-scvs-expidio-el-instructivo-para-la-aplicacion-de-niif-para-las-pymes/</a> . La nota habla del instructivo, no de umbrales; los umbrales vienen de los resúmenes del buscador (documento de la Cámara de Comercio de Quito <code>ccq.ec/wp-content/uploads/2019/10/consultatributariasept.2019.pdf</code> y tesis de la UASB).</p>
+<p><strong>Cuántas compañías están en NIIF completas y cuántas en pymes</strong>: <span class="tag tag-info"><i class="fa-solid fa-circle-question"></i>no encontrado</span>. Ninguna fuente pública que hallé lo parte.</p>
+<h3 id="4-2-segmentos-nacionales-fuera-del-mercado-corporativo-de-quito">4.2 Segmentos nacionales fuera del mercado corporativo de Quito</h3>
+<div class="tabla"><table><thead><tr>
+<th>Segmento</th>
+<th>Tamaño y concentración</th>
+<th>Base de la demanda</th>
+<th>Nivel de evidencia</th>
+</tr>
+</thead><tbody><tr>
+<td><strong>Empresas medianas y grandes de provincia</strong> (Guayas, Azuay, Manabí, El Oro, Tungurahua…)</td>
+<td>23.840 empresas medianas y grandes en el país (1,9 %), repartidas sobre todo entre Pichincha y Guayas; las 5 provincias de la sección 3.2 suman 315,7 mil empresas totales</td>
+<td>NIIF completas, auditoría externa, SRI (el informe de Quito lo detalla)</td>
+<td>Cifra <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span>; reparto de medianas y grandes por provincia <span class="tag tag-info"><i class="fa-solid fa-circle-question"></i>no encontrado</span></td>
+</tr>
+<tr>
+<td><strong>Pymes sin estudio</strong> (Cotopaxi, Tungurahua, resto de la Sierra y Costa)</td>
+<td>65.508 empresas pequeñas y 17.899 medianas (A + B) en el país; ver nota debajo de la tabla</td>
+<td>La mayoría de las pymes de un estudio en Cotopaxi no provisionó ni hizo estudio</td>
+<td>Resumen del buscador de un artículo académico</td>
+</tr>
+<tr>
+<td><strong>Universidades públicas</strong></td>
+<td><strong>32 universidades y escuelas politécnicas públicas</strong> ofertaron cupos en el primer período de 2026 (Vistazo, 5-mar-2026 [resumen del buscador]); un resumen de El Comercio habla de 33. Están en Quito, Guayaquil, Cuenca (Universidad de Cuenca, resolución 263 de Estudio de Pasivos Laborales), Loja (UNL), Machala (UTMACH), Ambato (UTA), Manta (ULEAM) y otras ciudades</td>
+<td><strong>Obligación anual de actualizar el estudio de pasivos laborales</strong> y requisito para promociones y concursos</td>
+<td><span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span> la obligación (resolución UTMACH 2026); número exacto [resumen del buscador, varía 30 a 36 según qué instituciones se cuenten]</td>
+</tr>
+<tr>
+<td><strong>Fondos complementarios previsionales cerrados (FCPC) y cesantía</strong></td>
+<td>Número de fondos y su ubicación: <span class="tag tag-info"><i class="fa-solid fa-circle-question"></i>no encontrado</span>. Casos nombrados: fondo de profesores de la UTA (Ambato), Caja de Cesantía del Cuerpo de Vigilancia (Patco), Fondo de Cesantía de la Comisión de Tránsito del Guayas (Patco), FONCEJU (creado en 1998), Fondo de Cesantía de la Universidad de Cuenca</td>
+<td><strong>Estudio actuarial al menos cada dos años y entrega a la SB hasta el 31 de mayo</strong>, con actuario calificado por la SB</td>
+<td><span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span> la norma; los casos <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en Patco y resumen del buscador de gob.ec/Corte Constitucional</small>; Cuenca: tesis 2019 sobre el Fondo Provida de la Universidad de Cuenca [resumen del buscador]</td>
+</tr>
+<tr>
+<td><strong>Municipios (GAD municipales)</strong></td>
+<td><strong>221 municipios</strong> [resumen del buscador: AME, CEPAL, SNG-WOFI]. En Machala una ordenanza de 2012 establece la jubilación patronal del GAD; en Quito hay una ordenanza reformatoria de jubilación patronal (2023); en Manta, plan de jubilación de 40 obreros (mar-2026) y ~90 exfuncionarios con atrasos (dic-2025)</td>
+<td>La jubilación patronal se regula por ordenanza dentro de la competencia laboral del GAD; <strong>no encontré una norma que obligue a un estudio actuarial de los pasivos laborales municipales</strong></td>
+<td>Existencia de la demanda <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en los resultados</small>; obligación <span class="tag tag-info"><i class="fa-solid fa-circle-question"></i>no encontrado</span>. Las elecciones seccionales de 2027 ya aparecen en el menú de El Mercurio: es el ciclo de nuevas administraciones locales <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">el menú; la relevancia comercial es inferida</small></td>
+</tr>
+<tr>
+<td><strong>Cooperativas de ahorro y crédito y mutualistas (SEPS)</strong></td>
+<td><strong>395</strong> cooperativas y mutualistas, <strong>6.312.421 socios</strong> y <strong>USD 30.912 millones de activos</strong> (septiembre de 2025). SEPS: <a href="https://congreso.seps.gob.ec/wp-content/uploads/2025/11/Presentacion-SEPS.pdf" target="_blank" rel="noopener">https://congreso.seps.gob.ec/wp-content/uploads/2025/11/Presentacion-SEPS.pdf</a></td>
+<td>Son empleadores con personal; que lleven estudio con actuario es <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span>; la SEPS no exige estudio específico (4.1)</td>
+<td>Cifras <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en la presentación de la SEPS</small>; demanda de estudios <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span></td>
+</tr>
+<tr>
+<td><strong>Seguros y medicina prepagada</strong></td>
+<td>Concentradas en Quito y Guayaquil (Cumbre Aseguradora de FEDESEG: 2025 en Quito)</td>
+<td>Calificación SCVS de actuarios; reservas, notas técnicas, valuaciones (ya cubierto en el informe de Quito)</td>
+<td>Cubierto en Quito</td>
+</tr>
+<tr>
+<td><strong>Sector público (otros: Función Ejecutiva, empresas públicas)</strong></td>
+<td>La Función Ejecutiva ha tenido un debate sobre «derechos desfinanciados» del beneficio por jubilación (IAEN, 2026) [resumen del buscador: <a href="https://editorial.iaen.edu.ec/wp-content/uploads/2026/03/Derechos-desfinanciados-el-caso-del-beneficio-por-jubilacion-en-la-Funcion-Ejecutiva.pdf" target="_blank" rel="noopener">https://editorial.iaen.edu.ec/wp-content/uploads/2026/03/Derechos-desfinanciados-el-caso-del-beneficio-por-jubilacion-en-la-Funcion-Ejecutiva.pdf</a>, sin abrir]</td>
+<td>NICSP 39 para entidades públicas: <strong>no encontré</strong> una resolución de la Contaduría General del Estado ni del Ministerio de Economía que la aplique a la jubilación patronal</td>
+<td><span class="tag tag-info"><i class="fa-solid fa-circle-question"></i>no encontrado</span></td>
+</tr>
+</tbody></table></div>
+<p>Nota sobre la fila de pymes: las pequeñas son 65.508 y las medianas A y B suman 17.899 (10.548 + 7.351); ninguna de las dos cifras indica cuántas deben seguir NIIF para pymes, porque el criterio de la Superintendencia es por activos <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span><small class="tag_rest">cuenta: 10.548 + 7.351 = 17.899</small>.</p>
+<h3 id="4-3-lectura-de-segmentos">4.3 Lectura de segmentos</h3>
+<ol>
+<li><strong>El mercado fuera de Quito no es solo «empresas más chicas»</strong>: tiene tres compradores con calendario propio (universidades públicas, fondos previsionales, municipios) cuya obligación o práctica se apoya en una norma o un hecho público, no en el SRI <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">para las dos primeras; la tercera, inferida</small>.</li>
+<li><strong>Las universidades públicas son el segmento más claro por obligación explícita y anual</strong>, y están repartidas por todo el país (verificado el caso de la UTMACH en Machala y la resolución 263 de la Universidad de Cuenca en los resultados) <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span><small class="tag_rest">que las 32-33 tienen el mismo mandato, porque la disposición es general en la LOES y el RCEPASES</small>.</li>
+<li><strong>Quien ya vende a fondos fuera de Quito</strong> (Patco, con clientes en Ambato y Guayas) lo hizo en 2011-2013; no hay evidencia reciente en su sitio <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span>.</li>
+</ol>
+<hr>
+<h2 id="canal-y-eventos-nacionales">5. Canal y eventos nacionales</h2>
+<p>Estado a 23-dic-2026: los eventos con fecha ya pasaron; sirven como calendario probable de 2027 si se repiten <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span><small class="tag_rest">de que existen ediciones anteriores</small>.</p>
+<div class="tabla"><table><thead><tr>
+<th>Evento / canal</th>
+<th>Dato</th>
+<th>Estado</th>
+<th>Fuente</th>
+</tr>
+</thead><tbody><tr>
+<td><strong>ECAES 2026</strong> (VII Congreso Internacional Economía y Contabilidad), Universidad Técnica de Ambato</td>
+<td>Ambato, 23 al 25 de septiembre de 2026; temas de NIIF, auditoría financiera, gubernamental e integral; hubo edición 2025</td>
+<td><span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span> en <a href="https://easychair.org/cfp/ecaes2026" target="_blank" rel="noopener">https://easychair.org/cfp/ecaes2026</a>. Congreso académico, no comercial: público de contadores y docentes</td>
+<td><a href="https://easychair.org/cfp/ecaes2026" target="_blank" rel="noopener">https://easychair.org/cfp/ecaes2026</a></td>
+</tr>
+<tr>
+<td><strong>CICA 2026</strong>, Universidad Nacional de Loja</td>
+<td>Conferencia magistral el 25-mar-2026; NIIF y sostenibilidad, auditoría forense</td>
+<td>[resumen del buscador]; pasado</td>
+<td><a href="https://inscripciones.unl.edu.ec/media/eventos/2026/03/Agenda_CICA2026_v3.pdf" target="_blank" rel="noopener">https://inscripciones.unl.edu.ec/media/eventos/2026/03/Agenda_CICA2026_v3.pdf</a></td>
+</tr>
+<tr>
+<td><strong>Cumbre Aseguradora (FEDESEG)</strong></td>
+<td>2025: 15 de mayo en Quito. La edición 2026 se realizó (menciones de participantes en LinkedIn), sin fecha ni ciudad confirmadas; una mención sin fecha habla de Guayaquil y sostenibilidad</td>
+<td>2026 <span class="tag tag-info"><i class="fa-solid fa-circle-question"></i>no encontrado</span> el detalle; 2025 [resumen del buscador: El Comercio]</td>
+<td><a href="https://www.elcomercio.com/empresariales/latina-seguros-reconocimiento-cumbre-aseguradora/" target="_blank" rel="noopener">https://www.elcomercio.com/empresariales/latina-seguros-reconocimiento-cumbre-aseguradora/</a></td>
+</tr>
+<tr>
+<td><strong>ICII 2025</strong> (conferencia de seguros inclusivos)</td>
+<td>Octubre de 2025 en Quito, FEDESEG con la SCVS</td>
+<td>[resumen del buscador]</td>
+<td><a href="https://www.primicias.ec/branded/icii-2025-seguros-inclusivos-ecuador-107247/" target="_blank" rel="noopener">https://www.primicias.ec/branded/icii-2025-seguros-inclusivos-ecuador-107247/</a></td>
+</tr>
+<tr>
+<td><strong>AEACT</strong> (Asociación Ecuatoriana de Actuarios)</td>
+<td>Presidente: Rodrigo Ibarra. Miembro pleno de la Asociación Actuarial Internacional (IAA) desde oct-2021 [resumen del buscador de la SOA]. Su sitio web carga con JavaScript y la descarga directa solo devolvió el título (724 caracteres): <strong>no pude leer su agenda</strong>. Congreso propio en 2026: <span class="tag tag-info"><i class="fa-solid fa-circle-question"></i>no encontrado</span></td>
+<td><span class="tag tag-info"><i class="fa-solid fa-circle-question"></i>no encontrado</span></td>
+<td><a href="https://aeact.org.ec/" target="_blank" rel="noopener">https://aeact.org.ec/</a></td>
+</tr>
+<tr>
+<td><strong>Maestría en Ciencias Actuariales</strong> (PUCE, EPN, AEACT, FEDESEG, UNDP-Milliman)</td>
+<td>2.ª promoción de 18 alumnos desde oct-2026 (ya mencionado en el informe de Quito)</td>
+<td>[resumen del buscador]</td>
+<td><a href="https://www.milliman.com/en/milliman-undp-global-actuarial-initiative/ecuador-fact-sheet" target="_blank" rel="noopener">https://www.milliman.com/en/milliman-undp-global-actuarial-initiative/ecuador-fact-sheet</a></td>
+</tr>
+<tr>
+<td><strong>ASOBANCA</strong></td>
+<td>No encontré un congreso propio de 2026 relevante para estudios actuariales. <strong>CLAB 26</strong> (congreso latinoamericano de tecnología e innovación bancaria, coorganizado con Asobanca): Quito, 15 y 16 de octubre de 2026; no es un evento actuarial</td>
+<td><span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">la nota de Primicias patrocinada</small></td>
+<td><a href="https://www.primicias.ec/branded/clab26-finanzas-octubre-quito-132581/" target="_blank" rel="noopener">https://www.primicias.ec/branded/clab26-finanzas-octubre-quito-132581/</a></td>
+</tr>
+<tr>
+<td><strong>Mesas técnicas del Ministerio de Trabajo</strong> sobre jubilación patronal</td>
+<td>Se instalaron en provincias desde el 3-jul-2025 (Manabí y Santo Domingo) y siguieron en Guayaquil, Samborondón y Durán (ago-2025). Es un espacio donde las firmas y gremios de empleadores se encuentran con empresarios de cada provincia</td>
+<td>[resumen del buscador]; el estado 2026 del proyecto: <span class="tag tag-info"><i class="fa-solid fa-circle-question"></i>no encontrado</span></td>
+<td><a href="https://www.elcomercio.com/actualidad/negocios/se-instala-mesa-tecnica-para-avanzar-con-la-reforma-a-la-jubilacion-patronal-en-ecuador/" target="_blank" rel="noopener">https://www.elcomercio.com/actualidad/negocios/se-instala-mesa-tecnica-para-avanzar-con-la-reforma-a-la-jubilacion-patronal-en-ecuador/</a></td>
+</tr>
+<tr>
+<td><strong>Cámaras de producción y comercio</strong> (CIPEM Cuenca, Cámara de Comercio de Guayaquil, cámaras de Ambato y Manta)</td>
+<td>No encontré cursos ni talleres de jubilación patronal o estudio actuarial en 2026; CIPEM lista «capacitación» entre sus líneas, con eventos recientes sobre eficiencia energética y ESG</td>
+<td><span class="tag tag-info"><i class="fa-solid fa-circle-question"></i>no encontrado</span></td>
+<td><a href="https://elmercurio.com.ec/?p=1226592" target="_blank" rel="noopener">https://elmercurio.com.ec/?p=1226592</a></td>
+</tr>
+<tr>
+<td><strong>Prensa regional</strong></td>
+<td>Iceberg en El Mercurio (Cuenca) y EKOS, nov-2023 (ver 2.5)</td>
+<td><span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></td>
+<td>enlace en 2.5</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2 id="lo-que-no-pude-obtener">6. Lo que no pude obtener</h2>
+<ol>
+<li><strong>Posición real en Google por ciudad</strong>, anuncios y mapa local (la herramienta no los expone y es US-only). Hace falta correr las 8 ciudades × 4 consultas en Google con ubicación y modo incógnito.</li>
+<li><strong>Conteo de compañías con NIIF completas y con NIIF pymes</strong>, y el texto vigente de los umbrales (la resolución SCVS-INC-DNCDN-2025-0005 de 5-sep-2025 no la leí).</li>
+<li><strong>Empresas por provincia con trabajadores de más de 10 y de más de 25 años</strong> de antigüedad. No hay cruce público.</li>
+<li><strong>Distribución de empresas medianas y grandes por provincia</strong> y compañías de la Superintendencia por provincia (solo hallé SAS de cuatro provincias y totales nacionales). Los archivos abiertos de la SCVS permitirían filtrarlas, no los descargué.</li>
+<li><strong>Número y ubicación de los fondos complementarios previsionales y de cesantía</strong> inscritos en la Superintendencia de Bancos.</li>
+<li><strong>Norma de la SEPS</strong> que obligue a estudio de jubilación patronal o desahucio en cooperativas, y <strong>NICSP 39</strong> aplicada a la jubilación patronal en el sector público ecuatoriano.</li>
+<li><strong>Si los municipios están obligados a un estudio actuarial</strong> de pasivos laborales: solo hallé ordenanzas y casos.</li>
+<li><strong>Agenda de AEACT</strong> (sitio con JavaScript) y fechas exactas de la Cumbre Aseguradora 2026; webinars de firmas sobre jubilación patronal en 2026.</li>
+<li><strong>Estado en 2026 del proyecto de reforma de la jubilación patronal</strong> (fuera del alcance ya cubierto en Quito).</li>
+<li>Ibarra, Riobamba, Santo Domingo, Esmeraldas, Latacunga: no se consultaron.</li>
+<li>Datos por provincia del INEC: las cifras vienen de gráficos de imagen en el PDF; las lecturé con zoom, conviene un segundo par de ojos. El INEC cuenta por domicilio fiscal.</li>
+<li>ACTUPACSA: no pude confirmar su actividad; ENIIF: solo directorio.</li>
+<li>Precios: nadie publica tarifas (confirmado en la consulta nacional).</li>
+</ol>
+<hr>
+<h2 id="resumen-final-200-palabras">7. Resumen final (200 palabras)</h2>
+<p>Las consultas por ciudad no discriminan: Cuenca, Ambato, Manta, Machala y Loja devuelven tesis, trámites del Ministerio de Trabajo y prensa; las mismas cinco firmas (Actuaria, Iceberg, Logaritmo, Patco, ABALT) aparecen sin página local. Solo Guayaquil tiene oferta propia: Actuaria, ABALT y la firma nueva ENIIF Consulting; Actupacsa y UR Global quedan por verificar. Logaritmo ocupa la consulta de precio nacional y nadie publica tarifas; Iceberg ya colocó prensa en El Mercurio de Cuenca (2023).</p>
+<p>La demanda se concentra: Pichincha y Guayas suman 49,0 % de las empresas y 62,6 % del empleo registrado (INEC REEM 2025, cuenta mostrada), pero fuera de ellas quedan 632,8 mil empresas y 1,12 millones de plazas. Hay 542.228 empleadores con plazas afiliadas y 172.641 compañías de la Superintendencia.</p>
+<p>Segmentos fuera de Quito con base verificada: universidades públicas (estudio anual de pasivos laborales), fondos previsionales y de cesantía (estudio cada dos años, norma SB), municipios (ordenanzas; sin obligación de estudio hallada), cooperativas (395 entidades; sin norma). Eventos 2026 pasados: ECAES (Ambato) y CICA (Loja); congreso de AEACT no encontrado.</p>
+<p>Pendiente: Google real por ciudad, antigüedad por provincia y umbral NIIF pymes.</p>
+<p>Ruta: <code>C:\Users\renato.puente_actuar\Desktop\Actuagency\04_marketing\benchmark-competencia-quito\datos\busqueda-y-demanda-nacional.md</code></p>
+</article></main></div>
+<footer class="foot"><span><b>Actuaria Consultores</b> · Datos de respaldo</span><span>23-dic-2026 · Sin indexar</span></footer>
+</body></html>
