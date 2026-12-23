@@ -4,48 +4,109 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Datos de respaldo: mercado y búsqueda</title>
+<title>Quito: mercado y búsqueda</title>
+<link rel="icon" type="image/png" href="https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a9883c0a48926ccd2c2e1f4_Light.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&family=Prompt:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
 <style>
-:root{--navy:#151f47;--indigo:#4c64d9;--bg:#f3f6fc;--card:#fff;--line:#d9e0f0;--text:#1d2440;--muted:#5b6585;--orange:#df5e2d}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 Nunito,system-ui,sans-serif}
-header.top{background:var(--navy);color:#fff;padding:28px 20px}
-header.top .in{max-width:1100px;margin:0 auto}
-header.top small{color:#ffbba1;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
-header.top p{margin:6px 0 0;color:#c9d2f3}
-.wrap{max-width:1100px;margin:0 auto;padding:24px 20px 80px;display:grid;grid-template-columns:230px minmax(0,1fr);gap:32px}
-.toc{position:sticky;top:16px;align-self:start;display:flex;flex-direction:column;gap:2px;font-size:14px;max-height:calc(100vh - 32px);overflow:auto}
-.toc strong{color:var(--navy);margin-bottom:6px}
-.toc a{color:var(--muted);text-decoration:none;padding:4px 8px;border-left:2px solid var(--line)}
-.toc a:hover{color:var(--indigo);border-color:var(--indigo)}
-main{overflow-wrap:anywhere}.solo{grid-template-columns:minmax(0,1fr)}
-main{background:var(--card);border-radius:20px;padding:12px 36px 36px;box-shadow:0 10px 30px rgba(21,31,71,.08);min-width:0}
-h1{display:none}
-h2{color:var(--navy);font-size:1.6rem;margin:2.2em 0 .5em;padding-top:.4em;border-top:1px solid var(--line)}
-h2:first-of-type{border-top:0}
-h3{color:var(--navy);font-size:1.2rem;margin:1.8em 0 .4em}
-h4{color:var(--indigo);margin:1.4em 0 .3em}
-a{color:var(--indigo)}
-hr{border:0;border-top:1px solid var(--line);margin:2em 0}
-code{background:#eef1fa;padding:1px 6px;border-radius:6px;font-size:.9em}
-blockquote{margin:1em 0;padding:.4em 1em;border-left:4px solid var(--orange);background:#fff6f2;border-radius:0 10px 10px 0}
-.tabla{overflow-x:auto;margin:1em 0;border:1px solid var(--line);border-radius:12px}
-table{border-collapse:collapse;width:100%;font-size:14px;min-width:560px}
-th{background:var(--navy);color:#fff;text-align:left;padding:10px 12px;position:sticky;top:0}
-td{padding:9px 12px;border-top:1px solid var(--line);vertical-align:top}
-tr:nth-child(even) td{background:#f8faff}
-li{margin:.25em 0}
-@media(max-width:860px){.wrap{grid-template-columns:minmax(0,1fr);padding:16px 12px 60px}.toc a{white-space:normal}header.top h2{font-size:1.4rem!important}.toc{position:static;flex-direction:row;flex-wrap:wrap;max-height:none}.toc strong{width:100%}main{padding:4px 18px 28px}}
-</style>
+@font-face{font-family:"Lemon Milk Pro";src:url("https://webflow-files-prod.global.ssl.fastly.net/6967c96e0fba2ea4f94d3c69/fonts/6aeba20ae9d18b17fe9e2840-lemon-milk-pro-400.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Lemon Milk Pro";src:url("https://webflow-files-prod.global.ssl.fastly.net/6967c96e0fba2ea4f94d3c69/fonts/6aeba20a563b6dd8d197f85f-lemon-milk-pro-700.woff2") format("woff2");font-weight:700;font-display:swap}
+:root{--f-display:"Lemon Milk Pro",Tahoma,sans-serif;--f-sub:Nunito,system-ui,sans-serif;--f-body:Prompt,system-ui,sans-serif;
+--navy:#151f47;--indigo:#4c64d9;--blue:#3061aa;--orange:#df5e2d;--orange-text:#a8431c;--orange-soft:#ffbba1;--bg:#f3f6fc;--box:#e8ecf4;--page:#e6eaf2;
+--ink-2:rgba(21,31,71,.78);--ink-3:rgba(21,31,71,.58);--line:rgba(21,31,71,.1);
+--ok:#1b5e20;--ok-bg:rgba(76,175,80,.16);--warn:#663c00;--warn-bg:rgba(255,179,0,.2);--bad:#5f2120;--bad-bg:rgba(229,57,53,.13);--info:#2f5fcc;--info-bg:rgba(76,100,217,.13);
+--neu:10px 10px 26px rgba(15,23,42,.08),-10px -10px 24px rgba(255,255,255,.9);--neu-sm:4px 4px 10px rgba(15,23,42,.07),-4px -4px 10px rgba(255,255,255,.9)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--page);color:var(--navy);font:400 15.5px/1.7 var(--f-body);-webkit-font-smoothing:antialiased}
+a{color:var(--blue);text-underline-offset:3px}a:hover{color:var(--indigo)}
+a[target=_blank]::after{content:"\f35d";font-family:"Font Awesome 6 Free";font-weight:900;font-size:.7em;margin-left:.35em;opacity:.7}
+code{font-family:ui-monospace,Consolas,monospace;font-size:.84em;background:rgba(21,31,71,.06);border-radius:6px;padding:.1em .4em;overflow-wrap:anywhere}
+h1,h2,h3,h4{margin:0;color:var(--navy);line-height:1.2;font-family:var(--f-sub)}
+p{margin:0 0 12px}ul,ol{margin:0 0 12px;padding-left:22px}li{margin-bottom:6px}strong{font-weight:600}
+/* cover */
+.cover{position:relative;overflow:hidden;background:var(--bg)}
+.cover_bg{position:absolute;inset:0;background:url("https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a831672361773e17ee3358b_background.png") center/620px;opacity:.5}
+.cover_glow{position:absolute;inset:0;background:radial-gradient(900px 520px at 90% -10%,rgba(76,100,217,.18),transparent 60%),radial-gradient(700px 420px at -5% 105%,rgba(223,94,45,.14),transparent 60%)}
+.cover_in{position:relative;max-width:1240px;margin:0 auto;padding:30px 28px 56px}
+.cover_top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:46px}
+.cover_logo{height:36px;width:auto;display:block}
+.pill{display:inline-flex;align-items:center;gap:9px;padding:10px 18px;border-radius:999px;background:var(--navy);color:#fff;font:800 14px var(--f-sub);text-decoration:none;box-shadow:var(--neu-sm)}
+.pill:hover{background:var(--indigo);color:#fff}.pill.alt{background:var(--bg);color:var(--navy)}.pill.alt:hover{background:var(--box);color:var(--navy)}
+.pill::after{display:none!important}
+.cover_grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center}
+.eyebrow{display:flex;align-items:center;gap:14px;font:900 11px var(--f-sub);letter-spacing:.22em;text-transform:uppercase;color:var(--orange-text);margin:0 0 12px}
+.eyebrow::before{content:"";width:36px;height:2px;background:var(--orange)}
+.cover h1{font:700 clamp(32px,4.6vw,56px)/1.08 var(--f-display);letter-spacing:-.5px;margin:0 0 18px}
+.cover h1 span{color:var(--orange)}
+.cover_lead{font-size:18px;color:var(--ink-2);max-width:620px;margin:0 0 26px}
+.cover_cta{display:flex;flex-wrap:wrap;gap:12px}
+.video{background:var(--box);border-radius:24px;box-shadow:var(--neu);padding:12px}
+.video video{display:block;width:100%;border-radius:16px;background:var(--navy);aspect-ratio:16/9}
+.video figcaption{display:flex;align-items:center;gap:10px;padding:12px 6px 2px;font:700 13.5px var(--f-sub);color:var(--ink-2)}
+.video figcaption i{color:var(--orange)}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:40px}
+.kpi{position:relative;background:var(--box);border-radius:18px;padding:18px 18px 16px;box-shadow:var(--neu-sm)}
+.kpi>i{position:absolute;top:16px;right:16px;color:rgba(223,94,45,.6);font-size:17px}
+.kpi b{display:block;font:700 34px/1.05 var(--f-display);color:var(--navy)}
+.kpi span{display:block;margin-top:6px;font-size:13.5px;color:var(--ink-2);line-height:1.4}
+/* layout */
+.layout{max-width:1320px;margin:0 auto;padding:34px 24px 40px;display:grid;grid-template-columns:240px minmax(0,1fr);gap:34px;align-items:start}
+.layout.solo{grid-template-columns:minmax(0,1fr)}
+main{min-width:0;overflow-wrap:anywhere}
+.toc{position:sticky;top:18px;max-height:calc(100vh - 36px);overflow:auto;padding:18px 12px;background:var(--bg);border-radius:18px;box-shadow:var(--neu-sm)}
+.toc_title{font:900 11px var(--f-sub);letter-spacing:.2em;text-transform:uppercase;color:var(--ink-3);margin:0 8px 10px}
+.toc ol{list-style:none;margin:0;padding:0;counter-reset:toc}.toc li{margin:0;counter-increment:toc}
+.toc a{display:flex;gap:10px;align-items:baseline;padding:6px 8px;border-radius:10px;font:700 13.5px var(--f-sub);color:var(--ink-2);text-decoration:none}
+.toc a::before{content:counter(toc,decimal-leading-zero);font-size:11px;font-weight:900;color:var(--ink-3);min-width:18px}
+.toc a:hover{background:var(--box);color:var(--navy)}.toc a.on{background:var(--navy);color:#fff}.toc a.on::before{color:var(--orange-soft)}
+/* sheets */
+.sec{background:var(--bg);border-radius:22px;box-shadow:var(--neu);padding:24px 44px 30px;margin-bottom:28px}
+.sheet_head{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-bottom:14px;margin-bottom:26px;border-bottom:1px solid var(--line)}
+.sheet_head img{height:22px;width:auto;display:block}
+.sheet_head span{font:900 11px var(--f-sub);letter-spacing:.22em;text-transform:uppercase;color:var(--ink-3)}
+.sec h2{display:flex;align-items:center;gap:16px;font:700 30px/1.15 var(--f-display);letter-spacing:-.5px;margin:0 0 20px}
+.h2_ico,.foda_ico{flex:none;width:48px;height:48px;border-radius:50%;display:inline-grid;place-items:center;background:rgba(223,94,45,.12);color:var(--orange);font-size:20px}
+.sec h3{display:flex;align-items:center;gap:12px;font:800 20px/1.25 var(--f-sub);margin:30px 0 10px}
+.sec h3::before{content:"\f111";font-family:"Font Awesome 6 Free";font-weight:900;font-size:9px;color:var(--orange)}
+#cada-competidor-en-detalle h3::before,#competencia-por-zona h3::before{content:"\f1ad";font-size:15px;width:34px;height:34px;border-radius:50%;display:inline-grid;place-items:center;background:rgba(223,94,45,.12)}
+.sec h4{font:800 16px var(--f-sub);color:var(--blue);margin:20px 0 6px}
+.sec>p,.sec>ul,.sec>ol{color:var(--ink-2)}
+.sec_resumen>ol{counter-reset:r;list-style:none;padding:0;display:grid;gap:12px}
+.sec_resumen>ol>li{counter-increment:r;position:relative;background:var(--box);border-radius:16px;box-shadow:var(--neu-sm);padding:16px 18px 14px 64px;margin:0}
+.sec_resumen>ol>li::before{content:counter(r);position:absolute;left:16px;top:14px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:var(--orange-soft);font:900 15px var(--f-sub)}
+hr{border:0;border-top:1px solid var(--line);margin:26px 0}
+blockquote{margin:14px 0;padding:6px 16px;border-left:4px solid var(--orange);background:rgba(223,94,45,.08);border-radius:0 12px 12px 0}
+.tabla{overflow-x:auto;margin:16px 0;border-radius:16px;background:var(--box);box-shadow:var(--neu-sm)}
+table{border-collapse:collapse;width:100%;font-size:13.8px;min-width:600px}
+th{background:var(--navy);color:#fff;text-align:left;padding:11px 14px;font:800 12.5px var(--f-sub);letter-spacing:.04em}
+td{padding:10px 14px;border-top:1px solid var(--line);vertical-align:top;color:var(--ink-2)}td:first-child{color:var(--navy);font-weight:600}
+tr:nth-child(even) td{background:rgba(255,255,255,.45)}
+.tag{display:inline-flex;align-items:center;gap:6px;font:800 11.5px var(--f-sub);letter-spacing:.03em;padding:2px 10px;border-radius:999px;margin:0 2px;vertical-align:middle;white-space:nowrap}
+.tag i{font-size:11px}.tag_rest{color:var(--ink-3);font-size:.82em;margin-left:2px}
+.tag-ok{background:var(--ok-bg);color:var(--ok)}.tag-warn{background:var(--warn-bg);color:var(--warn)}.tag-bad{background:var(--bad-bg);color:var(--bad)}.tag-info{background:var(--info-bg);color:var(--info)}
+.foda{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:10px 0 6px}
+.foda_card{position:relative;background:var(--box);border-radius:18px;box-shadow:var(--neu-sm);padding:20px 22px 12px;border-top:4px solid var(--orange)}
+.foda_card h3{margin-top:0;font-family:var(--f-display);font-weight:700;font-size:19px}.foda_card h3::before{display:none}
+.foda_card .foda_ico{position:absolute;right:16px;top:14px;width:42px;height:42px;font-size:17px}
+.foda_card ul{padding-left:20px;color:var(--ink-2);font-size:14.5px}
+.foda_f{border-color:#2e7d32}.foda_f .foda_ico{background:var(--ok-bg);color:var(--ok)}
+.foda_o{border-color:var(--indigo)}.foda_o .foda_ico{background:var(--info-bg);color:var(--info)}
+.foda_d{border-color:#ffb300}.foda_d .foda_ico{background:var(--warn-bg);color:var(--warn)}
+.foda_a{border-color:#e53935}.foda_a .foda_ico{background:var(--bad-bg);color:var(--bad)}
+.foot{max-width:1320px;margin:0 auto;padding:0 24px 50px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;color:var(--ink-3);font-size:13px}
+.foot b{font:900 13px var(--f-sub);color:var(--orange-text)}
+.dhead{background:var(--bg);box-shadow:var(--neu-sm)}.dhead .cover_in{padding:22px 28px}.dhead .cover_top{margin:0}
+@media(max-width:980px){.cover_grid{grid-template-columns:minmax(0,1fr)}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.layout{grid-template-columns:minmax(0,1fr);padding:20px 12px}.toc{position:static;max-height:none}.toc ol{display:flex;flex-wrap:wrap;gap:2px 6px}.foda{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.sec{padding:18px 18px 22px}.sec h2{font-size:22px;gap:12px}.h2_ico{width:40px;height:40px;font-size:16px}.cover_in{padding:22px 16px 40px}.cover_top{margin-bottom:30px}.pill{padding:9px 14px;font-size:13px}.sec_resumen>ol>li{padding:14px 14px 12px 56px}.kpi b{font-size:28px}}
+.dato{background:var(--bg);border-radius:22px;box-shadow:var(--neu);padding:14px 40px 34px}.dato h1{font:700 30px/1.15 var(--f-display);margin:20px 0}.dato h2{font:800 22px var(--f-sub);margin:34px 0 10px;padding-top:18px;border-top:1px solid var(--line)}@media(max-width:640px){.dato{padding:8px 16px 24px}}</style>
 </head>
 <body>
-<header class="top"><div class="in"><small>Uso interno · Actuaria Consultores</small><h2 style="color:#fff;border:0;margin:.2em 0 0;padding:0;font-size:1.9rem">Datos de respaldo: mercado y búsqueda</h2><p><a href="../index.html" style="color:#ffbba1">← Volver al informe</a></p></div></header>
-<div class="wrap solo"><main><h1 id="benchmark-quito-contexto-de-mercado-y-panorama-de-busqueda">Benchmark Quito: contexto de mercado y panorama de búsqueda</h1>
+<header class="dhead"><div class="cover_in"><div class="cover_top"><img class="cover_logo" src="https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a70bbec17f7fc765c2ea5d9_logo-actuaria.svg" alt="Actuaria Consultores"><a class="pill" href="../index.html"><i class="fa-solid fa-arrow-left"></i> Volver al informe</a></div></div></header>
+<div class="layout solo"><main><article class="dato"><h1 id="benchmark-quito-contexto-de-mercado-y-panorama-de-busqueda">Benchmark Quito: contexto de mercado y panorama de búsqueda</h1>
 <p>Fecha del informe: 23-dic-2026. Alcance: solo información pública, sin sesiones iniciadas, sin formularios.
-Etiquetas: <strong>[verificado]</strong> = leído en la fuente citada (página o PDF abierto, o texto del resultado del buscador); <strong>[inferido]</strong> = deducción mía, con el motivo.</p>
+Etiquetas: <strong><span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></strong> = leído en la fuente citada (página o PDF abierto, o texto del resultado del buscador); <strong><span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span></strong> = deducción mía, con el motivo.</p>
 <h2 id="limites-del-metodo-leer-primero">Límites del método (leer primero)</h2>
 <ul>
 <li>La herramienta de búsqueda usada es una API de búsqueda web, <strong>no una página de resultados de Google</strong>. Por eso <strong>no se pudo medir la posición real en Google, ni ver anuncios pagados (Google Ads), ni los fragmentos destacados, el mapa local o «Otras preguntas»</strong>. El orden que se anota abajo es el que devolvió la herramienta y solo sirve como indicio de relevancia, no como ranking de Google.</li>
@@ -55,71 +116,71 @@ Etiquetas: <strong>[verificado]</strong> = leído en la fuente citada (página o
 <hr>
 <h2 id="parte-1-panorama-de-busqueda">PARTE 1. Panorama de búsqueda</h2>
 <p>Consultas ejecutadas el 23-dic-2026. «Dominios que aparecen» = orden devuelto por la herramienta. Cuando una consulta no devolvió firmas comerciales, se repitió restringiendo o excluyendo dominios (se indica) para ver qué hay detrás del ruido académico.</p>
-<h3 id="1-1-estudio-actuarial-jubilacion-patronal-ecuador-verificado">1.1 «estudio actuarial jubilación patronal Ecuador» [verificado]</h3>
+<h3 id="1-1-estudio-actuarial-jubilacion-patronal-ecuador-verificado">1.1 «estudio actuarial jubilación patronal Ecuador» <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></h3>
 <ul>
 <li>Dominios: repositorio.puce.edu.ec (tesis jubilación patronal y desahucio), puce.edu.ec (informes de sostenibilidad de un fideicomiso, elaborados por «ACTUARIA S.A.»), teleamazonas.com y primicias.ec (estudio actuarial del IESS), lexis.com.ec (noticia IESS), dspace.espol.edu.ec (tesis), ec.linkedin.com (perfil), esacc.corteconstitucional.gob.ec (sentencia).</li>
 <li>Formatos: PDF académicos y noticias sobre el IESS. <strong>Ninguna firma comercial en esta consulta genérica</strong>; el término «estudio actuarial» queda dominado por el estudio del IESS (corte dic-2024).</li>
-<li>actuaria.com: no aparece como dominio. Sí aparece su razón social en un PDF de la PUCE (informe de sostenibilidad 2020-2022 con autoría «ACTUARIA S.A.»): <a href="https://www.puce.edu.ec/sitios/fispuce/fideicomiso/assets/docs/2023/INFORMESOSTENIBILIDADDIC2022PUCE.pdf" target="_blank" rel="noopener">https://www.puce.edu.ec/sitios/fispuce/fideicomiso/assets/docs/2023/INFORMESOSTENIBILIDADDIC2022PUCE.pdf</a> [verificado en el resultado]. Ese PDF no lleva enlace ni marca; es evidencia de reputación, no de tráfico.</li>
+<li>actuaria.com: no aparece como dominio. Sí aparece su razón social en un PDF de la PUCE (informe de sostenibilidad 2020-2022 con autoría «ACTUARIA S.A.»): <a href="https://www.puce.edu.ec/sitios/fispuce/fideicomiso/assets/docs/2023/INFORMESOSTENIBILIDADDIC2022PUCE.pdf" target="_blank" rel="noopener">https://www.puce.edu.ec/sitios/fispuce/fideicomiso/assets/docs/2023/INFORMESOSTENIBILIDADDIC2022PUCE.pdf</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en el resultado</small>. Ese PDF no lleva enlace ni marca; es evidencia de reputación, no de tráfico.</li>
 </ul>
-<h3 id="1-2-estudio-actuarial-quito-verificado">1.2 «estudio actuarial Quito» [verificado]</h3>
+<h3 id="1-2-estudio-actuarial-quito-verificado">1.2 «estudio actuarial Quito» <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></h3>
 <ul>
 <li>Dominios: iess.gob.ec (valuaciones), bibdigital.epn.edu.ec (tesis), primicias.ec, gob.ec/sb (trámite «calificación de actuarios»), gob.ec/scvs (trámite de calificación), eluniverso.com, cesantiapn.com.ec (estudio actuarial de un fondo de cesantía), ec.linkedin.com.</li>
 <li>Formatos: PDF institucionales, noticias, fichas de trámites. Sin firmas comerciales.</li>
 <li>actuaria.com: no aparece.</li>
 </ul>
-<h3 id="1-3-calculadora-jubilacion-patronal-ecuador-verificado">1.3 «calculadora jubilación patronal Ecuador» [verificado]</h3>
+<h3 id="1-3-calculadora-jubilacion-patronal-ecuador-verificado">1.3 «calculadora jubilación patronal Ecuador» <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></h3>
 <ul>
 <li>Dominios: gob.ec/mt (trámite gratuito del Ministerio de Trabajo), <strong>hacecuentas.com</strong> (calculadora), eldiario.ec, <strong>elcomercio.com/datos</strong> (calculadora), expreso.ec, tesis en repositorios.</li>
 <li>Repetida con exclusión de dominios <code>edu.ec/gob.ec/iess/redalyc</code> (consulta «cálculo jubilación patronal calculadora online empleador desahucio Ecuador»): <strong>actuaria.com/12-calculadoras-especializadas (primer resultado)</strong>, calculaequador.com, advise.ec, hogartendencia.com, tramitesbasicos.com, nomina.utiliec.com, tagline-soluciones.com, <strong>iceberg-actuarial.com/calculadora-jubilacion-patronal</strong>.</li>
-<li>Formatos: calculadoras gratuitas y guías. Aquí <strong>actuaria.com aparece primero</strong>, con la página de 12 calculadoras (<a href="https://actuaria.com/12-calculadoras-especializadas" target="_blank" rel="noopener">https://actuaria.com/12-calculadoras-especializadas</a>). [verificado en el resultado; la posición es la de la herramienta, no la de Google]</li>
-<li>Volrisk tiene una calculadora en subdominio propio (<code>calculadora-jubilacion-patronal.volrisk.com</code>) y un micrositio (<code>jubilacion-patronal.volrisk.com</code>); ambos salen en la búsqueda restringida a su dominio. No pude abrirlos (error de certificado del subdominio al descargar: ERR_TLS_CERT_ALTNAME_INVALID) [verificado el error; el contenido solo por el resumen del buscador].</li>
+<li>Formatos: calculadoras gratuitas y guías. Aquí <strong>actuaria.com aparece primero</strong>, con la página de 12 calculadoras (<a href="https://actuaria.com/12-calculadoras-especializadas" target="_blank" rel="noopener">https://actuaria.com/12-calculadoras-especializadas</a>). <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en el resultado; la posición es la de la herramienta, no la de Google</small></li>
+<li>Volrisk tiene una calculadora en subdominio propio (<code>calculadora-jubilacion-patronal.volrisk.com</code>) y un micrositio (<code>jubilacion-patronal.volrisk.com</code>); ambos salen en la búsqueda restringida a su dominio. No pude abrirlos (error de certificado del subdominio al descargar: ERR_TLS_CERT_ALTNAME_INVALID) <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">el error; el contenido solo por el resumen del buscador</small>.</li>
 </ul>
-<h3 id="1-4-estudio-actuarial-desahucio-ecuador-verificado">1.4 «estudio actuarial desahucio Ecuador» [verificado]</h3>
+<h3 id="1-4-estudio-actuarial-desahucio-ecuador-verificado">1.4 «estudio actuarial desahucio Ecuador» <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></h3>
 <ul>
 <li>Dominios: repositorio.puce.edu.ec, ec.linkedin.com, iess.gob.ec (valuaciones del seguro de desempleo y cesantía), dspace.espol.edu.ec.</li>
 <li>Con exclusión de dominios académicos y de las tres firmas (consulta «estudio actuarial desahucio jubilación patronal empresa Ecuador cotizar NIC 19»): <strong>logaritmoec.com/desahucio/</strong> («Desahucio laboral en Ecuador: calcula tu provisión»), patco.com.ec, un repositorio de GitHub (Sistema-Valuador-Actuarial, código abierto), jauditag-ec.com (boletín de una firma de auditoría), el PDF del SRI (resolución de 2021) y PDF de auditorías externas en ecuadorpapers.org (informes de estudios actuariales de empresas, subidos a una base pública).</li>
 <li>Formatos: tesis y páginas de servicio por beneficio. <strong>Logaritmo tiene una página específica para desahucio</strong>; las otras firmas agrupan jubilación y desahucio en una sola página.</li>
 </ul>
-<h3 id="1-5-actuarios-ecuador-consultora-actuarial-ecuador-verificado">1.5 «actuarios Ecuador» / «consultora actuarial Ecuador» [verificado]</h3>
+<h3 id="1-5-actuarios-ecuador-consultora-actuarial-ecuador-verificado">1.5 «actuarios Ecuador» / «consultora actuarial Ecuador» <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></h3>
 <ul>
 <li>Dominios: ec.linkedin.com (perfiles de actuarios: dos ligados a Risko y otros), <strong>volrisk.com/en</strong> (primer resultado de firma, además /en/quienes-somos y /en/blog), zoominfo.com (serviactuarial), weps.org (ficha de Actuaria Consultores S.A.), emis.com, mostlovedworkplace.com (ficha de Iceberg Actuarial), milliman.com (ficha GAIN Ecuador), iess.gob.ec (tablas de mortalidad 2020).</li>
 <li>Formatos: perfiles, directorios, fichas. <strong>Volrisk domina la marca «consultora actuarial» con su sitio en inglés (/en)</strong>; actuaria.com no sale con su dominio.</li>
-<li>Consulta ampliada («consultora actuarial Ecuador Quito estudios actuariales firma actuarios empresa jubilación patronal Risko Logaritmo HRSS Iceberg», sin linkedin ni edu.ec): iceberg-actuarial.com (inicio y calculadora), logaritmoec.com, volrisk (micrositio), <strong>actuaria.com/estudio-actuarial-jubilacion-patronal</strong>, abaltecuador.com (auditora), patco.com.ec, actuaria.com/inicio_2a, actuaria.com/implicaciones-actuales-sobre-el-calculo-de-la-pension-de-la-jubilacion-patronal. Risko y HRSS no aparecieron como sitio propio (HRSS solo en un PDF de credenciales 2019 en connectamericas.com) [verificado].</li>
+<li>Consulta ampliada («consultora actuarial Ecuador Quito estudios actuariales firma actuarios empresa jubilación patronal Risko Logaritmo HRSS Iceberg», sin linkedin ni edu.ec): iceberg-actuarial.com (inicio y calculadora), logaritmoec.com, volrisk (micrositio), <strong>actuaria.com/estudio-actuarial-jubilacion-patronal</strong>, abaltecuador.com (auditora), patco.com.ec, actuaria.com/inicio_2a, actuaria.com/implicaciones-actuales-sobre-el-calculo-de-la-pension-de-la-jubilacion-patronal. Risko y HRSS no aparecieron como sitio propio (HRSS solo en un PDF de credenciales 2019 en connectamericas.com) <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span>.</li>
 </ul>
-<h3 id="1-6-estudio-actuarial-jubilacion-patronal-restringida-a-los-dominios-de-las-firmas-verificado">1.6 «estudio actuarial jubilación patronal» restringida a los dominios de las firmas [verificado]</h3>
+<h3 id="1-6-estudio-actuarial-jubilacion-patronal-restringida-a-los-dominios-de-las-firmas-verificado">1.6 «estudio actuarial jubilación patronal» restringida a los dominios de las firmas <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></h3>
 <p>Sirve para ver cuánto contenido tiene cada una indexado; no es un ranking.</p>
 <ul>
 <li><strong>actuaria.com: 8 de 10 resultados</strong> (landing, página heredada <code>/estudiosactuariales-jubilacionpatronal/</code>, importancia del estudio, calculadora 2026, 4 artículos del blog: fondeo, inflación y provisión, tasa pasiva referencial junio 2026, sostenibilidad financiera).</li>
 <li>Iceberg Actuarial: inicio y página de servicio <code>/servicios/estudios-jubilacion-patronal-desahucio/</code>.</li>
 <li>Volrisk: en la consulta «volrisk estudio actuarial jubilación patronal desahucio» salen su micrositio, su calculadora y un blog (<code>volrisk.com/blog/jubilaccion-patronal-3</code>, con errata «jubilaccion» en la URL).</li>
 <li>Con consulta «estudio actuarial Quito empresa actuarios jubilación patronal cotización» (restringida a firmas, LinkedIn, Facebook): Iceberg Actuarial queda <strong>primero</strong> con inicio y <code>/servicios/</code>, <code>/casos-de-exito/</code> (3 resultados de su dominio), actuaria.com con 6, Volrisk 1.</li>
-<li>Contactos públicos de actuaria.com (Quito: Av. Orellana E9-195; teléfono y WhatsApp en la landing) [verificado en <a href="https://actuaria.com/estudio-actuarial-jubilacion-patronal]" target="_blank" rel="noopener">https://actuaria.com/estudio-actuarial-jubilacion-patronal]</a>.</li>
+<li>Contactos públicos de actuaria.com (Quito: Av. Orellana E9-195; teléfono y WhatsApp en la landing) <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en <a href="https://actuaria.com/estudio-actuarial-jubilacion-patronal</small>" target="_blank" rel="noopener">https://actuaria.com/estudio-actuarial-jubilacion-patronal]</a>.</li>
 </ul>
-<h3 id="1-7-estudio-actuarial-costo-precio-jubilacion-patronal-ecuador-verificado">1.7 «estudio actuarial costo / precio jubilación patronal Ecuador» [verificado]</h3>
+<h3 id="1-7-estudio-actuarial-costo-precio-jubilacion-patronal-ecuador-verificado">1.7 «estudio actuarial costo / precio jubilación patronal Ecuador» <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></h3>
 <ul>
 <li>Dominios: solo tesis, PUCE, noticias del IESS y trámite gratuito del Ministerio de Trabajo.</li>
-<li><strong>Ninguna firma publica tarifas</strong>, ni la herramienta encontró un artículo de precios. Todas piden cotización (Iceberg promete respuesta en menos de 24 horas según el resumen del buscador). Hueco de contenido: no existe una página que responda «cuánto cuesta». [verificado que no apareció; «hueco de contenido» es inferido, porque no pude descartarlo en Google]</li>
+<li><strong>Ninguna firma publica tarifas</strong>, ni la herramienta encontró un artículo de precios. Todas piden cotización (Iceberg promete respuesta en menos de 24 horas según el resumen del buscador). Hueco de contenido: no existe una página que responda «cuánto cuesta». <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">que no apareció; «hueco de contenido» es inferido, porque no pude descartarlo en Google</small></li>
 </ul>
-<h3 id="1-8-tabla-de-mortalidad-iess-2020-jubilacion-patronal-verificado">1.8 «tabla de mortalidad IESS 2020 jubilación patronal» [verificado]</h3>
+<h3 id="1-8-tabla-de-mortalidad-iess-2020-jubilacion-patronal-verificado">1.8 «tabla de mortalidad IESS 2020 jubilación patronal» <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></h3>
 <ul>
 <li>Dominios: iess.gob.ec (PDF «Tablas de Mortalidad IESS 2020», elaborado con Risko Actuarios S.A. en un contrato de 2023), ecuador.un.org, esacc.corteconstitucional.gob.ec, bibdigital.epn.edu.ec.</li>
-<li>Sin firmas comerciales. La búsqueda técnica la ocupa el IESS. Que Risko firme las tablas oficiales es un activo de autoridad para Risko [inferido: no se probó que lo comunique en su marketing].</li>
+<li>Sin firmas comerciales. La búsqueda técnica la ocupa el IESS. Que Risko firme las tablas oficiales es un activo de autoridad para Risko <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span><small class="tag_rest">no se probó que lo comunique en su marketing</small>.</li>
 </ul>
 <h3 id="1-9-calculadora-jubilacion-patronal-y-otras-adicionales">1.9 «Calculadora jubilación patronal» y otras adicionales</h3>
 <ul>
 <li>«cálculo jubilación patronal y desahucio estudio actuarial empresa perito calificado»: solo tesis ecuatorianas y repositorios de España (ruido).</li>
-<li>«actuaria.com estudios actuariales jubilación patronal Ecuador» (sin restringir dominios): ni un resultado de actuaria.com; salieron IESS, PUCE y prensa. Es decir, <strong>sin restringir dominios, la herramienta no recupera el sitio de la firma</strong>; solo lo hace al restringir [verificado].</li>
+<li>«actuaria.com estudios actuariales jubilación patronal Ecuador» (sin restringir dominios): ni un resultado de actuaria.com; salieron IESS, PUCE y prensa. Es decir, <strong>sin restringir dominios, la herramienta no recupera el sitio de la firma</strong>; solo lo hace al restringir <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span>.</li>
 </ul>
 <h3 id="1-10-anuncios-pagados">1.10 Anuncios pagados</h3>
 <p><strong>No encontrado.</strong> Esta herramienta no muestra anuncios. No puedo afirmar que alguien pague por estas consultas. Queda como pendiente en Google real.</p>
 <h3 id="1-11-conclusion-del-panorama-de-busqueda">1.11 Conclusión del panorama de búsqueda</h3>
 <ol>
-<li>Las consultas genéricas («estudio actuarial», «estudio actuarial Quito», «actuarios Ecuador») las ocupan el IESS, la prensa y los repositorios universitarios; las firmas privadas casi no aparecen [verificado en las 5 primeras consultas].</li>
+<li>Las consultas genéricas («estudio actuarial», «estudio actuarial Quito», «actuarios Ecuador») las ocupan el IESS, la prensa y los repositorios universitarios; las firmas privadas casi no aparecen <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en las 5 primeras consultas</small>.</li>
 <li>Donde sí compiten las firmas es en consultas transaccionales («calculadora jubilación patronal», «consultora actuarial», «jubilación patronal desahucio estudio»). El formato que gana es la <strong>calculadora gratuita + landing de servicio + blog técnico</strong>.</li>
-<li><strong>actuaria.com es quien más contenido indexado tiene en la cesta de consultas de jubilación patronal</strong> (8 de 10 resultados cuando se restringe a firmas; primer resultado en la consulta de calculadoras). Es el activo de contenido más amplio, incluida una calculadora y varios artículos de 2026 (conciliación tributaria con el SRI, 27-ago-2026; tasa pasiva referencial, jun-2026) [verificado].</li>
+<li><strong>actuaria.com es quien más contenido indexado tiene en la cesta de consultas de jubilación patronal</strong> (8 de 10 resultados cuando se restringe a firmas; primer resultado en la consulta de calculadoras). Es el activo de contenido más amplio, incluida una calculadora y varios artículos de 2026 (conciliación tributaria con el SRI, 27-ago-2026; tasa pasiva referencial, jun-2026) <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span>.</li>
 <li><strong>Volrisk</strong> destaca por micrositios temáticos en subdominio (<code>jubilacion-patronal.</code> y <code>calculadora-jubilacion-patronal.</code>), una estrategia de dominios separados; domina «consultora actuarial» con su sitio /en. <strong>Iceberg</strong> apuesta por servicios segmentados (RHST, triangulación, proyección) y casos de éxito; es la mejor posicionada en la consulta «cotización Quito» dentro de las firmas. <strong>Logaritmo</strong> tiene página propia de desahucio y oferta de asesoría tributaria (partidas conciliatorias, acompañamiento en determinaciones del SRI).</li>
 <li>Nadie publica precios.</li>
-<li>Dominio de la búsqueda [inferido: sin SERP real]: por volumen de contenido, actuaria.com; por especialización de nicho, Volrisk e Iceberg. Confirmar en Google.</li>
+<li>Dominio de la búsqueda <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span><small class="tag_rest">sin SERP real</small>: por volumen de contenido, actuaria.com; por especialización de nicho, Volrisk e Iceberg. Confirmar en Google.</li>
 </ol>
 <hr>
 <h2 id="parte-2-contexto-regulatorio-y-de-demanda">PARTE 2. Contexto regulatorio y de demanda</h2>
@@ -127,23 +188,23 @@ Etiquetas: <strong>[verificado]</strong> = leído en la fuente citada (página o
 <p><strong>Superintendencia de Compañías, Valores y Seguros (SCVS), seguros, reaseguros y medicina prepagada</strong></p>
 <ul>
 <li>Existe el trámite «Calificación de personas naturales y jurídicas que presten servicios actuariales a empresas de seguros, compañías de reaseguros y empresas de medicina prepagada». Fuente: <a href="https://www.gob.ec/scvs/tramites/calificacion-personas-naturales-juridicas-presenten-servicios-actuariales-empresas-seguros-companias-reaseguros-empresas-medicina-prepagada" target="_blank" rel="noopener">https://www.gob.ec/scvs/tramites/calificacion-personas-naturales-juridicas-presenten-servicios-actuariales-empresas-seguros-companias-reaseguros-empresas-medicina-prepagada</a></li>
-<li>Según el texto devuelto por el buscador de esa ficha: la SCVS verifica en SENESCYT un título en actuaría o un título universitario en estadística, economía, matemáticas o finanzas; puede pedir facturas o contratos que prueben experiencia; el actuario debe estar registrado como usuario en el portal de la SCVS; la calificación vale <strong>3 años</strong>; el resultado llega por correo. Otro resultado cita que se exige haber prestado servicios actuariales a empresas o instituciones por no menos de 3 años y al menos un servicio actuarial a una aseguradora o prepagada. [verificado parcialmente: viene del texto del buscador; no pude abrir la ficha por error de conexión]</li>
-<li><strong>Aclaración útil:</strong> esta calificación es para actuarios de <strong>aseguradoras y prepagadas</strong>. Para el estudio de jubilación patronal y desahucio de una empresa común, <strong>ninguna fuente que encontré exige calificación de la SCVS ni de la Superintendencia de Bancos por ley</strong>; la exigencia es de hecho (tributaria y de auditoría, ver 2.2). Una fuente de tesis lo resume así: las NIIF no exigen contratar un actuario (recomiendan; NIC 19 párr. 59), pero «en Ecuador, por temas societarios y tributarios, se debe contratar a un Actuario». [verificado en el resumen del buscador; la fuente primaria no se abrió: marcar como pendiente verificar con la normativa]</li>
-<li>Iceberg afirma que sin un estudio «firmado por un actuario certificado» las provisiones no tienen sustento ante el SRI ni ante una auditoría externa (<a href="https://iceberg-actuarial.com/servicios/estudios-jubilacion-patronal-desahucio/" target="_blank" rel="noopener">https://iceberg-actuarial.com/servicios/estudios-jubilacion-patronal-desahucio/</a>) [verificado como afirmación comercial].</li>
+<li>Según el texto devuelto por el buscador de esa ficha: la SCVS verifica en SENESCYT un título en actuaría o un título universitario en estadística, economía, matemáticas o finanzas; puede pedir facturas o contratos que prueben experiencia; el actuario debe estar registrado como usuario en el portal de la SCVS; la calificación vale <strong>3 años</strong>; el resultado llega por correo. Otro resultado cita que se exige haber prestado servicios actuariales a empresas o instituciones por no menos de 3 años y al menos un servicio actuarial a una aseguradora o prepagada. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">parcialmente: viene del texto del buscador; no pude abrir la ficha por error de conexión</small></li>
+<li><strong>Aclaración útil:</strong> esta calificación es para actuarios de <strong>aseguradoras y prepagadas</strong>. Para el estudio de jubilación patronal y desahucio de una empresa común, <strong>ninguna fuente que encontré exige calificación de la SCVS ni de la Superintendencia de Bancos por ley</strong>; la exigencia es de hecho (tributaria y de auditoría, ver 2.2). Una fuente de tesis lo resume así: las NIIF no exigen contratar un actuario (recomiendan; NIC 19 párr. 59), pero «en Ecuador, por temas societarios y tributarios, se debe contratar a un Actuario». <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en el resumen del buscador; la fuente primaria no se abrió: marcar como pendiente verificar con la normativa</small></li>
+<li>Iceberg afirma que sin un estudio «firmado por un actuario certificado» las provisiones no tienen sustento ante el SRI ni ante una auditoría externa (<a href="https://iceberg-actuarial.com/servicios/estudios-jubilacion-patronal-desahucio/" target="_blank" rel="noopener">https://iceberg-actuarial.com/servicios/estudios-jubilacion-patronal-desahucio/</a>) <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">como afirmación comercial</small>.</li>
 </ul>
 <p><strong>Superintendencia de Bancos (SB), seguridad social</strong></p>
 <ul>
 <li>La calificación de actuarios está en la Codificación de Normas de la SB, Libro II (normas de control para el sistema de seguridad social), Título IV, Capítulo I. Trámite: <a href="https://www.gob.ec/sb/tramites/calificacion-actuarios" target="_blank" rel="noopener">https://www.gob.ec/sb/tramites/calificacion-actuarios</a> (sin costo, presencial en Quito, según el resumen del buscador).</li>
-<li>Persona natural: título de tercer nivel en ciencias actuariales (o cuarto nivel en ciencias actuariales), registrado en SENESCYT, y ser ecuatoriano mayor de edad. Persona jurídica: constituida en el país, con objeto social que permita servicios actuariales y al día en obligaciones societarias y patronales. [verificado parcialmente, mismo motivo]</li>
-<li>Quién lo necesita: quien haga valuaciones para fondos de pensiones, cesantía y entidades de seguridad social (por ejemplo, fondos complementarios, ISSPOL, cesantía). Volrisk afirma estar calificada por ambas superintendencias [verificado como afirmación de su sitio, no contrastada con el registro].</li>
+<li>Persona natural: título de tercer nivel en ciencias actuariales (o cuarto nivel en ciencias actuariales), registrado en SENESCYT, y ser ecuatoriano mayor de edad. Persona jurídica: constituida en el país, con objeto social que permita servicios actuariales y al día en obligaciones societarias y patronales. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">parcialmente, mismo motivo</small></li>
+<li>Quién lo necesita: quien haga valuaciones para fondos de pensiones, cesantía y entidades de seguridad social (por ejemplo, fondos complementarios, ISSPOL, cesantía). Volrisk afirma estar calificada por ambas superintendencias <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">como afirmación de su sitio, no contrastada con el registro</small>.</li>
 </ul>
 <h3 id="2-2-sri-deducibilidad-de-la-provision-y-por-que-exige-estudio-actuarial">2.2 SRI: deducibilidad de la provisión y por qué exige estudio actuarial</h3>
 <ul>
-<li>Texto legal histórico (num. 13 del art. 10 LRTI) exige provisiones «<strong>actuarialmente formuladas por empresas especializadas o por profesionales en la materia</strong>». Citado en la Resolución NAC-DGERCGC21-00000056 (Registro Oficial 2.º Supl. 596, 13-dic-2021), que además dice que el monto deducible «corresponderá al valor que el estudio actuarial establezca» y que quien hizo el cálculo debe <strong>mantener el estudio disponible</strong> ante requerimientos de los organismos de control (Reglamento LRTI, art. 28). [verificado: leí el PDF] <a href="https://asobanca.org.ec/wp-content/uploads/2021/12/Res.-Nro.-NAC-DGERCGC21-00000056-Reglas-generales-para-deducibilidad-de-provisiones-para-atender-el-pago-de-pensiones-jubilares-patronales.pdf" target="_blank" rel="noopener">https://asobanca.org.ec/wp-content/uploads/2021/12/Res.-Nro.-NAC-DGERCGC21-00000056-Reglas-generales-para-deducibilidad-de-provisiones-para-atender-el-pago-de-pensiones-jubilares-patronales.pdf</a> (copia oficial en sri.gob.ec, id 3a5aa9ea-cfee-46d2-8005-982f723e6154).</li>
-<li>Esa resolución aplicaba <strong>solo al ejercicio 2021</strong>. Según la Circular SRI NAC-DGECCGC23-00000006 (reportada por NMS Law, 30-jul-2023), desde 2022 las provisiones por desahucio y jubilación patronal son <strong>gasto no deducible</strong> en el ejercicio en que se registran; originan una diferencia temporaria y un activo por impuesto diferido que se usa al pagar; las provisiones no utilizadas se reversan contra ingresos en la misma proporción en que fueron deducibles. [verificado en <a href="https://nmslaw.com.ec/blog/2023/07/30/sri-dudas-deducibilidad-provisiones/" target="_blank" rel="noopener">https://nmslaw.com.ec/blog/2023/07/30/sri-dudas-deducibilidad-provisiones/</a> (abogados, fuente secundaria); no pude abrir la circular en sri.gob.ec]</li>
-<li>Actuaria publicó el 27-ago-2026 una tabla de evolución (hasta 2017 deducible; 2018-2020 no deducible hasta el pago; 2021 deducible con condiciones; 2022 en adelante no deducible con impuesto diferido) y cinco conciliaciones que revisa el SRI (movimiento del ejercicio, remediciones en ORI, respaldo profesional de la diferencia temporaria, etc.) <a href="https://actuaria.com/post/jubilacion-patronal-y-conciliacion-tributaria-las-cinco-revisiones-comunes-que-realiza-el-sri" target="_blank" rel="noopener">https://actuaria.com/post/jubilacion-patronal-y-conciliacion-tributaria-las-cinco-revisiones-comunes-que-realiza-el-sri</a> [verificado: es contenido de la propia firma, coincide con la circular citada por NMS Law].</li>
-<li><strong>Por qué importa para la demanda:</strong> aunque la provisión ya no ahorre impuesto de inmediato, el activo por impuesto diferido solo se sostiene con un estudio con fecha de medición, hipótesis y actuario identificados; sin él, el SRI puede glosar el diferido [inferido de la circular y del artículo de Actuaria]. No encontré una reforma del SRI de 2025-2026 sobre este punto; el texto consolidado vigente hay que confirmarlo en el SRI [no encontrado].</li>
-<li>Marco contable: NIC 19 / sección 28 de NIIF para pymes; obligatoriedad de NIIF por Resolución 08.G.DSC.010 de la SCVS [verificado en el resumen de un artículo académico, fuente primaria sin abrir]. Tasa de descuento: debate histórico por oficios de la SCVS (bonos corporativos ecuatorianos) [verificado en <a href="https://luis-chavez.com/documentos/Tasa-Descuento-LuisAChavez.pdf" target="_blank" rel="noopener">https://luis-chavez.com/documentos/Tasa-Descuento-LuisAChavez.pdf</a>, resultado del buscador]. Actuaria publica la tasa pasiva referencial de jun-2026 (5,46 %) como insumo [verificado en el resumen del buscador de su blog].</li>
+<li>Texto legal histórico (num. 13 del art. 10 LRTI) exige provisiones «<strong>actuarialmente formuladas por empresas especializadas o por profesionales en la materia</strong>». Citado en la Resolución NAC-DGERCGC21-00000056 (Registro Oficial 2.º Supl. 596, 13-dic-2021), que además dice que el monto deducible «corresponderá al valor que el estudio actuarial establezca» y que quien hizo el cálculo debe <strong>mantener el estudio disponible</strong> ante requerimientos de los organismos de control (Reglamento LRTI, art. 28). <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">leí el PDF</small> <a href="https://asobanca.org.ec/wp-content/uploads/2021/12/Res.-Nro.-NAC-DGERCGC21-00000056-Reglas-generales-para-deducibilidad-de-provisiones-para-atender-el-pago-de-pensiones-jubilares-patronales.pdf" target="_blank" rel="noopener">https://asobanca.org.ec/wp-content/uploads/2021/12/Res.-Nro.-NAC-DGERCGC21-00000056-Reglas-generales-para-deducibilidad-de-provisiones-para-atender-el-pago-de-pensiones-jubilares-patronales.pdf</a> (copia oficial en sri.gob.ec, id 3a5aa9ea-cfee-46d2-8005-982f723e6154).</li>
+<li>Esa resolución aplicaba <strong>solo al ejercicio 2021</strong>. Según la Circular SRI NAC-DGECCGC23-00000006 (reportada por NMS Law, 30-jul-2023), desde 2022 las provisiones por desahucio y jubilación patronal son <strong>gasto no deducible</strong> en el ejercicio en que se registran; originan una diferencia temporaria y un activo por impuesto diferido que se usa al pagar; las provisiones no utilizadas se reversan contra ingresos en la misma proporción en que fueron deducibles. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en <a href="https://nmslaw.com.ec/blog/2023/07/30/sri-dudas-deducibilidad-provisiones/" target="_blank" rel="noopener">https://nmslaw.com.ec/blog/2023/07/30/sri-dudas-deducibilidad-provisiones/</a> (abogados, fuente secundaria); no pude abrir la circular en sri.gob.ec</small></li>
+<li>Actuaria publicó el 27-ago-2026 una tabla de evolución (hasta 2017 deducible; 2018-2020 no deducible hasta el pago; 2021 deducible con condiciones; 2022 en adelante no deducible con impuesto diferido) y cinco conciliaciones que revisa el SRI (movimiento del ejercicio, remediciones en ORI, respaldo profesional de la diferencia temporaria, etc.) <a href="https://actuaria.com/post/jubilacion-patronal-y-conciliacion-tributaria-las-cinco-revisiones-comunes-que-realiza-el-sri" target="_blank" rel="noopener">https://actuaria.com/post/jubilacion-patronal-y-conciliacion-tributaria-las-cinco-revisiones-comunes-que-realiza-el-sri</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">es contenido de la propia firma, coincide con la circular citada por NMS Law</small>.</li>
+<li><strong>Por qué importa para la demanda:</strong> aunque la provisión ya no ahorre impuesto de inmediato, el activo por impuesto diferido solo se sostiene con un estudio con fecha de medición, hipótesis y actuario identificados; sin él, el SRI puede glosar el diferido <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span><small class="tag_rest">de la circular y del artículo de Actuaria</small>. No encontré una reforma del SRI de 2025-2026 sobre este punto; el texto consolidado vigente hay que confirmarlo en el SRI <span class="tag tag-info"><i class="fa-solid fa-circle-question"></i>no encontrado</span>.</li>
+<li>Marco contable: NIC 19 / sección 28 de NIIF para pymes; obligatoriedad de NIIF por Resolución 08.G.DSC.010 de la SCVS <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en el resumen de un artículo académico, fuente primaria sin abrir</small>. Tasa de descuento: debate histórico por oficios de la SCVS (bonos corporativos ecuatorianos) <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en <a href="https://luis-chavez.com/documentos/Tasa-Descuento-LuisAChavez.pdf" target="_blank" rel="noopener">https://luis-chavez.com/documentos/Tasa-Descuento-LuisAChavez.pdf</a>, resultado del buscador</small>. Actuaria publica la tasa pasiva referencial de jun-2026 (5,46 %) como insumo <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en el resumen del buscador de su blog</small>.</li>
 </ul>
 <h3 id="2-3-cambios-2025-2026-que-mueven-la-demanda">2.3 Cambios 2025-2026 que mueven la demanda</h3>
 <div class="tabla"><table><thead><tr>
@@ -156,62 +217,62 @@ Etiquetas: <strong>[verificado]</strong> = leído en la fuente citada (página o
 <td><strong>Reforma de la jubilación patronal</strong> (art. 216 Código del Trabajo)</td>
 <td>El Ministerio de Trabajo propuso el 29-abr-2025 ante el Consejo Nacional de Trabajo y Salarios que todo trabajador con 25 años acumulados (continuos o no) tenga derecho, con un fideicomiso administrado por el Biess y aportes de empleador y trabajador; los porcentajes los definiría un estudio actuarial del IESS. Plazos de 90 a 120 días y mesas técnicas. Un análisis de LEXIS del 24-abr-2026 la sigue tratando como propuesta pendiente (fondo de ahorro laboral administrado por el IESS). No hallé aprobación ni proyecto de ley en firme.</td>
 <td>Incertidumbre: las empresas necesitan escenarios y valuaciones de sensibilidad; si se aprueba, habría demanda nueva de estudios de transición.</td>
-<td>[verificado la propuesta] <a href="https://www.elcomercio.com/actualidad/negocios/jubilacion-patronal-ecuador-gobierno-propone-reforma-fideicomiso/" target="_blank" rel="noopener">https://www.elcomercio.com/actualidad/negocios/jubilacion-patronal-ecuador-gobierno-propone-reforma-fideicomiso/</a> y <a href="https://www.lexis.com.ec/blog/laboral/la-reforma-a-la-jubilacion-patronal-y-su-impacto-en-la-contratacion-formal-y-el-desempleo-en-el-ecuador" target="_blank" rel="noopener">https://www.lexis.com.ec/blog/laboral/la-reforma-a-la-jubilacion-patronal-y-su-impacto-en-la-contratacion-formal-y-el-desempleo-en-el-ecuador</a>; estado final [no encontrado]</td>
+<td><span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">la propuesta</small> <a href="https://www.elcomercio.com/actualidad/negocios/jubilacion-patronal-ecuador-gobierno-propone-reforma-fideicomiso/" target="_blank" rel="noopener">https://www.elcomercio.com/actualidad/negocios/jubilacion-patronal-ecuador-gobierno-propone-reforma-fideicomiso/</a> y <a href="https://www.lexis.com.ec/blog/laboral/la-reforma-a-la-jubilacion-patronal-y-su-impacto-en-la-contratacion-formal-y-el-desempleo-en-el-ecuador" target="_blank" rel="noopener">https://www.lexis.com.ec/blog/laboral/la-reforma-a-la-jubilacion-patronal-y-su-impacto-en-la-contratacion-formal-y-el-desempleo-en-el-ecuador</a>; estado final <span class="tag tag-info"><i class="fa-solid fa-circle-question"></i>no encontrado</span></td>
 </tr>
 <tr>
 <td><strong>Reforma laboral 2026</strong></td>
 <td>Ministro Harold Burbano: tres ejes (vida jurídica de sindicatos, visto bueno, herramientas de empleo) y posible reforma integral del Código; primeros cambios por acuerdo ministerial (se cita MDT-2026-046, cuestionado). El Gobierno dice que el Código permite más de 40 formas contractuales.</td>
 <td>Efecto indirecto: cambia el despido, la rotación y los contratos, que son supuestos del estudio (rotación, desahucio, despido intempestivo).</td>
-<td>[verificado] <a href="https://www.eldiario.ec/ecuador/reformas-laborales-en-ecuador-tres-cambios-16032026/" target="_blank" rel="noopener">https://www.eldiario.ec/ecuador/reformas-laborales-en-ecuador-tres-cambios-16032026/</a> ; <a href="https://www.expreso.ec/politica/ministro-burbano-habla-reforma-integral-codigo-trabajo-llegara-asamblea-283490.html" target="_blank" rel="noopener">https://www.expreso.ec/politica/ministro-burbano-habla-reforma-integral-codigo-trabajo-llegara-asamblea-283490.html</a></td>
+<td><span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span> <a href="https://www.eldiario.ec/ecuador/reformas-laborales-en-ecuador-tres-cambios-16032026/" target="_blank" rel="noopener">https://www.eldiario.ec/ecuador/reformas-laborales-en-ecuador-tres-cambios-16032026/</a> ; <a href="https://www.expreso.ec/politica/ministro-burbano-habla-reforma-integral-codigo-trabajo-llegara-asamblea-283490.html" target="_blank" rel="noopener">https://www.expreso.ec/politica/ministro-burbano-habla-reforma-integral-codigo-trabajo-llegara-asamblea-283490.html</a></td>
 </tr>
 <tr>
 <td><strong>Precedente de la Corte Nacional</strong></td>
 <td>Resolución 07-2021 (CNJ): criterio unificado sobre la base de la jubilación patronal (remuneración frente a RBU). Criterio de 2025 sobre desahucio en retiros voluntarios mencionado por una calculadora.</td>
 <td>Eleva el riesgo de errores de cálculo; vende «revisión de cálculo/finiquitos».</td>
-<td>[verificado en resumen del buscador]</td>
+<td><span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en resumen del buscador</small></td>
 </tr>
 <tr>
 <td><strong>Estudio actuarial del IESS (corte dic-2024)</strong></td>
 <td>Déficit actuarial estimado de USD 168.543 millones; reservas del fondo de pensiones podrían durar hasta 2028; propuesta de cambiar requisitos y fórmula de cálculo de pensiones; tasa de sustitución global 86,6 %.</td>
 <td>Ruido mediático alto sobre jubilación en general; atrae búsquedas del tema pero no son compradores directos. Los estudios fueron revisados por un actuario externo contratado vía BID.</td>
-<td>[verificado] <a href="https://www.primicias.ec/economia/pensiones-ecuador-cambios-estudio-actuarial-iess-sueldos-jubilacion-139027/" target="_blank" rel="noopener">https://www.primicias.ec/economia/pensiones-ecuador-cambios-estudio-actuarial-iess-sueldos-jubilacion-139027/</a></td>
+<td><span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span> <a href="https://www.primicias.ec/economia/pensiones-ecuador-cambios-estudio-actuarial-iess-sueldos-jubilacion-139027/" target="_blank" rel="noopener">https://www.primicias.ec/economia/pensiones-ecuador-cambios-estudio-actuarial-iess-sueldos-jubilacion-139027/</a></td>
 </tr>
 <tr>
 <td><strong>Tablas de mortalidad IESS 2020</strong></td>
 <td>Publicadas por el IESS, elaboradas con Risko Actuarios (contrato 2023, datos 2012-2020).</td>
 <td>Base técnica nueva; las firmas deben actualizar hipótesis. Si las usa el estudio de jubilación patronal no quedó verificado.</td>
-<td>[verificado la tabla] <a href="https://iess.gob.ec/documents/10162/28917097/Tablas_Mortalidad_IESS_2020_es-signed-signed.pdf" target="_blank" rel="noopener">https://iess.gob.ec/documents/10162/28917097/Tablas_Mortalidad_IESS_2020_es-signed-signed.pdf</a> ; su uso en estudios empresariales [no verificado]</td>
+<td><span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">la tabla</small> <a href="https://iess.gob.ec/documents/10162/28917097/Tablas_Mortalidad_IESS_2020_es-signed-signed.pdf" target="_blank" rel="noopener">https://iess.gob.ec/documents/10162/28917097/Tablas_Mortalidad_IESS_2020_es-signed-signed.pdf</a> ; su uso en estudios empresariales [no verificado]</td>
 </tr>
 <tr>
 <td><strong>Ley Biess (sept-2025)</strong></td>
 <td>La Asamblea aprobó una ley que permite al Biess endeudarse con activos de afiliados.</td>
 <td>Desconfianza hacia un fondo administrado por el Biess; afecta el debate de la reforma.</td>
-<td>[verificado en resumen del buscador]</td>
+<td><span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en resumen del buscador</small></td>
 </tr>
 <tr>
 <td><strong>Alza salarial 2026</strong></td>
 <td>Nota de Expreso sobre alza salarial 2026 con cambios al visto bueno e incentivos para empresas.</td>
-<td>La remuneración básica sube los costos y la base de las provisiones [inferido].</td>
+<td>La remuneración básica sube los costos y la base de las provisiones <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span>.</td>
 <td><a href="https://www.expreso.ec/actualidad/economia/ecuador-alza-salarial-2026-incluye-cambios-al-visto-bueno-e-incentivos-para-empresas-267282.html" target="_blank" rel="noopener">https://www.expreso.ec/actualidad/economia/ecuador-alza-salarial-2026-incluye-cambios-al-visto-bueno-e-incentivos-para-empresas-267282.html</a> (solo título leído)</td>
 </tr>
 <tr>
 <td><strong>NIC 19 / NIIF pymes</strong></td>
 <td>No se halló cambio normativo de 2025-2026 para Ecuador. Un estudio citado dice que menos de la mitad de las organizaciones cumplen NIC 19; en pymes de Cotopaxi la mayoría no provisionó.</td>
 <td>Mercado sin atender: muchas pymes no hacen estudio.</td>
-<td>[verificado en resumen del buscador; fuentes académicas]</td>
+<td><span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en resumen del buscador; fuentes académicas</small></td>
 </tr>
 </tbody></table></div>
 <h3 id="2-4-temporada-alta">2.4 Temporada alta</h3>
 <ul>
-<li>Las firmas venden estudios con corte al <strong>31-dic</strong> (cierre contable y fiscal) y los entregan antes de la auditoría externa y del balance. Actuaria mismo ofrece un artículo con tasa pasiva referencial de <strong>junio</strong>, lo que sugiere corte intermedio para algunos clientes. [inferido: no encontré una fuente que diga «temporada alta» en esas palabras; se deduce del cierre fiscal 31-dic, de que el estudio alimenta los estados financieros y de la conciliación tributaria del impuesto a la renta que se presenta en el primer semestre.]</li>
-<li>Evidencia de actividad estacional: el estudio de la PUCE se elabora cada año con corte 31-dic (2020, 2021, 2022) [verificado]. Para medir estacionalidad de búsquedas hay que usar Google Trends (no consultado: pendiente).</li>
+<li>Las firmas venden estudios con corte al <strong>31-dic</strong> (cierre contable y fiscal) y los entregan antes de la auditoría externa y del balance. Actuaria mismo ofrece un artículo con tasa pasiva referencial de <strong>junio</strong>, lo que sugiere corte intermedio para algunos clientes. <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span><small class="tag_rest">no encontré una fuente que diga «temporada alta» en esas palabras; se deduce del cierre fiscal 31-dic, de que el estudio alimenta los estados financieros y de la conciliación tributaria del impuesto a la renta que se presenta en el primer semestre.</small></li>
+<li>Evidencia de actividad estacional: el estudio de la PUCE se elabora cada año con corte 31-dic (2020, 2021, 2022) <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span>. Para medir estacionalidad de búsquedas hay que usar Google Trends (no consultado: pendiente).</li>
 </ul>
 <hr>
 <h2 id="parte-3-tamano-y-estructura-del-mercado">PARTE 3. Tamaño y estructura del mercado</h2>
 <h3 id="3-1-cuantas-firmas-calificadas">3.1 Cuántas firmas calificadas</h3>
 <ul>
 <li><strong>No encontrado.</strong> No hallé un listado público de actuarios o firmas calificadas por la SCVS ni por la SB. La SCVS solo publica el trámite; no confirmé si hay un registro consultable.</li>
-<li>Proxy de la oferta de profesionales: la ficha GAIN de Milliman/UNDP para Ecuador no da cifras de actuarios; reporta una primera maestría en ciencias actuariales con <strong>14 graduados</strong> y una segunda promoción de <strong>18</strong> que inicia en octubre de 2026 (PUCE, EPN, AEACT y FEDESEG). Un artículo de la SOA (2022) dice que la profesión «no es muy conocida» en el país. [verificado en resumen del buscador] <a href="https://www.milliman.com/en/milliman-undp-global-actuarial-initiative/ecuador-fact-sheet" target="_blank" rel="noopener">https://www.milliman.com/en/milliman-undp-global-actuarial-initiative/ecuador-fact-sheet</a></li>
+<li>Proxy de la oferta de profesionales: la ficha GAIN de Milliman/UNDP para Ecuador no da cifras de actuarios; reporta una primera maestría en ciencias actuariales con <strong>14 graduados</strong> y una segunda promoción de <strong>18</strong> que inicia en octubre de 2026 (PUCE, EPN, AEACT y FEDESEG). Un artículo de la SOA (2022) dice que la profesión «no es muy conocida» en el país. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en resumen del buscador</small> <a href="https://www.milliman.com/en/milliman-undp-global-actuarial-initiative/ecuador-fact-sheet" target="_blank" rel="noopener">https://www.milliman.com/en/milliman-undp-global-actuarial-initiative/ecuador-fact-sheet</a></li>
 <li>Firmas visibles en los resultados (todas con sitio propio, autodeclaradas):</li>
 </ul>
 <div class="tabla"><table><thead><tr>
@@ -276,21 +337,21 @@ Etiquetas: <strong>[verificado]</strong> = leído en la fuente citada (página o
 </tr>
 </tbody></table></div>
 <ul>
-<li>Cobertura: al menos <strong>9 oferentes visibles</strong>, de los cuales 5 son firmas actuariales «puras» y 2-3 son auditoras o consultoras generales con servicio actuarial. El mercado visible es pequeño y concentrado en Quito [inferido de lo visible; puede haber actores no indexados].</li>
+<li>Cobertura: al menos <strong>9 oferentes visibles</strong>, de los cuales 5 son firmas actuariales «puras» y 2-3 son auditoras o consultoras generales con servicio actuarial. El mercado visible es pequeño y concentrado en Quito <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span><small class="tag_rest">de lo visible; puede haber actores no indexados</small>.</li>
 </ul>
 <h3 id="3-2-tendencias">3.2 Tendencias</h3>
 <ul>
-<li><strong>Calculadoras web como gancho de captación</strong>: Actuaria (12 calculadoras, incluida «Calculadora de jubilación patronal 2026»), Volrisk (subdominio propio), Iceberg (calculadora de provisión NIC 19 para empresas) [verificado]. Además calculadoras de terceros (hacecuentas, CalculaEcuador, advise.ec, Tagline) que atraen tráfico de personas naturales.</li>
-<li><strong>Software y automatización</strong>: un repositorio abierto en GitHub («Sistema-Valuador-Actuarial») ofrece motor de cálculo NIC 19 con arts. 185 y 216 [verificado en el resultado]; Actuaria habla de «calculadoras automatizadas a su servicio» [verificado título]. Riesgo de commoditización del cálculo base [inferido].</li>
-<li><strong>Servicios de segundo nivel</strong> sobre el estudio: conciliación tributaria, acompañamiento en determinaciones del SRI, RHST/«informe de trazabilidad» (Iceberg), partidas conciliatorias y análisis de ORI (Logaritmo), finiquitos de jubilación patronal (Actuaria y Logaritmo) [verificado en sus sitios]. La competencia se mueve del cálculo hacia el <strong>respaldo tributario</strong>.</li>
+<li><strong>Calculadoras web como gancho de captación</strong>: Actuaria (12 calculadoras, incluida «Calculadora de jubilación patronal 2026»), Volrisk (subdominio propio), Iceberg (calculadora de provisión NIC 19 para empresas) <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span>. Además calculadoras de terceros (hacecuentas, CalculaEcuador, advise.ec, Tagline) que atraen tráfico de personas naturales.</li>
+<li><strong>Software y automatización</strong>: un repositorio abierto en GitHub («Sistema-Valuador-Actuarial») ofrece motor de cálculo NIC 19 con arts. 185 y 216 <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en el resultado</small>; Actuaria habla de «calculadoras automatizadas a su servicio» <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">título</small>. Riesgo de commoditización del cálculo base <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span>.</li>
+<li><strong>Servicios de segundo nivel</strong> sobre el estudio: conciliación tributaria, acompañamiento en determinaciones del SRI, RHST/«informe de trazabilidad» (Iceberg), partidas conciliatorias y análisis de ORI (Logaritmo), finiquitos de jubilación patronal (Actuaria y Logaritmo) <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en sus sitios</small>. La competencia se mueve del cálculo hacia el <strong>respaldo tributario</strong>.</li>
 <li><strong>Contenido técnico y de actualidad</strong>: Actuaria y Volrisk publican blog; Actuaria «Insights N.º 1» (jun-2026) y artículos sobre SRI (ago-2026).</li>
 </ul>
 <h3 id="3-3-senales-de-guerra-de-precios-o-de-canal">3.3 Señales de guerra de precios o de canal</h3>
 <ul>
-<li><strong>Guerra de precios: no encontrado.</strong> Ninguna firma publica tarifa; el mercado compite por cotización. Sin precios públicos no se puede medir; Iceberg promete respuesta en 24 horas (señal de velocidad comercial) [verificado como afirmación del resumen del buscador].</li>
-<li><strong>Alianzas con aseguradoras o corredores (Kcer Seguros): no encontrado.</strong> La búsqueda no halló ninguna alianza entre Kcer (agencia/corredora con sede en Riobamba y sucursales en Quito y Ambato) y una firma actuarial. La premisa no se pudo confirmar. <a href="https://www.emis.com/php/company-profile/EC/Kcer_SA_en_4913424.html" target="_blank" rel="noopener">https://www.emis.com/php/company-profile/EC/Kcer_SA_en_4913424.html</a> [verificado: solo datos corporativos de Kcer].</li>
-<li><strong>Contadores y auditores como prescriptores:</strong> el estudio acaba en la nota a los estados financieros y en la conciliación tributaria, que hacen contadores y auditores. Hay auditoras que ofrecen el estudio ellas mismas (ABALT, Patco, Jauditag) y estudios de firmas de auditoría que explican la deducibilidad (Moore Ecuador, EY, Andersen, NMS Law) [verificado que existen esos contenidos; que sean un canal de referidos es inferido: no encontré programas de referidos declarados].</li>
-<li><strong>Cliente institucional:</strong> Actuaria elaboró el estudio actuarial del proyecto de ley del ISSPOL (resumen publicado en isspol.org.ec, jul-2025) [verificado en el resultado]; Risko firma las tablas del IESS y la revisión de valuaciones; la PUCE contrata estudios anuales a ACTUARIA S.A. [verificado]. El segmento institucional/estatal es un canal distinto del empresarial.</li>
+<li><strong>Guerra de precios: no encontrado.</strong> Ninguna firma publica tarifa; el mercado compite por cotización. Sin precios públicos no se puede medir; Iceberg promete respuesta en 24 horas (señal de velocidad comercial) <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">como afirmación del resumen del buscador</small>.</li>
+<li><strong>Alianzas con aseguradoras o corredores (Kcer Seguros): no encontrado.</strong> La búsqueda no halló ninguna alianza entre Kcer (agencia/corredora con sede en Riobamba y sucursales en Quito y Ambato) y una firma actuarial. La premisa no se pudo confirmar. <a href="https://www.emis.com/php/company-profile/EC/Kcer_SA_en_4913424.html" target="_blank" rel="noopener">https://www.emis.com/php/company-profile/EC/Kcer_SA_en_4913424.html</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">solo datos corporativos de Kcer</small>.</li>
+<li><strong>Contadores y auditores como prescriptores:</strong> el estudio acaba en la nota a los estados financieros y en la conciliación tributaria, que hacen contadores y auditores. Hay auditoras que ofrecen el estudio ellas mismas (ABALT, Patco, Jauditag) y estudios de firmas de auditoría que explican la deducibilidad (Moore Ecuador, EY, Andersen, NMS Law) <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">que existen esos contenidos; que sean un canal de referidos es inferido: no encontré programas de referidos declarados</small>.</li>
+<li><strong>Cliente institucional:</strong> Actuaria elaboró el estudio actuarial del proyecto de ley del ISSPOL (resumen publicado en isspol.org.ec, jul-2025) <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en el resultado</small>; Risko firma las tablas del IESS y la revisión de valuaciones; la PUCE contrata estudios anuales a ACTUARIA S.A. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span>. El segmento institucional/estatal es un canal distinto del empresarial.</li>
 </ul>
 <hr>
 <h2 id="datos-que-no-pude-obtener">Datos que no pude obtener</h2>
@@ -303,6 +364,6 @@ Etiquetas: <strong>[verificado]</strong> = leído en la fuente citada (página o
 <li>Contenido de los micrositios de Volrisk (error de certificado al descargar).</li>
 <li>Estacionalidad medida (Google Trends) y la norma primaria que exija calificación del actuario en estudios no regulados de seguros.</li>
 </ol>
-</main></div>
-</body>
-</html>
+</article></main></div>
+<footer class="foot"><span><b>Actuaria Consultores</b> · Datos de respaldo</span><span>23-dic-2026 · Sin indexar</span></footer>
+</body></html>
