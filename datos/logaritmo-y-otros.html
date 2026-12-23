@@ -4,59 +4,120 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Datos de respaldo: Logaritmo y otros</title>
+<title>Quito: Logaritmo y otros</title>
+<link rel="icon" type="image/png" href="https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a9883c0a48926ccd2c2e1f4_Light.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&family=Prompt:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
 <style>
-:root{--navy:#151f47;--indigo:#4c64d9;--bg:#f3f6fc;--card:#fff;--line:#d9e0f0;--text:#1d2440;--muted:#5b6585;--orange:#df5e2d}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 Nunito,system-ui,sans-serif}
-header.top{background:var(--navy);color:#fff;padding:28px 20px}
-header.top .in{max-width:1100px;margin:0 auto}
-header.top small{color:#ffbba1;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
-header.top p{margin:6px 0 0;color:#c9d2f3}
-.wrap{max-width:1100px;margin:0 auto;padding:24px 20px 80px;display:grid;grid-template-columns:230px minmax(0,1fr);gap:32px}
-.toc{position:sticky;top:16px;align-self:start;display:flex;flex-direction:column;gap:2px;font-size:14px;max-height:calc(100vh - 32px);overflow:auto}
-.toc strong{color:var(--navy);margin-bottom:6px}
-.toc a{color:var(--muted);text-decoration:none;padding:4px 8px;border-left:2px solid var(--line)}
-.toc a:hover{color:var(--indigo);border-color:var(--indigo)}
-main{overflow-wrap:anywhere}.solo{grid-template-columns:minmax(0,1fr)}
-main{background:var(--card);border-radius:20px;padding:12px 36px 36px;box-shadow:0 10px 30px rgba(21,31,71,.08);min-width:0}
-h1{display:none}
-h2{color:var(--navy);font-size:1.6rem;margin:2.2em 0 .5em;padding-top:.4em;border-top:1px solid var(--line)}
-h2:first-of-type{border-top:0}
-h3{color:var(--navy);font-size:1.2rem;margin:1.8em 0 .4em}
-h4{color:var(--indigo);margin:1.4em 0 .3em}
-a{color:var(--indigo)}
-hr{border:0;border-top:1px solid var(--line);margin:2em 0}
-code{background:#eef1fa;padding:1px 6px;border-radius:6px;font-size:.9em}
-blockquote{margin:1em 0;padding:.4em 1em;border-left:4px solid var(--orange);background:#fff6f2;border-radius:0 10px 10px 0}
-.tabla{overflow-x:auto;margin:1em 0;border:1px solid var(--line);border-radius:12px}
-table{border-collapse:collapse;width:100%;font-size:14px;min-width:560px}
-th{background:var(--navy);color:#fff;text-align:left;padding:10px 12px;position:sticky;top:0}
-td{padding:9px 12px;border-top:1px solid var(--line);vertical-align:top}
-tr:nth-child(even) td{background:#f8faff}
-li{margin:.25em 0}
-@media(max-width:860px){.wrap{grid-template-columns:minmax(0,1fr);padding:16px 12px 60px}.toc a{white-space:normal}header.top h2{font-size:1.4rem!important}.toc{position:static;flex-direction:row;flex-wrap:wrap;max-height:none}.toc strong{width:100%}main{padding:4px 18px 28px}}
-</style>
+@font-face{font-family:"Lemon Milk Pro";src:url("https://webflow-files-prod.global.ssl.fastly.net/6967c96e0fba2ea4f94d3c69/fonts/6aeba20ae9d18b17fe9e2840-lemon-milk-pro-400.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Lemon Milk Pro";src:url("https://webflow-files-prod.global.ssl.fastly.net/6967c96e0fba2ea4f94d3c69/fonts/6aeba20a563b6dd8d197f85f-lemon-milk-pro-700.woff2") format("woff2");font-weight:700;font-display:swap}
+:root{--f-display:"Lemon Milk Pro",Tahoma,sans-serif;--f-sub:Nunito,system-ui,sans-serif;--f-body:Prompt,system-ui,sans-serif;
+--navy:#151f47;--indigo:#4c64d9;--blue:#3061aa;--orange:#df5e2d;--orange-text:#a8431c;--orange-soft:#ffbba1;--bg:#f3f6fc;--box:#e8ecf4;--page:#e6eaf2;
+--ink-2:rgba(21,31,71,.78);--ink-3:rgba(21,31,71,.58);--line:rgba(21,31,71,.1);
+--ok:#1b5e20;--ok-bg:rgba(76,175,80,.16);--warn:#663c00;--warn-bg:rgba(255,179,0,.2);--bad:#5f2120;--bad-bg:rgba(229,57,53,.13);--info:#2f5fcc;--info-bg:rgba(76,100,217,.13);
+--neu:10px 10px 26px rgba(15,23,42,.08),-10px -10px 24px rgba(255,255,255,.9);--neu-sm:4px 4px 10px rgba(15,23,42,.07),-4px -4px 10px rgba(255,255,255,.9)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--page);color:var(--navy);font:400 15.5px/1.7 var(--f-body);-webkit-font-smoothing:antialiased}
+a{color:var(--blue);text-underline-offset:3px}a:hover{color:var(--indigo)}
+a[target=_blank]::after{content:"\f35d";font-family:"Font Awesome 6 Free";font-weight:900;font-size:.7em;margin-left:.35em;opacity:.7}
+code{font-family:ui-monospace,Consolas,monospace;font-size:.84em;background:rgba(21,31,71,.06);border-radius:6px;padding:.1em .4em;overflow-wrap:anywhere}
+h1,h2,h3,h4{margin:0;color:var(--navy);line-height:1.2;font-family:var(--f-sub)}
+p{margin:0 0 12px}ul,ol{margin:0 0 12px;padding-left:22px}li{margin-bottom:6px}strong{font-weight:600}
+/* cover */
+.cover{position:relative;overflow:hidden;background:var(--bg)}
+.cover_bg{position:absolute;inset:0;background:url("https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a831672361773e17ee3358b_background.png") center/620px;opacity:.5}
+.cover_glow{position:absolute;inset:0;background:radial-gradient(900px 520px at 90% -10%,rgba(76,100,217,.18),transparent 60%),radial-gradient(700px 420px at -5% 105%,rgba(223,94,45,.14),transparent 60%)}
+.cover_in{position:relative;max-width:1240px;margin:0 auto;padding:30px 28px 56px}
+.cover_top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:46px}
+.cover_logo{height:36px;width:auto;display:block}
+.pill{display:inline-flex;align-items:center;gap:9px;padding:10px 18px;border-radius:999px;background:var(--navy);color:#fff;font:800 14px var(--f-sub);text-decoration:none;box-shadow:var(--neu-sm)}
+.pill:hover{background:var(--indigo);color:#fff}.pill.alt{background:var(--bg);color:var(--navy)}.pill.alt:hover{background:var(--box);color:var(--navy)}
+.pill::after{display:none!important}
+.cover_grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center}
+.eyebrow{display:flex;align-items:center;gap:14px;font:900 11px var(--f-sub);letter-spacing:.22em;text-transform:uppercase;color:var(--orange-text);margin:0 0 12px}
+.eyebrow::before{content:"";width:36px;height:2px;background:var(--orange)}
+.cover h1{font:700 clamp(32px,4.6vw,56px)/1.08 var(--f-display);letter-spacing:-.5px;margin:0 0 18px}
+.cover h1 span{color:var(--orange)}
+.cover_lead{font-size:18px;color:var(--ink-2);max-width:620px;margin:0 0 26px}
+.cover_cta{display:flex;flex-wrap:wrap;gap:12px}
+.video{background:var(--box);border-radius:24px;box-shadow:var(--neu);padding:12px}
+.video video{display:block;width:100%;border-radius:16px;background:var(--navy);aspect-ratio:16/9}
+.video figcaption{display:flex;align-items:center;gap:10px;padding:12px 6px 2px;font:700 13.5px var(--f-sub);color:var(--ink-2)}
+.video figcaption i{color:var(--orange)}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:40px}
+.kpi{position:relative;background:var(--box);border-radius:18px;padding:18px 18px 16px;box-shadow:var(--neu-sm)}
+.kpi>i{position:absolute;top:16px;right:16px;color:rgba(223,94,45,.6);font-size:17px}
+.kpi b{display:block;font:700 34px/1.05 var(--f-display);color:var(--navy)}
+.kpi span{display:block;margin-top:6px;font-size:13.5px;color:var(--ink-2);line-height:1.4}
+/* layout */
+.layout{max-width:1320px;margin:0 auto;padding:34px 24px 40px;display:grid;grid-template-columns:240px minmax(0,1fr);gap:34px;align-items:start}
+.layout.solo{grid-template-columns:minmax(0,1fr)}
+main{min-width:0;overflow-wrap:anywhere}
+.toc{position:sticky;top:18px;max-height:calc(100vh - 36px);overflow:auto;padding:18px 12px;background:var(--bg);border-radius:18px;box-shadow:var(--neu-sm)}
+.toc_title{font:900 11px var(--f-sub);letter-spacing:.2em;text-transform:uppercase;color:var(--ink-3);margin:0 8px 10px}
+.toc ol{list-style:none;margin:0;padding:0;counter-reset:toc}.toc li{margin:0;counter-increment:toc}
+.toc a{display:flex;gap:10px;align-items:baseline;padding:6px 8px;border-radius:10px;font:700 13.5px var(--f-sub);color:var(--ink-2);text-decoration:none}
+.toc a::before{content:counter(toc,decimal-leading-zero);font-size:11px;font-weight:900;color:var(--ink-3);min-width:18px}
+.toc a:hover{background:var(--box);color:var(--navy)}.toc a.on{background:var(--navy);color:#fff}.toc a.on::before{color:var(--orange-soft)}
+/* sheets */
+.sec{background:var(--bg);border-radius:22px;box-shadow:var(--neu);padding:24px 44px 30px;margin-bottom:28px}
+.sheet_head{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-bottom:14px;margin-bottom:26px;border-bottom:1px solid var(--line)}
+.sheet_head img{height:22px;width:auto;display:block}
+.sheet_head span{font:900 11px var(--f-sub);letter-spacing:.22em;text-transform:uppercase;color:var(--ink-3)}
+.sec h2{display:flex;align-items:center;gap:16px;font:700 30px/1.15 var(--f-display);letter-spacing:-.5px;margin:0 0 20px}
+.h2_ico,.foda_ico{flex:none;width:48px;height:48px;border-radius:50%;display:inline-grid;place-items:center;background:rgba(223,94,45,.12);color:var(--orange);font-size:20px}
+.sec h3{display:flex;align-items:center;gap:12px;font:800 20px/1.25 var(--f-sub);margin:30px 0 10px}
+.sec h3::before{content:"\f111";font-family:"Font Awesome 6 Free";font-weight:900;font-size:9px;color:var(--orange)}
+#cada-competidor-en-detalle h3::before,#competencia-por-zona h3::before{content:"\f1ad";font-size:15px;width:34px;height:34px;border-radius:50%;display:inline-grid;place-items:center;background:rgba(223,94,45,.12)}
+.sec h4{font:800 16px var(--f-sub);color:var(--blue);margin:20px 0 6px}
+.sec>p,.sec>ul,.sec>ol{color:var(--ink-2)}
+.sec_resumen>ol{counter-reset:r;list-style:none;padding:0;display:grid;gap:12px}
+.sec_resumen>ol>li{counter-increment:r;position:relative;background:var(--box);border-radius:16px;box-shadow:var(--neu-sm);padding:16px 18px 14px 64px;margin:0}
+.sec_resumen>ol>li::before{content:counter(r);position:absolute;left:16px;top:14px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:var(--orange-soft);font:900 15px var(--f-sub)}
+hr{border:0;border-top:1px solid var(--line);margin:26px 0}
+blockquote{margin:14px 0;padding:6px 16px;border-left:4px solid var(--orange);background:rgba(223,94,45,.08);border-radius:0 12px 12px 0}
+.tabla{overflow-x:auto;margin:16px 0;border-radius:16px;background:var(--box);box-shadow:var(--neu-sm)}
+table{border-collapse:collapse;width:100%;font-size:13.8px;min-width:600px}
+th{background:var(--navy);color:#fff;text-align:left;padding:11px 14px;font:800 12.5px var(--f-sub);letter-spacing:.04em}
+td{padding:10px 14px;border-top:1px solid var(--line);vertical-align:top;color:var(--ink-2)}td:first-child{color:var(--navy);font-weight:600}
+tr:nth-child(even) td{background:rgba(255,255,255,.45)}
+.tag{display:inline-flex;align-items:center;gap:6px;font:800 11.5px var(--f-sub);letter-spacing:.03em;padding:2px 10px;border-radius:999px;margin:0 2px;vertical-align:middle;white-space:nowrap}
+.tag i{font-size:11px}.tag_rest{color:var(--ink-3);font-size:.82em;margin-left:2px}
+.tag-ok{background:var(--ok-bg);color:var(--ok)}.tag-warn{background:var(--warn-bg);color:var(--warn)}.tag-bad{background:var(--bad-bg);color:var(--bad)}.tag-info{background:var(--info-bg);color:var(--info)}
+.foda{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:10px 0 6px}
+.foda_card{position:relative;background:var(--box);border-radius:18px;box-shadow:var(--neu-sm);padding:20px 22px 12px;border-top:4px solid var(--orange)}
+.foda_card h3{margin-top:0;font-family:var(--f-display);font-weight:700;font-size:19px}.foda_card h3::before{display:none}
+.foda_card .foda_ico{position:absolute;right:16px;top:14px;width:42px;height:42px;font-size:17px}
+.foda_card ul{padding-left:20px;color:var(--ink-2);font-size:14.5px}
+.foda_f{border-color:#2e7d32}.foda_f .foda_ico{background:var(--ok-bg);color:var(--ok)}
+.foda_o{border-color:var(--indigo)}.foda_o .foda_ico{background:var(--info-bg);color:var(--info)}
+.foda_d{border-color:#ffb300}.foda_d .foda_ico{background:var(--warn-bg);color:var(--warn)}
+.foda_a{border-color:#e53935}.foda_a .foda_ico{background:var(--bad-bg);color:var(--bad)}
+.foot{max-width:1320px;margin:0 auto;padding:0 24px 50px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;color:var(--ink-3);font-size:13px}
+.foot b{font:900 13px var(--f-sub);color:var(--orange-text)}
+.dhead{background:var(--bg);box-shadow:var(--neu-sm)}.dhead .cover_in{padding:22px 28px}.dhead .cover_top{margin:0}
+@media(max-width:980px){.cover_grid{grid-template-columns:minmax(0,1fr)}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.layout{grid-template-columns:minmax(0,1fr);padding:20px 12px}.toc{position:static;max-height:none}.toc ol{display:flex;flex-wrap:wrap;gap:2px 6px}.foda{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.sec{padding:18px 18px 22px}.sec h2{font-size:22px;gap:12px}.h2_ico{width:40px;height:40px;font-size:16px}.cover_in{padding:22px 16px 40px}.cover_top{margin-bottom:30px}.pill{padding:9px 14px;font-size:13px}.sec_resumen>ol>li{padding:14px 14px 12px 56px}.kpi b{font-size:28px}}
+.dato{background:var(--bg);border-radius:22px;box-shadow:var(--neu);padding:14px 40px 34px}.dato h1{font:700 30px/1.15 var(--f-display);margin:20px 0}.dato h2{font:800 22px var(--f-sub);margin:34px 0 10px;padding-top:18px;border-top:1px solid var(--line)}@media(max-width:640px){.dato{padding:8px 16px 24px}}</style>
 </head>
 <body>
-<header class="top"><div class="in"><small>Uso interno · Actuaria Consultores</small><h2 style="color:#fff;border:0;margin:.2em 0 0;padding:0;font-size:1.9rem">Datos de respaldo: Logaritmo y otros</h2><p><a href="../index.html" style="color:#ffbba1">← Volver al informe</a></p></div></header>
-<div class="wrap solo"><main><h1 id="benchmark-competencia-quito-logaritmo-y-otros-competidores">Benchmark competencia Quito: Logaritmo y otros competidores</h1>
-<p>Fecha de captura: 2026-12-23. Solo información pública, sin sesión, sin formularios, sin mensajes. Etiquetas: <strong>[verificado]</strong> = leído por mí en la fuente citada; <strong>[inferido]</strong> = deducción mía, con la razón; «no encontrado» = no apareció en fuentes públicas accesibles.</p>
+<header class="dhead"><div class="cover_in"><div class="cover_top"><img class="cover_logo" src="https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a70bbec17f7fc765c2ea5d9_logo-actuaria.svg" alt="Actuaria Consultores"><a class="pill" href="../index.html"><i class="fa-solid fa-arrow-left"></i> Volver al informe</a></div></div></header>
+<div class="layout solo"><main><article class="dato"><h1 id="benchmark-competencia-quito-logaritmo-y-otros-competidores">Benchmark competencia Quito: Logaritmo y otros competidores</h1>
+<p>Fecha de captura: 2026-12-23. Solo información pública, sin sesión, sin formularios, sin mensajes. Etiquetas: <strong><span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></strong> = leído por mí en la fuente citada; <strong><span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span></strong> = deducción mía, con la razón; «no encontrado» = no apareció en fuentes públicas accesibles.</p>
 <p>Alcance: Parte A (ficha de Logaritmo) y Parte B (descubrimiento de otros competidores y sustitutos). No repite Volrisk, Iceberg Actuarial, Risko Actuarios ni HRSS Consulting, salvo cuando es necesario como referencia.</p>
 <hr>
 <h2 id="parte-a-ficha-de-logaritmo-consultoria-matematico-actuarial-duenas-loza">PARTE A. Ficha de Logaritmo Consultoría Matemático Actuarial (Dueñas Loza)</h2>
 <h3 id="a-0-resumen-en-8-lineas">A.0 Resumen en 8 líneas</h3>
 <ul>
-<li>Firma familiar de Quito, constituida en 1988, con oficina en el edificio Catalina Plaza. [verificado] (EMIS y su propio sitio).</li>
-<li>Sitio web <strong>logaritmoec.com</strong>, nuevo (publicado el 2024-11-08), en WordPress + Elementor Pro, hecho por la agencia Serendipia. [verificado]</li>
-<li>Desde julio de 2026 empujó fuerte el SEO de contenidos: 23 artículos, 12 con fecha de modificación en julio. [verificado el número; la fecha es de modificación, ver A.1]</li>
-<li>Su embudo es WhatsApp + cotización: no publica precios y su artículo «cuánto cuesta» no da cifras. [verificado]</li>
-<li>Mensaje central: «estudio listo para auditoría y el SRI», con cierre fiscal como fecha límite, y un ángulo tributario/contable (impuesto diferido, partidas conciliatorias, acompañamiento en revisiones del SRI). [verificado]</li>
-<li>Tiene un archivo <code>llms.txt</code> y su robots.txt lo permite expresamente: está optimizando para buscadores de IA. [verificado]</li>
-<li>Debilidades visibles: la página de «Guías actuariales» tiene texto de relleno «Lorem ipsum» a hoy; sin calculadora, sin portal de cliente, sin versión en inglés. [verificado]</li>
+<li>Firma familiar de Quito, constituida en 1988, con oficina en el edificio Catalina Plaza. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span> (EMIS y su propio sitio).</li>
+<li>Sitio web <strong>logaritmoec.com</strong>, nuevo (publicado el 2024-11-08), en WordPress + Elementor Pro, hecho por la agencia Serendipia. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></li>
+<li>Desde julio de 2026 empujó fuerte el SEO de contenidos: 23 artículos, 12 con fecha de modificación en julio. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">el número; la fecha es de modificación, ver A.1</small></li>
+<li>Su embudo es WhatsApp + cotización: no publica precios y su artículo «cuánto cuesta» no da cifras. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></li>
+<li>Mensaje central: «estudio listo para auditoría y el SRI», con cierre fiscal como fecha límite, y un ángulo tributario/contable (impuesto diferido, partidas conciliatorias, acompañamiento en revisiones del SRI). <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></li>
+<li>Tiene un archivo <code>llms.txt</code> y su robots.txt lo permite expresamente: está optimizando para buscadores de IA. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></li>
+<li>Debilidades visibles: la página de «Guías actuariales» tiene texto de relleno «Lorem ipsum» a hoy; sin calculadora, sin portal de cliente, sin versión en inglés. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></li>
 <li>Credenciales de la Superintendencia de Bancos (SB): las declara ellos mismos; no encontré un registro público que las confirme. [ver A.4]</li>
 </ul>
 <h3 id="a-1-sitio-web">A.1 Sitio web</h3>
@@ -153,24 +214,24 @@ li{margin:.25em 0}
 </tbody></table></div>
 <h3 id="a-2-plataformas-y-herramientas-digitales">A.2 Plataformas y herramientas digitales</h3>
 <ul>
-<li><strong>Calculadora online:</strong> no encontrada (ninguna página del sitemap lo sugiere). [verificado en los dos sitemaps]</li>
+<li><strong>Calculadora online:</strong> no encontrada (ninguna página del sitemap lo sugiere). <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en los dos sitemaps</small></li>
 <li><strong>Portal de clientes / login / app:</strong> no encontrado.</li>
-<li><strong>Entrega de datos:</strong> el proceso dice que comparten «un formato» para que el cliente entregue la nómina (no hay portal; es un archivo). <a href="https://logaritmoec.com/landing-jubilacion-patronal/" target="_blank" rel="noopener">https://logaritmoec.com/landing-jubilacion-patronal/</a> [verificado]</li>
-<li><strong>Atención:</strong> WhatsApp (+593 98 067 6202, botón flotante vía Joinchat), teléfono fijo (02) 3820-560, correo <a href="mailto:comercial@logaritmo.biz">comercial@logaritmo.biz</a>, formulario y chat. [verificado]</li>
-<li><strong>Redes:</strong> Facebook <a href="https://www.facebook.com/LogaritmoEC" target="_blank" rel="noopener">https://www.facebook.com/LogaritmoEC</a> · Instagram <a href="https://www.instagram.com/logaritmo_ec/" target="_blank" rel="noopener">https://www.instagram.com/logaritmo_ec/</a> · LinkedIn <a href="https://www.linkedin.com/company/logaritmo-cia-ltda/" target="_blank" rel="noopener">https://www.linkedin.com/company/logaritmo-cia-ltda/</a> [verificado que existen los enlaces; no revisé seguidores ni frecuencia de publicación]</li>
-<li><strong>Pensado para IA:</strong> <code>llms.txt</code> con resumen de la firma y servicios, y regla explícita en robots.txt. <a href="https://logaritmoec.com/llms.txt" target="_blank" rel="noopener">https://logaritmoec.com/llms.txt</a> [verificado]</li>
-<li><strong>IA en el servicio:</strong> en seguros dicen usar «modelos avanzados de IA» para tasa de caída (afirmación de marketing, sin detalle). <a href="https://logaritmoec.com/nuestra-firma-consultores-actuariales/" target="_blank" rel="noopener">https://logaritmoec.com/nuestra-firma-consultores-actuariales/</a> [verificado que lo dicen; no verificable que lo hagan]</li>
+<li><strong>Entrega de datos:</strong> el proceso dice que comparten «un formato» para que el cliente entregue la nómina (no hay portal; es un archivo). <a href="https://logaritmoec.com/landing-jubilacion-patronal/" target="_blank" rel="noopener">https://logaritmoec.com/landing-jubilacion-patronal/</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></li>
+<li><strong>Atención:</strong> WhatsApp (+593 98 067 6202, botón flotante vía Joinchat), teléfono fijo (02) 3820-560, correo <a href="mailto:comercial@logaritmo.biz">comercial@logaritmo.biz</a>, formulario y chat. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></li>
+<li><strong>Redes:</strong> Facebook <a href="https://www.facebook.com/LogaritmoEC" target="_blank" rel="noopener">https://www.facebook.com/LogaritmoEC</a> · Instagram <a href="https://www.instagram.com/logaritmo_ec/" target="_blank" rel="noopener">https://www.instagram.com/logaritmo_ec/</a> · LinkedIn <a href="https://www.linkedin.com/company/logaritmo-cia-ltda/" target="_blank" rel="noopener">https://www.linkedin.com/company/logaritmo-cia-ltda/</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">que existen los enlaces; no revisé seguidores ni frecuencia de publicación</small></li>
+<li><strong>Pensado para IA:</strong> <code>llms.txt</code> con resumen de la firma y servicios, y regla explícita en robots.txt. <a href="https://logaritmoec.com/llms.txt" target="_blank" rel="noopener">https://logaritmoec.com/llms.txt</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></li>
+<li><strong>IA en el servicio:</strong> en seguros dicen usar «modelos avanzados de IA» para tasa de caída (afirmación de marketing, sin detalle). <a href="https://logaritmoec.com/nuestra-firma-consultores-actuariales/" target="_blank" rel="noopener">https://logaritmoec.com/nuestra-firma-consultores-actuariales/</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">que lo dicen; no verificable que lo hagan</small></li>
 </ul>
 <h3 id="a-3-servicios-segmentos-y-precios">A.3 Servicios, segmentos y precios</h3>
-<p><strong>Servicios</strong> (<a href="https://logaritmoec.com/" target="_blank" rel="noopener">https://logaritmoec.com/</a> y <a href="https://logaritmoec.com/llms.txt" target="_blank" rel="noopener">https://logaritmoec.com/llms.txt</a>) [verificado]:</p>
+<p><strong>Servicios</strong> (<a href="https://logaritmoec.com/" target="_blank" rel="noopener">https://logaritmoec.com/</a> y <a href="https://logaritmoec.com/llms.txt" target="_blank" rel="noopener">https://logaritmoec.com/llms.txt</a>) <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span>:</p>
 <ol>
 <li><strong>Pasivos laborales:</strong> jubilación patronal, desahucio, beneficios adicionales, finiquitos de jubilación patronal.</li>
 <li><strong>Asesoría tributaria y contable:</strong> cálculo de impuesto diferido, partidas conciliatorias, análisis de efectos en el ORI, anexo histórico, acompañamiento en procesos de determinación del SRI.</li>
 <li><strong>Seguros y medicina prepagada:</strong> reservas técnicas, notas técnicas, productos adicionales (tasa de caída).</li>
 <li><strong>Fondos de pensiones:</strong> diseño y puesta en marcha de fondos complementarios, estudio de sostenibilidad, balance actuarial.</li>
 </ol>
-<p><strong>Segmentos:</strong> empresas privadas y públicas de «todos los sectores»; aseguradoras y empresas de medicina prepagada; empresas que montan fondos complementarios. Testimonios con nombre (2025): Grupo Mavesa, Papelera Nacional S.A., Crimasa S.A., Midstream. <a href="https://logaritmoec.com/nuestros-clientes-estudios-actuariales/" target="_blank" rel="noopener">https://logaritmoec.com/nuestros-clientes-estudios-actuariales/</a> [verificado; no revisé los logos de la página]</p>
-<p><strong>Propuesta de valor operativa (landing de jubilación patronal)</strong> [verificado en <a href="https://logaritmoec.com/landing-jubilacion-patronal/]" target="_blank" rel="noopener">https://logaritmoec.com/landing-jubilacion-patronal/]</a>:</p>
+<p><strong>Segmentos:</strong> empresas privadas y públicas de «todos los sectores»; aseguradoras y empresas de medicina prepagada; empresas que montan fondos complementarios. Testimonios con nombre (2025): Grupo Mavesa, Papelera Nacional S.A., Crimasa S.A., Midstream. <a href="https://logaritmoec.com/nuestros-clientes-estudios-actuariales/" target="_blank" rel="noopener">https://logaritmoec.com/nuestros-clientes-estudios-actuariales/</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">no revisé los logos de la página</small></p>
+<p><strong>Propuesta de valor operativa (landing de jubilación patronal)</strong> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en <a href="https://logaritmoec.com/landing-jubilacion-patronal/</small>" target="_blank" rel="noopener">https://logaritmoec.com/landing-jubilacion-patronal/]</a>:</p>
 <ul>
 <li>«Tu fecha de cierre es nuestra fecha límite»: fijan el plazo antes de empezar, también en diciembre y enero.</li>
 <li>Informe firmado con soportes, cálculo trazable «desde tu base de nómina hasta el resultado final», respaldo NIC 19 / NIIF / normativa ecuatoriana.</li>
@@ -178,7 +239,7 @@ li{margin:.25em 0}
 <li>Proceso en 5 pasos: diagnóstico por WhatsApp, cotización con fecha de entrega, envío de datos con formato, cálculo y validación, entrega del informe.</li>
 <li>«Actuarios senior… no pasa por manos junior ni por un proceso automatizado.» (posicionamiento contra la automatización).</li>
 </ul>
-<p><strong>Precios:</strong> no publica. El artículo «¿Cuánto cuesta…?» dice que el costo «no tiene un valor fijo», lista factores (escenarios NIC 19, complejidad de la base histórica) y manda a agendar una cita. <a href="https://logaritmoec.com/estudio-actuarial-en-ecuador-cuanto-cuesta/" target="_blank" rel="noopener">https://logaritmoec.com/estudio-actuarial-en-ecuador-cuanto-cuesta/</a> [verificado]. Precio en cifras: no encontrado.</p>
+<p><strong>Precios:</strong> no publica. El artículo «¿Cuánto cuesta…?» dice que el costo «no tiene un valor fijo», lista factores (escenarios NIC 19, complejidad de la base histórica) y manda a agendar una cita. <a href="https://logaritmoec.com/estudio-actuarial-en-ecuador-cuanto-cuesta/" target="_blank" rel="noopener">https://logaritmoec.com/estudio-actuarial-en-ecuador-cuanto-cuesta/</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span>. Precio en cifras: no encontrado.</p>
 <h3 id="a-4-empresa">A.4 Empresa</h3>
 <div class="tabla"><table><thead><tr>
 <th>Dato</th>
@@ -262,35 +323,35 @@ li{margin:.25em 0}
 <h3 id="a-5-foda-de-logaritmo-visto-desde-actuaria">A.5 FODA de Logaritmo (visto desde Actuaria)</h3>
 <p><strong>Fortalezas</strong> (lo que tienen y Actuaria debe respetar)</p>
 <ul>
-<li>Antigüedad (1988) y apellido del fundador visible: el sitio usa 36 años y «+45 años» del Dr. Dueñas como argumento. <a href="https://logaritmoec.com/equipo-expertos-estudios-actuariales/" target="_blank" rel="noopener">https://logaritmoec.com/equipo-expertos-estudios-actuariales/</a> [verificado]</li>
-<li>Oferta que cubre pasivos laborales + tributario/contable + seguros + fondos de pensiones, con acompañamiento en revisiones del SRI. Es un paquete que une el estudio con la defensa fiscal. <a href="https://logaritmoec.com/" target="_blank" rel="noopener">https://logaritmoec.com/</a> [verificado]</li>
-<li>Promesa operativa concreta (fecha de cierre, informe firmado, trazabilidad, regularización de años atrás). <a href="https://logaritmoec.com/landing-jubilacion-patronal/" target="_blank" rel="noopener">https://logaritmoec.com/landing-jubilacion-patronal/</a> [verificado]</li>
-<li>Contenido SEO bien dirigido a intenciones de compra («cuánto cuesta», «glosas del SRI», «NIC 19») y casi todos los artículos terminan en «Cotiza con Logaritmo». <a href="https://logaritmoec.com/blog-consultoria-actuarial/" target="_blank" rel="noopener">https://logaritmoec.com/blog-consultoria-actuarial/</a> [verificado]</li>
-<li>Preparados para buscadores de IA (<code>llms.txt</code>). <a href="https://logaritmoec.com/llms.txt" target="_blank" rel="noopener">https://logaritmoec.com/llms.txt</a> [verificado]</li>
-<li>Testimonios con nombre de empresas reconocibles. <a href="https://logaritmoec.com/nuestros-clientes-estudios-actuariales/" target="_blank" rel="noopener">https://logaritmoec.com/nuestros-clientes-estudios-actuariales/</a> [verificado]</li>
+<li>Antigüedad (1988) y apellido del fundador visible: el sitio usa 36 años y «+45 años» del Dr. Dueñas como argumento. <a href="https://logaritmoec.com/equipo-expertos-estudios-actuariales/" target="_blank" rel="noopener">https://logaritmoec.com/equipo-expertos-estudios-actuariales/</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></li>
+<li>Oferta que cubre pasivos laborales + tributario/contable + seguros + fondos de pensiones, con acompañamiento en revisiones del SRI. Es un paquete que une el estudio con la defensa fiscal. <a href="https://logaritmoec.com/" target="_blank" rel="noopener">https://logaritmoec.com/</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></li>
+<li>Promesa operativa concreta (fecha de cierre, informe firmado, trazabilidad, regularización de años atrás). <a href="https://logaritmoec.com/landing-jubilacion-patronal/" target="_blank" rel="noopener">https://logaritmoec.com/landing-jubilacion-patronal/</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></li>
+<li>Contenido SEO bien dirigido a intenciones de compra («cuánto cuesta», «glosas del SRI», «NIC 19») y casi todos los artículos terminan en «Cotiza con Logaritmo». <a href="https://logaritmoec.com/blog-consultoria-actuarial/" target="_blank" rel="noopener">https://logaritmoec.com/blog-consultoria-actuarial/</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></li>
+<li>Preparados para buscadores de IA (<code>llms.txt</code>). <a href="https://logaritmoec.com/llms.txt" target="_blank" rel="noopener">https://logaritmoec.com/llms.txt</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></li>
+<li>Testimonios con nombre de empresas reconocibles. <a href="https://logaritmoec.com/nuestros-clientes-estudios-actuariales/" target="_blank" rel="noopener">https://logaritmoec.com/nuestros-clientes-estudios-actuariales/</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></li>
 </ul>
 <p><strong>Oportunidades</strong> (para ellos; riesgo para nosotros)</p>
 <ul>
-<li>Cierre fiscal y auditorías del SRI: su mensaje se alinea con la ventana de diciembre y enero. [inferido: la landing lo dice textualmente]</li>
-<li>Posible reforma de la jubilación patronal en discusión (EY publicó una alerta laboral sobre una propuesta de cambio): quien explique primero gana tráfico. <a href="https://www.ey.com/content/dam/ey-unified-site/ey-com/es-ec/technical/tax/documents/ey-labor-alert-jul1-propuesta-reforma-sistema-pensiones.pdf" target="_blank" rel="noopener">https://www.ey.com/content/dam/ey-unified-site/ey-com/es-ec/technical/tax/documents/ey-labor-alert-jul1-propuesta-reforma-sistema-pensiones.pdf</a> [verificado que existe la alerta; su estado legal no verificado]</li>
-<li>Medicina prepagada y seguros: ya tienen páginas y un artículo de «trazabilidad en medicina prepagada». <a href="https://logaritmoec.com/rhst-trazabilidad-seguros-medicina-prepagada/" target="_blank" rel="noopener">https://logaritmoec.com/rhst-trazabilidad-seguros-medicina-prepagada/</a> [verificado que existe]</li>
+<li>Cierre fiscal y auditorías del SRI: su mensaje se alinea con la ventana de diciembre y enero. <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span><small class="tag_rest">la landing lo dice textualmente</small></li>
+<li>Posible reforma de la jubilación patronal en discusión (EY publicó una alerta laboral sobre una propuesta de cambio): quien explique primero gana tráfico. <a href="https://www.ey.com/content/dam/ey-unified-site/ey-com/es-ec/technical/tax/documents/ey-labor-alert-jul1-propuesta-reforma-sistema-pensiones.pdf" target="_blank" rel="noopener">https://www.ey.com/content/dam/ey-unified-site/ey-com/es-ec/technical/tax/documents/ey-labor-alert-jul1-propuesta-reforma-sistema-pensiones.pdf</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">que existe la alerta; su estado legal no verificado</small></li>
+<li>Medicina prepagada y seguros: ya tienen páginas y un artículo de «trazabilidad en medicina prepagada». <a href="https://logaritmoec.com/rhst-trazabilidad-seguros-medicina-prepagada/" target="_blank" rel="noopener">https://logaritmoec.com/rhst-trazabilidad-seguros-medicina-prepagada/</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">que existe</small></li>
 </ul>
 <p><strong>Debilidades</strong></p>
 <ul>
-<li>Sin calculadora, sin portal de clientes, sin app; todo pasa por WhatsApp y archivos. [verificado ausencia en sitemap]</li>
-<li>Página «Guías actuariales» con texto de relleno: promesa de recursos descargables sin cumplir. <a href="https://logaritmoec.com/guias-actuariales/" target="_blank" rel="noopener">https://logaritmoec.com/guias-actuariales/</a> [verificado]</li>
-<li>Sin precios ni rangos públicos. [verificado]</li>
-<li>Credenciales (SB) y cifras (5.000 empresas) no verificables públicamente; redacción confusa en membresías. [verificado]</li>
-<li>Sitio solo en español; sin presencia internacional ni inglés. [verificado]</li>
-<li>Tamaño pequeño y negocio familiar (12 empleados según EMIS): riesgo de capacidad en diciembre y enero. [verificado el dato; inferida la capacidad]</li>
-<li>Sin analítica visible fuera de GTM; sin demostración pública de resultados (casos, cifras). [verificado/inferido]</li>
-<li>Dos dominios (sitio y correo) y razón social con dos formas legales en directorios: confusión menor de marca. [verificado]</li>
+<li>Sin calculadora, sin portal de clientes, sin app; todo pasa por WhatsApp y archivos. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">ausencia en sitemap</small></li>
+<li>Página «Guías actuariales» con texto de relleno: promesa de recursos descargables sin cumplir. <a href="https://logaritmoec.com/guias-actuariales/" target="_blank" rel="noopener">https://logaritmoec.com/guias-actuariales/</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></li>
+<li>Sin precios ni rangos públicos. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></li>
+<li>Credenciales (SB) y cifras (5.000 empresas) no verificables públicamente; redacción confusa en membresías. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></li>
+<li>Sitio solo en español; sin presencia internacional ni inglés. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></li>
+<li>Tamaño pequeño y negocio familiar (12 empleados según EMIS): riesgo de capacidad en diciembre y enero. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">el dato; inferida la capacidad</small></li>
+<li>Sin analítica visible fuera de GTM; sin demostración pública de resultados (casos, cifras). <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">inferido</small></li>
+<li>Dos dominios (sitio y correo) y razón social con dos formas legales en directorios: confusión menor de marca. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></li>
 </ul>
 <p><strong>Amenazas</strong> (para Logaritmo, y por tanto oportunidad para Actuaria)</p>
 <ul>
-<li>Competidores con herramienta de captación: Iceberg ya tiene calculadora gratuita con captura de correo. <a href="https://iceberg-actuarial.com/calculadora-jubilacion-patronal/" target="_blank" rel="noopener">https://iceberg-actuarial.com/calculadora-jubilacion-patronal/</a> [verificado]</li>
+<li>Competidores con herramienta de captación: Iceberg ya tiene calculadora gratuita con captura de correo. <a href="https://iceberg-actuarial.com/calculadora-jubilacion-patronal/" target="_blank" rel="noopener">https://iceberg-actuarial.com/calculadora-jubilacion-patronal/</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></li>
 <li>Quien tenga tablas, métodos y calificaciones públicas (SB/SCVS) más claras puede desplazar su argumento de «certificado».</li>
-<li>Dependencia de WhatsApp y de un fundador de larga trayectoria. [inferido]</li>
+<li>Dependencia de WhatsApp y de un fundador de larga trayectoria. <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span></li>
 </ul>
 <h3 id="a-6-que-copiariamos-y-que-debemos-vigilar">A.6 Qué copiaríamos y qué debemos vigilar</h3>
 <p><strong>Qué copiaríamos</strong> (adaptado a la voz de Actuaria, sin imitar texto):</p>
@@ -513,6 +574,6 @@ li{margin:.25em 0}
 <li><a href="https://www.elcomercio.com/datos/calculadora-jubilacionpatronal-iess-trabajadores-remuneracion/" target="_blank" rel="noopener">https://www.elcomercio.com/datos/calculadora-jubilacionpatronal-iess-trabajadores-remuneracion/</a> · <a href="https://hacecuentas.com/ec/calculadora-jubilacion-patronal-ecuador" target="_blank" rel="noopener">https://hacecuentas.com/ec/calculadora-jubilacion-patronal-ecuador</a></li>
 <li><a href="https://www.pwc.com/ia/es/Servicios/Servicios-Actuariales.html" target="_blank" rel="noopener">https://www.pwc.com/ia/es/Servicios/Servicios-Actuariales.html</a> · <a href="https://www.ey.com/es_ec/technical/tax/tax-alerts-ecuador/precedente-jurisprudencial-para-calculo-de-pension-jubilar-patro" target="_blank" rel="noopener">https://www.ey.com/es_ec/technical/tax/tax-alerts-ecuador/precedente-jurisprudencial-para-calculo-de-pension-jubilar-patro</a> · <a href="https://ec.andersen.com/analisis/rescatemos-la-deducibilidad-de-la-jubilacion-patronal-y-desahucio/" target="_blank" rel="noopener">https://ec.andersen.com/analisis/rescatemos-la-deducibilidad-de-la-jubilacion-patronal-y-desahucio/</a></li>
 </ul>
-</main></div>
-</body>
-</html>
+</article></main></div>
+<footer class="foot"><span><b>Actuaria Consultores</b> · Datos de respaldo</span><span>23-dic-2026 · Sin indexar</span></footer>
+</body></html>
