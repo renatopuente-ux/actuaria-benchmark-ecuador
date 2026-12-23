@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Cuenca, Sierra y Amazonía</title>
+<link rel="icon" type="image/png" href="https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a9883c0a48926ccd2c2e1f4_Light.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&family=Prompt:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+<style>
+@font-face{font-family:"Lemon Milk Pro";src:url("https://webflow-files-prod.global.ssl.fastly.net/6967c96e0fba2ea4f94d3c69/fonts/6aeba20ae9d18b17fe9e2840-lemon-milk-pro-400.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Lemon Milk Pro";src:url("https://webflow-files-prod.global.ssl.fastly.net/6967c96e0fba2ea4f94d3c69/fonts/6aeba20a563b6dd8d197f85f-lemon-milk-pro-700.woff2") format("woff2");font-weight:700;font-display:swap}
+:root{--f-display:"Lemon Milk Pro",Tahoma,sans-serif;--f-sub:Nunito,system-ui,sans-serif;--f-body:Prompt,system-ui,sans-serif;
+--navy:#151f47;--indigo:#4c64d9;--blue:#3061aa;--orange:#df5e2d;--orange-text:#a8431c;--orange-soft:#ffbba1;--bg:#f3f6fc;--box:#e8ecf4;--page:#e6eaf2;
+--ink-2:rgba(21,31,71,.78);--ink-3:rgba(21,31,71,.58);--line:rgba(21,31,71,.1);
+--ok:#1b5e20;--ok-bg:rgba(76,175,80,.16);--warn:#663c00;--warn-bg:rgba(255,179,0,.2);--bad:#5f2120;--bad-bg:rgba(229,57,53,.13);--info:#2f5fcc;--info-bg:rgba(76,100,217,.13);
+--neu:10px 10px 26px rgba(15,23,42,.08),-10px -10px 24px rgba(255,255,255,.9);--neu-sm:4px 4px 10px rgba(15,23,42,.07),-4px -4px 10px rgba(255,255,255,.9)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--page);color:var(--navy);font:400 15.5px/1.7 var(--f-body);-webkit-font-smoothing:antialiased}
+a{color:var(--blue);text-underline-offset:3px}a:hover{color:var(--indigo)}
+a[target=_blank]::after{content:"\f35d";font-family:"Font Awesome 6 Free";font-weight:900;font-size:.7em;margin-left:.35em;opacity:.7}
+code{font-family:ui-monospace,Consolas,monospace;font-size:.84em;background:rgba(21,31,71,.06);border-radius:6px;padding:.1em .4em;overflow-wrap:anywhere}
+h1,h2,h3,h4{margin:0;color:var(--navy);line-height:1.2;font-family:var(--f-sub)}
+p{margin:0 0 12px}ul,ol{margin:0 0 12px;padding-left:22px}li{margin-bottom:6px}strong{font-weight:600}
+/* cover */
+.cover{position:relative;overflow:hidden;background:var(--bg)}
+.cover_bg{position:absolute;inset:0;background:url("https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a831672361773e17ee3358b_background.png") center/620px;opacity:.5}
+.cover_glow{position:absolute;inset:0;background:radial-gradient(900px 520px at 90% -10%,rgba(76,100,217,.18),transparent 60%),radial-gradient(700px 420px at -5% 105%,rgba(223,94,45,.14),transparent 60%)}
+.cover_in{position:relative;max-width:1240px;margin:0 auto;padding:30px 28px 56px}
+.cover_top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:46px}
+.cover_logo{height:36px;width:auto;display:block}
+.pill{display:inline-flex;align-items:center;gap:9px;padding:10px 18px;border-radius:999px;background:var(--navy);color:#fff;font:800 14px var(--f-sub);text-decoration:none;box-shadow:var(--neu-sm)}
+.pill:hover{background:var(--indigo);color:#fff}.pill.alt{background:var(--bg);color:var(--navy)}.pill.alt:hover{background:var(--box);color:var(--navy)}
+.pill::after{display:none!important}
+.cover_grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center}
+.eyebrow{display:flex;align-items:center;gap:14px;font:900 11px var(--f-sub);letter-spacing:.22em;text-transform:uppercase;color:var(--orange-text);margin:0 0 12px}
+.eyebrow::before{content:"";width:36px;height:2px;background:var(--orange)}
+.cover h1{font:700 clamp(32px,4.6vw,56px)/1.08 var(--f-display);letter-spacing:-.5px;margin:0 0 18px}
+.cover h1 span{color:var(--orange)}
+.cover_lead{font-size:18px;color:var(--ink-2);max-width:620px;margin:0 0 26px}
+.cover_cta{display:flex;flex-wrap:wrap;gap:12px}
+.video{background:var(--box);border-radius:24px;box-shadow:var(--neu);padding:12px}
+.video video{display:block;width:100%;border-radius:16px;background:var(--navy);aspect-ratio:16/9}
+.video figcaption{display:flex;align-items:center;gap:10px;padding:12px 6px 2px;font:700 13.5px var(--f-sub);color:var(--ink-2)}
+.video figcaption i{color:var(--orange)}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:40px}
+.kpi{position:relative;background:var(--box);border-radius:18px;padding:18px 18px 16px;box-shadow:var(--neu-sm)}
+.kpi>i{position:absolute;top:16px;right:16px;color:rgba(223,94,45,.6);font-size:17px}
+.kpi b{display:block;font:700 34px/1.05 var(--f-display);color:var(--navy)}
+.kpi span{display:block;margin-top:6px;font-size:13.5px;color:var(--ink-2);line-height:1.4}
+/* layout */
+.layout{max-width:1320px;margin:0 auto;padding:34px 24px 40px;display:grid;grid-template-columns:240px minmax(0,1fr);gap:34px;align-items:start}
+.layout.solo{grid-template-columns:minmax(0,1fr)}
+main{min-width:0;overflow-wrap:anywhere}
+.toc{position:sticky;top:18px;max-height:calc(100vh - 36px);overflow:auto;padding:18px 12px;background:var(--bg);border-radius:18px;box-shadow:var(--neu-sm)}
+.toc_title{font:900 11px var(--f-sub);letter-spacing:.2em;text-transform:uppercase;color:var(--ink-3);margin:0 8px 10px}
+.toc ol{list-style:none;margin:0;padding:0;counter-reset:toc}.toc li{margin:0;counter-increment:toc}
+.toc a{display:flex;gap:10px;align-items:baseline;padding:6px 8px;border-radius:10px;font:700 13.5px var(--f-sub);color:var(--ink-2);text-decoration:none}
+.toc a::before{content:counter(toc,decimal-leading-zero);font-size:11px;font-weight:900;color:var(--ink-3);min-width:18px}
+.toc a:hover{background:var(--box);color:var(--navy)}.toc a.on{background:var(--navy);color:#fff}.toc a.on::before{color:var(--orange-soft)}
+/* sheets */
+.sec{background:var(--bg);border-radius:22px;box-shadow:var(--neu);padding:24px 44px 30px;margin-bottom:28px}
+.sheet_head{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-bottom:14px;margin-bottom:26px;border-bottom:1px solid var(--line)}
+.sheet_head img{height:22px;width:auto;display:block}
+.sheet_head span{font:900 11px var(--f-sub);letter-spacing:.22em;text-transform:uppercase;color:var(--ink-3)}
+.sec h2{display:flex;align-items:center;gap:16px;font:700 30px/1.15 var(--f-display);letter-spacing:-.5px;margin:0 0 20px}
+.h2_ico,.foda_ico{flex:none;width:48px;height:48px;border-radius:50%;display:inline-grid;place-items:center;background:rgba(223,94,45,.12);color:var(--orange);font-size:20px}
+.sec h3{display:flex;align-items:center;gap:12px;font:800 20px/1.25 var(--f-sub);margin:30px 0 10px}
+.sec h3::before{content:"\f111";font-family:"Font Awesome 6 Free";font-weight:900;font-size:9px;color:var(--orange)}
+#cada-competidor-en-detalle h3::before,#competencia-por-zona h3::before{content:"\f1ad";font-size:15px;width:34px;height:34px;border-radius:50%;display:inline-grid;place-items:center;background:rgba(223,94,45,.12)}
+.sec h4{font:800 16px var(--f-sub);color:var(--blue);margin:20px 0 6px}
+.sec>p,.sec>ul,.sec>ol{color:var(--ink-2)}
+.sec_resumen>ol{counter-reset:r;list-style:none;padding:0;display:grid;gap:12px}
+.sec_resumen>ol>li{counter-increment:r;position:relative;background:var(--box);border-radius:16px;box-shadow:var(--neu-sm);padding:16px 18px 14px 64px;margin:0}
+.sec_resumen>ol>li::before{content:counter(r);position:absolute;left:16px;top:14px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:var(--orange-soft);font:900 15px var(--f-sub)}
+hr{border:0;border-top:1px solid var(--line);margin:26px 0}
+blockquote{margin:14px 0;padding:6px 16px;border-left:4px solid var(--orange);background:rgba(223,94,45,.08);border-radius:0 12px 12px 0}
+.tabla{overflow-x:auto;margin:16px 0;border-radius:16px;background:var(--box);box-shadow:var(--neu-sm)}
+table{border-collapse:collapse;width:100%;font-size:13.8px;min-width:600px}
+th{background:var(--navy);color:#fff;text-align:left;padding:11px 14px;font:800 12.5px var(--f-sub);letter-spacing:.04em}
+td{padding:10px 14px;border-top:1px solid var(--line);vertical-align:top;color:var(--ink-2)}td:first-child{color:var(--navy);font-weight:600}
+tr:nth-child(even) td{background:rgba(255,255,255,.45)}
+.tag{display:inline-flex;align-items:center;gap:6px;font:800 11.5px var(--f-sub);letter-spacing:.03em;padding:2px 10px;border-radius:999px;margin:0 2px;vertical-align:middle;white-space:nowrap}
+.tag i{font-size:11px}.tag_rest{color:var(--ink-3);font-size:.82em;margin-left:2px}
+.tag-ok{background:var(--ok-bg);color:var(--ok)}.tag-warn{background:var(--warn-bg);color:var(--warn)}.tag-bad{background:var(--bad-bg);color:var(--bad)}.tag-info{background:var(--info-bg);color:var(--info)}
+.foda{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:10px 0 6px}
+.foda_card{position:relative;background:var(--box);border-radius:18px;box-shadow:var(--neu-sm);padding:20px 22px 12px;border-top:4px solid var(--orange)}
+.foda_card h3{margin-top:0;font-family:var(--f-display);font-weight:700;font-size:19px}.foda_card h3::before{display:none}
+.foda_card .foda_ico{position:absolute;right:16px;top:14px;width:42px;height:42px;font-size:17px}
+.foda_card ul{padding-left:20px;color:var(--ink-2);font-size:14.5px}
+.foda_f{border-color:#2e7d32}.foda_f .foda_ico{background:var(--ok-bg);color:var(--ok)}
+.foda_o{border-color:var(--indigo)}.foda_o .foda_ico{background:var(--info-bg);color:var(--info)}
+.foda_d{border-color:#ffb300}.foda_d .foda_ico{background:var(--warn-bg);color:var(--warn)}
+.foda_a{border-color:#e53935}.foda_a .foda_ico{background:var(--bad-bg);color:var(--bad)}
+.foot{max-width:1320px;margin:0 auto;padding:0 24px 50px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;color:var(--ink-3);font-size:13px}
+.foot b{font:900 13px var(--f-sub);color:var(--orange-text)}
+.dhead{background:var(--bg);box-shadow:var(--neu-sm)}.dhead .cover_in{padding:22px 28px}.dhead .cover_top{margin:0}
+@media(max-width:980px){.cover_grid{grid-template-columns:minmax(0,1fr)}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.layout{grid-template-columns:minmax(0,1fr);padding:20px 12px}.toc{position:static;max-height:none}.toc ol{display:flex;flex-wrap:wrap;gap:2px 6px}.foda{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.sec{padding:18px 18px 22px}.sec h2{font-size:22px;gap:12px}.h2_ico{width:40px;height:40px;font-size:16px}.cover_in{padding:22px 16px 40px}.cover_top{margin-bottom:30px}.pill{padding:9px 14px;font-size:13px}.sec_resumen>ol>li{padding:14px 14px 12px 56px}.kpi b{font-size:28px}}
+.dato{background:var(--bg);border-radius:22px;box-shadow:var(--neu);padding:14px 40px 34px}.dato h1{font:700 30px/1.15 var(--f-display);margin:20px 0}.dato h2{font:800 22px var(--f-sub);margin:34px 0 10px;padding-top:18px;border-top:1px solid var(--line)}@media(max-width:640px){.dato{padding:8px 16px 24px}}</style>
+</head>
+<body>
+<header class="dhead"><div class="cover_in"><div class="cover_top"><img class="cover_logo" src="https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a70bbec17f7fc765c2ea5d9_logo-actuaria.svg" alt="Actuaria Consultores"><a class="pill" href="../index.html"><i class="fa-solid fa-arrow-left"></i> Volver al informe</a></div></div></header>
+<div class="layout solo"><main><article class="dato"><h1 id="benchmark-competencia-sierra-fuera-de-quito-austro-y-amazonia">Benchmark competencia: Sierra fuera de Quito, Austro y Amazonía</h1>
+<p>Fecha de captura: 2026-12-23. Solo información pública, sin sesión, sin formularios, sin mensajes. Etiquetas: <strong><span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></strong> = lo leí en la fuente citada; <strong><span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span></strong> = deducción mía, con la razón; <strong><span class="tag tag-info"><i class="fa-solid fa-circle-question"></i>no encontrado</span></strong> = no apareció en las fuentes públicas que pude abrir (no equivale a «no existe»).</p>
+<p>Zona cubierta: Cuenca, Azogues, Loja, Ambato, Riobamba, Latacunga, Ibarra, Tulcán y Amazonía (Macas, Lago Agrio y otras), más firmas de Quito/Guayaquil que declaren cobertura allí. No repite Volrisk, Iceberg, Logaritmo, Risko, HR&amp;SS, Patco ni ABALT salvo para registrar lo que declaran sobre cobertura en esta zona.</p>
+<hr>
+<h2 id="resumen">1. Resumen</h2>
+<ul>
+<li><strong>No encontré ninguna firma actuarial con sede u oficina en Cuenca, Loja, Ambato, Riobamba, Ibarra, Latacunga, Azogues, Tulcán ni la Amazonía.</strong> Unas 35 consultas (buscador web y DuckDuckGo, por ciudad y por servicio) devolvieron siempre el mismo grupo de firmas de Quito y Guayaquil. Esto no prueba que no existan: puede haber actuarios independientes o firmas pequeñas sin sitio web posicionado, y no pude consultar el listado oficial de la Superintendencia de Compañías (ver sección 6). <span class="tag tag-info"><i class="fa-solid fa-circle-question"></i>no encontrado</span></li>
+<li>La competencia efectiva en la zona son las firmas de Quito/Guayaquil que atienden «a nivel nacional», sin oficina local. Declaran alcance nacional ABALT («atendemos a empresas en todo el Ecuador») y Volrisk («más de 1.500 empresas a nivel nacional e internacional»). <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></li>
+<li><strong>Quien más se está moviendo en la zona es Actuaria (el cliente), no un competidor.</strong> En 2026 hizo presencia propia en Cuenca (lanzamiento de Actuaria Academy), Manta y Ambato (50+ ejecutivos de 40 organizaciones de la Sierra Centro), dentro de un programa de 5 ciudades. No encontré actividad equivalente de otra firma en esta zona. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en LinkedIn de Actuaria; ausencia en otras: no encontrado</small></li>
+<li>Surgieron dos firmas nuevas respecto de la lista conocida, ambas en Quito y sin cobertura regional declarada: <strong>Ekoactuarial</strong> (5 empleados según LinkedIn, sitio de 2019) y <strong>Tactary</strong> (enfoque en riesgos financieros y datos). Amenaza baja para esta zona.</li>
+<li>Hay demanda pública visible en la zona (Empresa Eléctrica Riobamba, Empresa Pública de la Universidad de Cuenca) y un hueco de cumplimiento medido: en Cuenca, el 25 % de las empresas industriales evaluadas en un estudio académico no reflejaba la provisión de jubilación patronal y desahucio.</li>
+<li>Calificación de amenaza para la zona: <strong>baja a media, y por desplazamiento desde Quito/Guayaquil, no por competidores locales</strong>. El riesgo real es que una firma nacional copie el modelo de visitas presenciales y masterclasses.</li>
+</ul>
+<hr>
+<h2 id="tabla-de-firmas-y-actores-encontrados">2. Tabla de firmas y actores encontrados</h2>
+<div class="tabla"><table><thead><tr>
+<th>Actor</th>
+<th>Sede / oficinas</th>
+<th>Cobertura declarada en la zona</th>
+<th>Servicio relevante</th>
+<th>Amenaza para Actuaria en la zona</th>
+</tr>
+</thead><tbody><tr>
+<td>ABALT (ya conocida)</td>
+<td>Quito y Guayaquil</td>
+<td>«Atendemos a empresas en todo el Ecuador» <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></td>
+<td>Auditoría + «preparación de estudios actuariales»</td>
+<td><span class="tag tag-warn"><i class="fa-solid fa-gauge-high"></i>Media</span>: la auditoría multiplica el contacto con empresas de provincia, sin presencia física</td>
+</tr>
+<tr>
+<td>Volrisk (ya conocida)</td>
+<td>Quito y Bogotá</td>
+<td>«A nivel nacional e internacional»; sin ciudades de provincia <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></td>
+<td>Jubilación patronal, seguros, seguridad social, calculadoras</td>
+<td><span class="tag tag-warn"><i class="fa-solid fa-gauge-high"></i>Media</span>: marca fuerte, sin presencia local</td>
+</tr>
+<tr>
+<td>Ekoactuarial (nueva)</td>
+<td>Quito (LinkedIn); dirección en el sitio «Suiza y Noruega, Edf. Coopseguros, Of. IA»</td>
+<td>No declara <span class="tag tag-info"><i class="fa-solid fa-circle-question"></i>no encontrado</span></td>
+<td>Consultoría actuarial + contable, financiera, jurídica, big data</td>
+<td><span class="tag tag-ok"><i class="fa-solid fa-shield-halved"></i>Baja</span>: sitio de 2019, 30 seguidores</td>
+</tr>
+<tr>
+<td>Tactary (nueva)</td>
+<td>Quito (Av. Isabel la Católica y Madrid, Edif. Isabela Plaza)</td>
+<td>No declara <span class="tag tag-info"><i class="fa-solid fa-circle-question"></i>no encontrado</span></td>
+<td>Ciencia actuarial, seguridad social, riesgos financieros, capacitación</td>
+<td><span class="tag tag-ok"><i class="fa-solid fa-shield-halved"></i>Baja</span> en esta zona: enfoque en banca y datos</td>
+</tr>
+<tr>
+<td>Deltech Audit (adyacente)</td>
+<td>Quito y Guayaquil</td>
+<td>«Encargos nacionales» <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></td>
+<td>Auditoría y contabilidad; publica guía de jubilación patronal con calculadora; no vi oferta de estudio actuarial en su portada</td>
+<td><span class="tag tag-ok"><i class="fa-solid fa-shield-halved"></i>Baja</span></td>
+</tr>
+<tr>
+<td>UR Global (adyacente)</td>
+<td>Red internacional; ciudad de la oficina de Ecuador <span class="tag tag-info"><i class="fa-solid fa-circle-question"></i>no encontrado</span></td>
+<td>Página «Estudios actuariales en Ecuador»</td>
+<td>Asesoría, estudio actuarial como línea de servicios</td>
+<td><span class="tag tag-ok"><i class="fa-solid fa-shield-halved"></i>Baja</span></td>
+</tr>
+<tr>
+<td>Atlas Consultores (Cuenca)</td>
+<td>Cuenca</td>
+<td>Local</td>
+<td>Asesoría contable y tributaria; no vi oferta actuarial en la portada</td>
+<td><span class="tag tag-ok"><i class="fa-solid fa-shield-halved"></i>Baja</span> hoy; canal posible de referidos</td>
+</tr>
+<tr>
+<td>Servibas Asesores (Cuenca)</td>
+<td>Cuenca</td>
+<td>Local</td>
+<td>Asesoría fiscal, laboral y contable; no vi oferta actuarial en la portada</td>
+<td><span class="tag tag-ok"><i class="fa-solid fa-shield-halved"></i>Baja</span> hoy; canal posible de referidos</td>
+</tr>
+</tbody></table></div>
+<p>Fuentes de la tabla: <a href="https://www.abaltecuador.com/" target="_blank" rel="noopener">https://www.abaltecuador.com/</a> · <a href="https://www.volrisk.com/" target="_blank" rel="noopener">https://www.volrisk.com/</a> y <a href="https://www.volrisk.com/en/contactenos" target="_blank" rel="noopener">https://www.volrisk.com/en/contactenos</a> · <a href="https://ekoactuarial.com/" target="_blank" rel="noopener">https://ekoactuarial.com/</a> y <a href="https://ec.linkedin.com/company/eko-actuarial" target="_blank" rel="noopener">https://ec.linkedin.com/company/eko-actuarial</a> · <a href="https://www.tactary.com/" target="_blank" rel="noopener">https://www.tactary.com/</a> · <a href="https://deltechaudit.ec/" target="_blank" rel="noopener">https://deltechaudit.ec/</a> y <a href="https://deltechaudit.ec/jubilacion-patronal-en-ecuador-calculo-y-efectos-contables/" target="_blank" rel="noopener">https://deltechaudit.ec/jubilacion-patronal-en-ecuador-calculo-y-efectos-contables/</a> · <a href="https://urglobal.com/gestion-empresarial/estudios-actuariales-en-ecuador/" target="_blank" rel="noopener">https://urglobal.com/gestion-empresarial/estudios-actuariales-en-ecuador/</a> · <a href="https://www.atlas-consultores.com/" target="_blank" rel="noopener">https://www.atlas-consultores.com/</a> · <a href="https://www.servibasasesores.com/" target="_blank" rel="noopener">https://www.servibasasesores.com/</a></p>
+<hr>
+<h2 id="fichas">3. Fichas</h2>
+<h3 id="3-1-cobertura-nacional-declarada-por-firmas-conocidas">3.1 Cobertura nacional declarada por firmas conocidas</h3>
+<p><strong>ABALT</strong> (<a href="https://www.abaltecuador.com/" target="_blank" rel="noopener">https://www.abaltecuador.com/</a>)</p>
+<ul>
+<li>Oficinas: Quito (Av. Naciones Unidas y Amazonas, Edificio UNIQUE, oficina 22) y Guayaquil (Lomas de Urdesa, Edificio Terraquil, oficina 02). «Atendemos a empresas en todo el Ecuador.» <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></li>
+<li>«Preparación de estudios actuariales» figura como un servicio más dentro de un menú de auditoría, tributario, outsourcing contable y talento humano. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span> <a href="https://www.abaltecuador.com/servicios/estudios-actuariales" target="_blank" rel="noopener">https://www.abaltecuador.com/servicios/estudios-actuariales</a></li>
+<li>Tecnología: Google Analytics 4 (G-LPLN2GLXZE) visible; no vi GTM en el HTML. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></li>
+<li>Lectura: su ventaja en provincia no es el estudio actuarial sino la auditoría; quien ya tiene auditor externo en Quito/Guayaquil compra el estudio al mismo proveedor. <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span><small class="tag_rest">de que lo ofrecen como servicio complementario</small></li>
+</ul>
+<p><strong>Volrisk</strong> (<a href="https://www.volrisk.com/" target="_blank" rel="noopener">https://www.volrisk.com/</a>)</p>
+<ul>
+<li>Oficina en Quito (Av. 6 de Diciembre N33-382, Edificio Ziza, of. 703) y Bogotá; no lista ciudades de provincia. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span> <a href="https://www.volrisk.com/en/contactenos" target="_blank" rel="noopener">https://www.volrisk.com/en/contactenos</a></li>
+<li>Declara «más de 1.500 empresas a nivel nacional e internacional». <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span> <a href="https://www.volrisk.com/" target="_blank" rel="noopener">https://www.volrisk.com/</a></li>
+<li>Sitio en Odoo con GTM-PQB74R9L, portal de clientes y calculadoras. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></li>
+<li>Su detalle completo está en <code>volrisk-risko.md</code>.</li>
+</ul>
+<p><strong>Sin hallazgo de cobertura regional:</strong> en las portadas de Iceberg, Logaritmo (página «Nuestra firma»), Risko y Patco busqué los nombres de las ciudades de la zona, «Sierra», «Austro», «Amazonía», «nivel nacional» y «todo el país» y no hubo coincidencias; Patco declara oficina solo en Quito (Cordero E5-43 y Juan León Mera). <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">que no aparecen en esas páginas; no revisé el resto de sus sitios</small></p>
+<blockquote>
+<p>Corrección a un dato de búsqueda: un resumen automático atribuyó a Risko un evento en el Hotel Ambato. No pude abrir esa publicación (LinkedIn devuelve error 999) y no la uso. Lo que sí verifiqué es que el evento en Ambato de octubre de 2026 fue de Actuaria (ver 3.4).</p>
+</blockquote>
+<h3 id="3-2-ekoactuarial-firma-nueva-quito">3.2 Ekoactuarial (firma nueva, Quito)</h3>
+<div class="tabla"><table><thead><tr>
+<th>Campo</th>
+<th>Dato</th>
+<th>Etiqueta</th>
+</tr>
+</thead><tbody><tr>
+<td>Sitio</td>
+<td><a href="https://ekoactuarial.com/" target="_blank" rel="noopener">https://ekoactuarial.com/</a></td>
+<td>verificado</td>
+</tr>
+<tr>
+<td>Ciudad</td>
+<td>Quito, Pichincha; categoría «Contabilidad»; 30 seguidores; 5 empleados en LinkedIn. <a href="https://ec.linkedin.com/company/eko-actuarial" target="_blank" rel="noopener">https://ec.linkedin.com/company/eko-actuarial</a></td>
+<td>verificado</td>
+</tr>
+<tr>
+<td>Razón social</td>
+<td><span class="tag tag-info"><i class="fa-solid fa-circle-question"></i>no encontrado</span></td>
+<td>no encontrado</td>
+</tr>
+<tr>
+<td>Años</td>
+<td>No declara; pie «Copyright 2019»</td>
+<td>verificado</td>
+</tr>
+<tr>
+<td>Servicios</td>
+<td>Consultoría actuarial (seguros, banca, finanzas), asesoría contable, consultoría financiera, big data, talento humano, asesoría jurídica</td>
+<td>verificado</td>
+</tr>
+<tr>
+<td>Plataformas</td>
+<td>Chat en vivo; sin calculadora vista</td>
+<td>verificado</td>
+</tr>
+<tr>
+<td>Tecnología</td>
+<td>WordPress 5.2.21 (versión antigua), Universal Analytics <code>UA-132342720-3</code> y <code>UA-115890422-4</code> (UA dejó de procesar datos en 2023), sin GTM</td>
+<td>verificado; inferido que no mide hoy por usar UA</td>
+</tr>
+<tr>
+<td>Redes</td>
+<td>LinkedIn, dos páginas (30 y 52 seguidores)</td>
+<td>verificado</td>
+</tr>
+<tr>
+<td>Prueba social</td>
+<td><span class="tag tag-info"><i class="fa-solid fa-circle-question"></i>no encontrado</span></td>
+<td>no encontrado</td>
+</tr>
+<tr>
+<td>Precios</td>
+<td>No publica</td>
+<td>verificado en portada</td>
+</tr>
+<tr>
+<td>Debilidades</td>
+<td>Sitio sin actualizar, mezcla de actuarial con contabilidad y marketing digital, sin cobertura regional declarada</td>
+<td>verificado / inferido</td>
+</tr>
+<tr>
+<td>Amenaza</td>
+<td><strong><span class="tag tag-ok"><i class="fa-solid fa-shield-halved"></i>Baja</span></strong></td>
+<td>inferido: tamaño y abandono visible del sitio</td>
+</tr>
+</tbody></table></div>
+<h3 id="3-3-tactary-firma-nueva-quito">3.3 Tactary (firma nueva, Quito)</h3>
+<div class="tabla"><table><thead><tr>
+<th>Campo</th>
+<th>Dato</th>
+<th>Etiqueta</th>
+</tr>
+</thead><tbody><tr>
+<td>Sitio</td>
+<td><a href="https://www.tactary.com/" target="_blank" rel="noopener">https://www.tactary.com/</a></td>
+<td>verificado</td>
+</tr>
+<tr>
+<td>Ciudad</td>
+<td>Quito, Av. Isabel la Católica y Madrid, Edificio Isabela Plaza; WhatsApp +593 99 973 9634 / +593 99 889 0021</td>
+<td>verificado</td>
+</tr>
+<tr>
+<td>Servicios</td>
+<td>Ciencia actuarial, seguridad social, riesgos financieros (credit scoring, cobranzas, retención, segmentación), capacitación (R y Python), aplicativos interactivos</td>
+<td>verificado</td>
+</tr>
+<tr>
+<td>Tecnología</td>
+<td>WordPress + Elementor 4.4.4, Google Analytics 4 <code>G-KE2440H0H3</code>, sin GTM</td>
+<td>verificado</td>
+</tr>
+<tr>
+<td>Contenido</td>
+<td>Blog con artículos de 2024 («Apuntes sobre el sistema de seguridad social en el Ecuador»)</td>
+<td>verificado</td>
+</tr>
+<tr>
+<td>Años, tamaño, redes, precios</td>
+<td><span class="tag tag-info"><i class="fa-solid fa-circle-question"></i>no encontrado</span></td>
+<td>no encontrado</td>
+</tr>
+<tr>
+<td>Amenaza</td>
+<td><strong><span class="tag tag-ok"><i class="fa-solid fa-shield-halved"></i>Baja</span></strong> en jubilación patronal y desahucio; su ángulo es datos y riesgo financiero, más cercano a la línea de análisis de datos de Actuaria</td>
+<td>inferido de su oferta</td>
+</tr>
+</tbody></table></div>
+<h3 id="3-4-actuaria-en-la-zona-referencia-no-es-competidor">3.4 Actuaria en la zona (referencia, no es competidor)</h3>
+<p>Se registra porque define el estándar que una firma rival tendría que igualar para entrar en la zona.</p>
+<ul>
+<li>Oficinas propias solo en Quito y Guayaquil; no hay oficina en Cuenca ni en otra ciudad de la zona. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span> <a href="https://actuaria.com/contacto" target="_blank" rel="noopener">https://actuaria.com/contacto</a></li>
+<li><strong>Cuenca:</strong> «Lanzamos oficialmente #ActuariaAcademy en Cuenca con la primera masterclass sobre jubilación patronal del año», más de 50 asistentes de empresas de la ciudad (publicación con antigüedad «5 meses» al 2026-12-23). <a href="https://es.linkedin.com/posts/actuariaconsultores_actuariaacademy-actuaria-jubilacionpatronal-activity-7478907493822332929-YnGT" target="_blank" rel="noopener">https://es.linkedin.com/posts/actuariaconsultores_actuariaacademy-actuaria-jubilacionpatronal-activity-7478907493822332929-YnGT</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></li>
+<li><strong>Ambato:</strong> «La última parada de nuestro Programa de Actualización Empresarial tuvo lugar en Ambato», más de 50 ejecutivos de 40 organizaciones de la Sierra Centro (Instagram del 2026-10-22). <a href="https://www.instagram.com/p/DezfbdHnOSE/" target="_blank" rel="noopener">https://www.instagram.com/p/DezfbdHnOSE/</a> y <a href="https://es.linkedin.com/posts/actuariaconsultores_evento-ambato-activity-7519087349671038977-p0oG" target="_blank" rel="noopener">https://es.linkedin.com/posts/actuariaconsultores_evento-ambato-activity-7519087349671038977-p0oG</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></li>
+<li><strong>Manta:</strong> segunda edición presencial, más de 20 empresas de Manabí. <a href="https://es.linkedin.com/posts/actuariaconsultores_actuaria-actuariaacademy-jubilacionpatronal-activity-7485061071612059649-Vq44" target="_blank" rel="noopener">https://es.linkedin.com/posts/actuariaconsultores_actuaria-actuariaacademy-jubilacionpatronal-activity-7485061071612059649-Vq44</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></li>
+<li>Balance de Actuaria: 5 ciudades presenciales, 6 masterclasses virtuales, más de 2.300 profesionales, participantes de 7 países. <a href="https://es.linkedin.com/posts/actuariaconsultores_actuariaacademy-actuaria-jubilacionpatronal-activity-7524479453138239488-mIkS" target="_blank" rel="noopener">https://es.linkedin.com/posts/actuariaconsultores_actuariaacademy-actuaria-jubilacionpatronal-activity-7524479453138239488-mIkS</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">cifras declaradas por Actuaria</small></li>
+<li>Calendario virtual: <a href="https://masterclass.actuaria.com/" target="_blank" rel="noopener">https://masterclass.actuaria.com/</a> (acceso sin costo vía Zoom). <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></li>
+<li>Lectura: en Cuenca y Ambato la marca llegó con presencia física antes que cualquier rival que yo haya podido ver. <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span><small class="tag_rest">no vi eventos equivalentes de otras firmas, lo cual no prueba que no los haya hecho</small></li>
+</ul>
+<h3 id="3-5-actores-adyacentes-asesorias-contables-locales">3.5 Actores adyacentes (asesorías contables locales)</h3>
+<ul>
+<li><strong>Atlas Consultores, Cuenca</strong> (<a href="https://www.atlas-consultores.com/" target="_blank" rel="noopener">https://www.atlas-consultores.com/</a>): «Asesoría contable y tributaria en Cuenca» (SRI, contabilidad, nómina, IESS, trámites societarios). Sitio en Wix. En su portada no encontré las palabras «actuarial», «jubilación patronal» ni «desahucio». <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en la portada; no revisé el resto del sitio</small></li>
+<li><strong>Servibas Asesores, Cuenca</strong> (<a href="https://www.servibasasesores.com/" target="_blank" rel="noopener">https://www.servibasasesores.com/</a>): «más de 30 años» de asesoría fiscal, contable y laboral en Cuenca, presencial y online. WordPress con Elementor. En su portada no encontré las palabras anteriores. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en la portada</small></li>
+<li>Importancia: quien lleva la contabilidad de la PYME de provincia es quien le dice «necesitas un estudio actuarial» y a quién se lo pide. Son canal potencial de referidos para Actuaria, o puerta de entrada de un rival si subcontratan a otra firma. <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span></li>
+</ul>
+<h3 id="3-6-descartados-tras-revisar">3.6 Descartados tras revisar</h3>
+<ul>
+<li><strong>Estudios y Desarrollo EYD Cía. Ltda.</strong> (Cuenca, Gran Colombia): descrita como asesoramiento a empresas y administraciones públicas en planificación y organización; 7 contratos públicos adjudicados por USD 194.211 (2021, 2022, 2024), el de 2024 con el GAD Provincial de Morona Santiago. No encontré señal de servicios actuariales. <a href="https://observaec.com/proveedores/0190501752001" target="_blank" rel="noopener">https://observaec.com/proveedores/0190501752001</a> · <a href="https://ecuadornegocios.com/info/estudios-y-desarrollo-cia-ltda-faa39dccf2e88cc4" target="_blank" rel="noopener">https://ecuadornegocios.com/info/estudios-y-desarrollo-cia-ltda-faa39dccf2e88cc4</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">descartada por falta de evidencia, no por prueba de ausencia</small></li>
+<li><strong>Global-Estudios S.A.S.</strong> (Cuenca): CIIU de enseñanza; sin relación visible con actuaría.</li>
+<li><strong>Coema Actuarial</strong>: sede en Lima (Pueblo Libre); no aplica. <a href="https://coema-actuarial.com/contacto/" target="_blank" rel="noopener">https://coema-actuarial.com/contacto/</a></li>
+<li><strong>Universidad de Cuenca, Universidad del Azuay, PUCE, EPN, ESPOL como oferentes de consultoría actuarial</strong>: no encontré ninguna oferta de servicios actuariales a empresas. Lo que hallé es formación: libro «Cálculo Actuarial» de Luis Gabriel Pinos, profesor de la Universidad del Azuay (presentado el 25-mar-2021, <a href="https://www.uazuay.edu.ec/en/noticias/lanzamiento-del-libro-calculo-actuarial" target="_blank" rel="noopener">https://www.uazuay.edu.ec/en/noticias/lanzamiento-del-libro-calculo-actuarial</a>), la Maestría en Ciencias Actuariales EPN-PUCE, y un curso de educación continua de la PUCE. En Cuenca, la Universidad de Cuenca aparece como <strong>compradora</strong> de estudios actuariales, no como vendedora. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">la formación; oferta de consultoría: no encontrado</small></li>
+<li>Un hallazgo de esta clase es un posible actor a vigilar: un docente de cálculo actuarial en Cuenca podría ofrecer estudios a título personal. <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span><small class="tag_rest">sin evidencia de que lo haga</small></li>
+</ul>
+<hr>
+<h2 id="dato-de-mercado-de-la-zona-solo-con-fuente">4. Dato de mercado de la zona (solo con fuente)</h2>
+<p><strong>Empresas de Cuenca y cumplimiento de la provisión</strong></p>
+<ul>
+<li>Estudio sobre empresas industriales de Cuenca, periodo 2019-2022: según el ranking de la Superintendencia de Compañías de 2022 hay 4.632 empresas en el cantón Cuenca, de las cuales 371 son manufactureras; la muestra fue de 102 empresas grandes y medianas. Concluye que no todas las empresas analizadas revelan la información de beneficios post-empleo; cita que el 66 % de las evaluadas refleja la provisión de jubilación patronal y desahucio y el 25 % no. <a href="https://www.redalyc.org/journal/6955/695578805009/" target="_blank" rel="noopener">https://www.redalyc.org/journal/6955/695578805009/</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></li>
+<li>Tesis de la Universidad del Azuay sobre el sector manufacturero de Cuenca, ejercicios 2014 a 2016: <a href="https://dspace.uazuay.edu.ec/handle/datos/7715" target="_blank" rel="noopener">https://dspace.uazuay.edu.ec/handle/datos/7715</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">que existe; el resumen que leí en un extracto de búsqueda indica que la mayoría de empresas no constituía provisiones, no abrí el PDF completo para confirmar la cifra</small></li>
+<li>Un estudio de PYMES de Cotopaxi apareció en una búsqueda con el resumen de que la mayoría de las empresas no constituía provisión ni hacía estudio actuarial; no conservé la URL ni abrí el documento, así que no lo uso como dato. <span class="tag tag-info"><i class="fa-solid fa-circle-question"></i>no encontrado</span></li>
+</ul>
+<p><strong>Demanda pública visible</strong></p>
+<ul>
+<li>Empresa Eléctrica Riobamba S.A.: proceso de ínfima cuantía NIC-0690000512001-2026-00079, «Estudio actuarial para contar con las provisiones laborales para pensión jubilar y retiro voluntario de los trabajadores», para el registro en los estados financieros 2025; publicado el 2026-09-11, cierre el 2026-09-15. Adjudicatario y monto: <span class="tag tag-info"><i class="fa-solid fa-circle-question"></i>no encontrado</span>. <a href="https://socebot.com/procesos-sercop/nic-0690000512001-2026-00079-440909/" target="_blank" rel="noopener">https://socebot.com/procesos-sercop/nic-0690000512001-2026-00079-440909/</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></li>
+<li>Empresa Pública de la Universidad de Cuenca (UCUENCA EP): consultoría para calcular mediante estudio actuarial las obligaciones de la empresa, proceso NIC-0160056220001-2026-00189 (aparece en un resultado de búsqueda; la ficha de licita.ec pidió confirmar que soy persona y no la abrí). <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">solo el título y número; detalle: no encontrado</small> <a href="https://licita.ec/buscar/infimas/NIC-0160056220001-2026-00189-1625289" target="_blank" rel="noopener">https://licita.ec/buscar/infimas/NIC-0160056220001-2026-00189-1625289</a></li>
+<li>Lectura: la ínfima cuantía permite que entidades de provincia contraten sin concurso, lo que favorece a proveedores que ya estén calificados y visibles en el portal. <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span></li>
+</ul>
+<p><strong>Regulación que fija el requisito de calificación</strong></p>
+<ul>
+<li>Superintendencia de Bancos: la calificación de actuarios (personas naturales y jurídicas) es para el Sistema Nacional de Seguridad Social, y el estudio actuarial de un fondo complementario debe ser elaborado por persona natural o jurídica previamente calificada por esa Superintendencia. <a href="https://www.gob.ec/sb/tramites/calificacion-actuarios" target="_blank" rel="noopener">https://www.gob.ec/sb/tramites/calificacion-actuarios</a> · <a href="https://www.superbancos.gob.ec/bancos/wp-content/uploads/downloads/2020/06/L2_IV_cap_II.pdf" target="_blank" rel="noopener">https://www.superbancos.gob.ec/bancos/wp-content/uploads/downloads/2020/06/L2_IV_cap_II.pdf</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">el trámite; la definición de «estudio actuarial» la leí en el extracto de búsqueda del segundo enlace</small></li>
+<li>Superintendencia de Compañías: calificación separada para actuarios de seguros, reaseguros y medicina prepagada; el aspirante debe acreditar al menos tres años de servicios actuariales en Ecuador; la calificación vale tres años. <a href="https://www.gob.ec/scvs/tramites/calificacion-personas-naturales-juridicas-presenten-servicios-actuariales-empresas-seguros-companias-reaseguros-empresas-medicina-prepagada" target="_blank" rel="noopener">https://www.gob.ec/scvs/tramites/calificacion-personas-naturales-juridicas-presenten-servicios-actuariales-empresas-seguros-companias-reaseguros-empresas-medicina-prepagada</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></li>
+<li>Efecto: los tres años de experiencia exigidos son una barrera de entrada para firmas nuevas en seguros y medicina prepagada; no aplica a jubilación patronal para empresas privadas en general, sobre la cual no encontré un requisito de calificación equivalente. <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span></li>
+</ul>
+<p><strong>Fondos y entidades locales que contratan estudios</strong></p>
+<ul>
+<li>FCPC de los Servidores de la Universidad de Cuenca (Fondoprovida), creado por Resolución SBS-2007-094; una tesis lo describe como fondo complementario previsional cerrado ubicado en Cuenca. <a href="http://www.fcpcucuenca.com.ec/" target="_blank" rel="noopener">http://www.fcpcucuenca.com.ec/</a> · <a href="https://dspace-test.ucuenca.edu.ec/bitstream/123456789/32033/1/Trabajo-de-Titulaci%C3%B3n.pdf" target="_blank" rel="noopener">https://dspace-test.ucuenca.edu.ec/bitstream/123456789/32033/1/Trabajo-de-Titulaci%C3%B3n.pdf</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">que existe; no pude ver quién le hace el estudio</small></li>
+<li>Mutualista Azuay: su informe financiero 2025 indica que el estudio de beneficios debe hacerse anualmente por un actuario calificado con el método de crédito unitario proyectado (extracto de búsqueda; no abrí el PDF). <a href="https://www.mutualistaazuay.com/Portals/0/Documentos/Transparencia/InformacionFinanciera/01FinancieroMutualista2025.pdf" target="_blank" rel="noopener">https://www.mutualistaazuay.com/Portals/0/Documentos/Transparencia/InformacionFinanciera/01FinancieroMutualista2025.pdf</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">solo en extracto</small></li>
+</ul>
+<p><strong>Presencia de reguladores en la zona</strong></p>
+<ul>
+<li>La Superintendencia de Compañías tiene intendencias en Ambato y Loja; la página de trámites de la SB lista atención en Cuenca. <a href="https://www.gob.ec/scvs/tramites/calificacion-personas-naturales-juridicas-presenten-servicios-actuariales-empresas-seguros-companias-reaseguros-empresas-medicina-prepagada" target="_blank" rel="noopener">https://www.gob.ec/scvs/tramites/calificacion-personas-naturales-juridicas-presenten-servicios-actuariales-empresas-seguros-companias-reaseguros-empresas-medicina-prepagada</a> · <a href="https://www.gob.ec/sb/tramites/calificacion-actuarios" target="_blank" rel="noopener">https://www.gob.ec/sb/tramites/calificacion-actuarios</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en extracto de búsqueda</small></li>
+</ul>
+<p><strong>Gremios para eventos</strong></p>
+<ul>
+<li>Cámara de Comercio de Cuenca (<a href="https://camaracuenca.com/" target="_blank" rel="noopener">https://camaracuenca.com/</a>, «gremio más grande del sur del país», 28.032 seguidores en Facebook al capturar) y CIPEM, Cámara de Industrias, Producción y Empleo (<a href="https://ec.linkedin.com/company/cipemec" target="_blank" rel="noopener">https://ec.linkedin.com/company/cipemec</a>, «gremio empresarial más representativo del Austro», 84 años). <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></li>
+</ul>
+<hr>
+<h2 id="implicaciones-para-actuaria-marcadas-como-inferencia">5. Implicaciones para Actuaria (marcadas como inferencia)</h2>
+<ol>
+<li>En la zona el competidor es la distancia: una firma de Quito con auditoría (ABALT) o con marca fuerte en jubilación patronal (Volrisk) llega por teléfono o correo. Una oficina local o una gira presencial constante cambia esa ecuación, y Actuaria ya la inició. <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span></li>
+<li>Hay nicho sin ocupar visible: ninguna firma que encontré declara equipo, línea telefónica o evento en Cuenca, Loja, Ambato, Riobamba o Ibarra. <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span><small class="tag_rest">de la ausencia de hallazgos, con la salvedad de la sección 6</small></li>
+<li>Las asesorías contables locales son el canal: son quienes ven la nómina y el cierre fiscal de la PYME de provincia. <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span></li>
+<li>El mayor volumen potencial no está en empresas que cambian de proveedor, sino en las que aún no hacen el estudio (25 % sin provisión entre las industriales de Cuenca evaluadas). <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span><small class="tag_rest">de la cifra de la sección 4</small></li>
+<li>Vigilar a las firmas con crecimiento reciente en SEO (Logaritmo y su <code>llms.txt</code>) y a las nuevas (Ekoactuarial, Tactary, «Asesoría Actuarial &amp; All Capacitaciones EACDP S.A.S.», constituida en Guayaquil el 2025-12-23 según <a href="https://datacil.com/empresa/0993404989001" target="_blank" rel="noopener">https://datacil.com/empresa/0993404989001</a>, que apareció en búsquedas) por si abren oficina o gira en la Sierra. <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span></li>
+</ol>
+<hr>
+<h2 id="lo-que-no-pude-obtener">6. Lo que no pude obtener</h2>
+<ul>
+<li><strong>El listado oficial de personas jurídicas y naturales calificadas para servicios actuariales de la Superintendencia de Compañías</strong> (<a href="https://appscvs.supercias.gob.ec/SolicitudesCalificacion/consultaFormM.zul" target="_blank" rel="noopener">https://appscvs.supercias.gob.ec/SolicitudesCalificacion/consultaFormM.zul</a> y <code>consultaFormL.zul</code>). Es una consulta pública pero exige JavaScript y una sesión interactiva; con <code>fetch</code> solo devuelve «JavaScript must be enabled». Es la fuente más probable para detectar actuarios en Cuenca, Loja o Ambato. Sugerencia: abrirla en navegador y filtrar por ciudad, con aviso previo de uso del navegador compartido.</li>
+<li>El registro de calificados de la Superintendencia de Bancos (<a href="https://www.superbancos.gob.ec/bancos/calificaciones-otorgadas/" target="_blank" rel="noopener">https://www.superbancos.gob.ec/bancos/calificaciones-otorgadas/</a>): no lo abrí.</li>
+<li>Directorios mercantiles con filtro por ciudad y actividad (Datacil, Encuentra, EMIS, D&amp;B): D&amp;B bloquea con verificación humana; no los usé para listar, solo para identificar a EYD.</li>
+<li>Fichas de contratación pública con adjudicatario y monto (licita.ec pide confirmar que se es persona; socebot no mostró adjudicatario). No intenté eludir esas pantallas.</li>
+<li>Redes de las firmas nuevas (seguidores, frecuencia) salvo LinkedIn de Ekoactuarial; LinkedIn de personas devolvió error 999.</li>
+<li>Oficina de Andersen Ecuador en Cuenca: un resumen de búsqueda la mencionó, pero su página de oficinas no mostró «Cuenca» en mi lectura ni encontré oferta actuarial; no la incluyo como firma competidora.</li>
+<li>Actuarios independientes y docentes que vendan estudios a título personal: sin sitio web, no son visibles con estos métodos.</li>
+<li>Ciudades de la Amazonía (Macas, Lago Agrio, Puyo, Tena): no hubo ningún resultado relevante en las búsquedas; la ausencia aquí es de datos, no de mercado. Tulcán, Latacunga y Azogues, igual.</li>
+<li>Precios de cualquier firma de la zona: no encontré ninguno publicado. Ver los datos de precios de las firmas conocidas en sus archivos respectivos.</li>
+</ul>
+<hr>
+<h2 id="fuentes-consultadas-indice">7. Fuentes consultadas (índice)</h2>
+<ul>
+<li>Firmas: <a href="https://www.abaltecuador.com/" target="_blank" rel="noopener">https://www.abaltecuador.com/</a> · <a href="https://www.volrisk.com/en/contactenos" target="_blank" rel="noopener">https://www.volrisk.com/en/contactenos</a> · <a href="https://ekoactuarial.com/" target="_blank" rel="noopener">https://ekoactuarial.com/</a> · <a href="https://ec.linkedin.com/company/eko-actuarial" target="_blank" rel="noopener">https://ec.linkedin.com/company/eko-actuarial</a> · <a href="https://www.tactary.com/" target="_blank" rel="noopener">https://www.tactary.com/</a> · <a href="https://deltechaudit.ec/" target="_blank" rel="noopener">https://deltechaudit.ec/</a> · <a href="https://urglobal.com/gestion-empresarial/estudios-actuariales-en-ecuador/" target="_blank" rel="noopener">https://urglobal.com/gestion-empresarial/estudios-actuariales-en-ecuador/</a> · <a href="https://www.atlas-consultores.com/" target="_blank" rel="noopener">https://www.atlas-consultores.com/</a> · <a href="https://www.servibasasesores.com/" target="_blank" rel="noopener">https://www.servibasasesores.com/</a> · <a href="http://www.patco.com.ec/contactos.html" target="_blank" rel="noopener">http://www.patco.com.ec/contactos.html</a> · <a href="https://coema-actuarial.com/contacto/" target="_blank" rel="noopener">https://coema-actuarial.com/contacto/</a></li>
+<li>Actuaria: <a href="https://actuaria.com/contacto" target="_blank" rel="noopener">https://actuaria.com/contacto</a> · <a href="https://actuaria.com/nosotros" target="_blank" rel="noopener">https://actuaria.com/nosotros</a> · <a href="https://masterclass.actuaria.com/" target="_blank" rel="noopener">https://masterclass.actuaria.com/</a> y las publicaciones de LinkedIn/Instagram citadas en 3.4</li>
+<li>Mercado: <a href="https://www.redalyc.org/journal/6955/695578805009/" target="_blank" rel="noopener">https://www.redalyc.org/journal/6955/695578805009/</a> · <a href="https://dspace.uazuay.edu.ec/handle/datos/7715" target="_blank" rel="noopener">https://dspace.uazuay.edu.ec/handle/datos/7715</a> · <a href="https://socebot.com/procesos-sercop/nic-0690000512001-2026-00079-440909/" target="_blank" rel="noopener">https://socebot.com/procesos-sercop/nic-0690000512001-2026-00079-440909/</a> · <a href="https://www.gob.ec/sb/tramites/calificacion-actuarios" target="_blank" rel="noopener">https://www.gob.ec/sb/tramites/calificacion-actuarios</a> · <a href="https://www.gob.ec/scvs/tramites/calificacion-personas-naturales-juridicas-presenten-servicios-actuariales-empresas-seguros-companias-reaseguros-empresas-medicina-prepagada" target="_blank" rel="noopener">https://www.gob.ec/scvs/tramites/calificacion-personas-naturales-juridicas-presenten-servicios-actuariales-empresas-seguros-companias-reaseguros-empresas-medicina-prepagada</a> · <a href="http://www.fcpcucuenca.com.ec/" target="_blank" rel="noopener">http://www.fcpcucuenca.com.ec/</a></li>
+<li>Descartes: <a href="https://observaec.com/proveedores/0190501752001" target="_blank" rel="noopener">https://observaec.com/proveedores/0190501752001</a> · <a href="https://www.uazuay.edu.ec/en/noticias/lanzamiento-del-libro-calculo-actuarial" target="_blank" rel="noopener">https://www.uazuay.edu.ec/en/noticias/lanzamiento-del-libro-calculo-actuarial</a></li>
+</ul>
+</article></main></div>
+<footer class="foot"><span><b>Actuaria Consultores</b> · Datos de respaldo</span><span>23-dic-2026 · Sin indexar</span></footer>
+</body></html>
