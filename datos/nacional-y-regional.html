@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Jugadores nacionales y regionales</title>
+<link rel="icon" type="image/png" href="https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a9883c0a48926ccd2c2e1f4_Light.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&family=Prompt:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+<style>
+@font-face{font-family:"Lemon Milk Pro";src:url("https://webflow-files-prod.global.ssl.fastly.net/6967c96e0fba2ea4f94d3c69/fonts/6aeba20ae9d18b17fe9e2840-lemon-milk-pro-400.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Lemon Milk Pro";src:url("https://webflow-files-prod.global.ssl.fastly.net/6967c96e0fba2ea4f94d3c69/fonts/6aeba20a563b6dd8d197f85f-lemon-milk-pro-700.woff2") format("woff2");font-weight:700;font-display:swap}
+:root{--f-display:"Lemon Milk Pro",Tahoma,sans-serif;--f-sub:Nunito,system-ui,sans-serif;--f-body:Prompt,system-ui,sans-serif;
+--navy:#151f47;--indigo:#4c64d9;--blue:#3061aa;--orange:#df5e2d;--orange-text:#a8431c;--orange-soft:#ffbba1;--bg:#f3f6fc;--box:#e8ecf4;--page:#e6eaf2;
+--ink-2:rgba(21,31,71,.78);--ink-3:rgba(21,31,71,.58);--line:rgba(21,31,71,.1);
+--ok:#1b5e20;--ok-bg:rgba(76,175,80,.16);--warn:#663c00;--warn-bg:rgba(255,179,0,.2);--bad:#5f2120;--bad-bg:rgba(229,57,53,.13);--info:#2f5fcc;--info-bg:rgba(76,100,217,.13);
+--neu:10px 10px 26px rgba(15,23,42,.08),-10px -10px 24px rgba(255,255,255,.9);--neu-sm:4px 4px 10px rgba(15,23,42,.07),-4px -4px 10px rgba(255,255,255,.9)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--page);color:var(--navy);font:400 15.5px/1.7 var(--f-body);-webkit-font-smoothing:antialiased}
+a{color:var(--blue);text-underline-offset:3px}a:hover{color:var(--indigo)}
+a[target=_blank]::after{content:"\f35d";font-family:"Font Awesome 6 Free";font-weight:900;font-size:.7em;margin-left:.35em;opacity:.7}
+code{font-family:ui-monospace,Consolas,monospace;font-size:.84em;background:rgba(21,31,71,.06);border-radius:6px;padding:.1em .4em;overflow-wrap:anywhere}
+h1,h2,h3,h4{margin:0;color:var(--navy);line-height:1.2;font-family:var(--f-sub)}
+p{margin:0 0 12px}ul,ol{margin:0 0 12px;padding-left:22px}li{margin-bottom:6px}strong{font-weight:600}
+/* cover */
+.cover{position:relative;overflow:hidden;background:var(--bg)}
+.cover_bg{position:absolute;inset:0;background:url("https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a831672361773e17ee3358b_background.png") center/620px;opacity:.5}
+.cover_glow{position:absolute;inset:0;background:radial-gradient(900px 520px at 90% -10%,rgba(76,100,217,.18),transparent 60%),radial-gradient(700px 420px at -5% 105%,rgba(223,94,45,.14),transparent 60%)}
+.cover_in{position:relative;max-width:1240px;margin:0 auto;padding:30px 28px 56px}
+.cover_top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:46px}
+.cover_logo{height:36px;width:auto;display:block}
+.pill{display:inline-flex;align-items:center;gap:9px;padding:10px 18px;border-radius:999px;background:var(--navy);color:#fff;font:800 14px var(--f-sub);text-decoration:none;box-shadow:var(--neu-sm)}
+.pill:hover{background:var(--indigo);color:#fff}.pill.alt{background:var(--bg);color:var(--navy)}.pill.alt:hover{background:var(--box);color:var(--navy)}
+.pill::after{display:none!important}
+.cover_grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center}
+.eyebrow{display:flex;align-items:center;gap:14px;font:900 11px var(--f-sub);letter-spacing:.22em;text-transform:uppercase;color:var(--orange-text);margin:0 0 12px}
+.eyebrow::before{content:"";width:36px;height:2px;background:var(--orange)}
+.cover h1{font:700 clamp(32px,4.6vw,56px)/1.08 var(--f-display);letter-spacing:-.5px;margin:0 0 18px}
+.cover h1 span{color:var(--orange)}
+.cover_lead{font-size:18px;color:var(--ink-2);max-width:620px;margin:0 0 26px}
+.cover_cta{display:flex;flex-wrap:wrap;gap:12px}
+.video{background:var(--box);border-radius:24px;box-shadow:var(--neu);padding:12px}
+.video video{display:block;width:100%;border-radius:16px;background:var(--navy);aspect-ratio:16/9}
+.video figcaption{display:flex;align-items:center;gap:10px;padding:12px 6px 2px;font:700 13.5px var(--f-sub);color:var(--ink-2)}
+.video figcaption i{color:var(--orange)}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:40px}
+.kpi{position:relative;background:var(--box);border-radius:18px;padding:18px 18px 16px;box-shadow:var(--neu-sm)}
+.kpi>i{position:absolute;top:16px;right:16px;color:rgba(223,94,45,.6);font-size:17px}
+.kpi b{display:block;font:700 34px/1.05 var(--f-display);color:var(--navy)}
+.kpi span{display:block;margin-top:6px;font-size:13.5px;color:var(--ink-2);line-height:1.4}
+/* layout */
+.layout{max-width:1320px;margin:0 auto;padding:34px 24px 40px;display:grid;grid-template-columns:240px minmax(0,1fr);gap:34px;align-items:start}
+.layout.solo{grid-template-columns:minmax(0,1fr)}
+main{min-width:0;overflow-wrap:anywhere}
+.toc{position:sticky;top:18px;max-height:calc(100vh - 36px);overflow:auto;padding:18px 12px;background:var(--bg);border-radius:18px;box-shadow:var(--neu-sm)}
+.toc_title{font:900 11px var(--f-sub);letter-spacing:.2em;text-transform:uppercase;color:var(--ink-3);margin:0 8px 10px}
+.toc ol{list-style:none;margin:0;padding:0;counter-reset:toc}.toc li{margin:0;counter-increment:toc}
+.toc a{display:flex;gap:10px;align-items:baseline;padding:6px 8px;border-radius:10px;font:700 13.5px var(--f-sub);color:var(--ink-2);text-decoration:none}
+.toc a::before{content:counter(toc,decimal-leading-zero);font-size:11px;font-weight:900;color:var(--ink-3);min-width:18px}
+.toc a:hover{background:var(--box);color:var(--navy)}.toc a.on{background:var(--navy);color:#fff}.toc a.on::before{color:var(--orange-soft)}
+/* sheets */
+.sec{background:var(--bg);border-radius:22px;box-shadow:var(--neu);padding:24px 44px 30px;margin-bottom:28px}
+.sheet_head{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-bottom:14px;margin-bottom:26px;border-bottom:1px solid var(--line)}
+.sheet_head img{height:22px;width:auto;display:block}
+.sheet_head span{font:900 11px var(--f-sub);letter-spacing:.22em;text-transform:uppercase;color:var(--ink-3)}
+.sec h2{display:flex;align-items:center;gap:16px;font:700 30px/1.15 var(--f-display);letter-spacing:-.5px;margin:0 0 20px}
+.h2_ico,.foda_ico{flex:none;width:48px;height:48px;border-radius:50%;display:inline-grid;place-items:center;background:rgba(223,94,45,.12);color:var(--orange);font-size:20px}
+.sec h3{display:flex;align-items:center;gap:12px;font:800 20px/1.25 var(--f-sub);margin:30px 0 10px}
+.sec h3::before{content:"\f111";font-family:"Font Awesome 6 Free";font-weight:900;font-size:9px;color:var(--orange)}
+#cada-competidor-en-detalle h3::before,#competencia-por-zona h3::before{content:"\f1ad";font-size:15px;width:34px;height:34px;border-radius:50%;display:inline-grid;place-items:center;background:rgba(223,94,45,.12)}
+.sec h4{font:800 16px var(--f-sub);color:var(--blue);margin:20px 0 6px}
+.sec>p,.sec>ul,.sec>ol{color:var(--ink-2)}
+.sec_resumen>ol{counter-reset:r;list-style:none;padding:0;display:grid;gap:12px}
+.sec_resumen>ol>li{counter-increment:r;position:relative;background:var(--box);border-radius:16px;box-shadow:var(--neu-sm);padding:16px 18px 14px 64px;margin:0}
+.sec_resumen>ol>li::before{content:counter(r);position:absolute;left:16px;top:14px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:var(--orange-soft);font:900 15px var(--f-sub)}
+hr{border:0;border-top:1px solid var(--line);margin:26px 0}
+blockquote{margin:14px 0;padding:6px 16px;border-left:4px solid var(--orange);background:rgba(223,94,45,.08);border-radius:0 12px 12px 0}
+.tabla{overflow-x:auto;margin:16px 0;border-radius:16px;background:var(--box);box-shadow:var(--neu-sm)}
+table{border-collapse:collapse;width:100%;font-size:13.8px;min-width:600px}
+th{background:var(--navy);color:#fff;text-align:left;padding:11px 14px;font:800 12.5px var(--f-sub);letter-spacing:.04em}
+td{padding:10px 14px;border-top:1px solid var(--line);vertical-align:top;color:var(--ink-2)}td:first-child{color:var(--navy);font-weight:600}
+tr:nth-child(even) td{background:rgba(255,255,255,.45)}
+.tag{display:inline-flex;align-items:center;gap:6px;font:800 11.5px var(--f-sub);letter-spacing:.03em;padding:2px 10px;border-radius:999px;margin:0 2px;vertical-align:middle;white-space:nowrap}
+.tag i{font-size:11px}.tag_rest{color:var(--ink-3);font-size:.82em;margin-left:2px}
+.tag-ok{background:var(--ok-bg);color:var(--ok)}.tag-warn{background:var(--warn-bg);color:var(--warn)}.tag-bad{background:var(--bad-bg);color:var(--bad)}.tag-info{background:var(--info-bg);color:var(--info)}
+.foda{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:10px 0 6px}
+.foda_card{position:relative;background:var(--box);border-radius:18px;box-shadow:var(--neu-sm);padding:20px 22px 12px;border-top:4px solid var(--orange)}
+.foda_card h3{margin-top:0;font-family:var(--f-display);font-weight:700;font-size:19px}.foda_card h3::before{display:none}
+.foda_card .foda_ico{position:absolute;right:16px;top:14px;width:42px;height:42px;font-size:17px}
+.foda_card ul{padding-left:20px;color:var(--ink-2);font-size:14.5px}
+.foda_f{border-color:#2e7d32}.foda_f .foda_ico{background:var(--ok-bg);color:var(--ok)}
+.foda_o{border-color:var(--indigo)}.foda_o .foda_ico{background:var(--info-bg);color:var(--info)}
+.foda_d{border-color:#ffb300}.foda_d .foda_ico{background:var(--warn-bg);color:var(--warn)}
+.foda_a{border-color:#e53935}.foda_a .foda_ico{background:var(--bad-bg);color:var(--bad)}
+.foot{max-width:1320px;margin:0 auto;padding:0 24px 50px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;color:var(--ink-3);font-size:13px}
+.foot b{font:900 13px var(--f-sub);color:var(--orange-text)}
+.dhead{background:var(--bg);box-shadow:var(--neu-sm)}.dhead .cover_in{padding:22px 28px}.dhead .cover_top{margin:0}
+@media(max-width:980px){.cover_grid{grid-template-columns:minmax(0,1fr)}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.layout{grid-template-columns:minmax(0,1fr);padding:20px 12px}.toc{position:static;max-height:none}.toc ol{display:flex;flex-wrap:wrap;gap:2px 6px}.foda{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.sec{padding:18px 18px 22px}.sec h2{font-size:22px;gap:12px}.h2_ico{width:40px;height:40px;font-size:16px}.cover_in{padding:22px 16px 40px}.cover_top{margin-bottom:30px}.pill{padding:9px 14px;font-size:13px}.sec_resumen>ol>li{padding:14px 14px 12px 56px}.kpi b{font-size:28px}}
+.dato{background:var(--bg);border-radius:22px;box-shadow:var(--neu);padding:14px 40px 34px}.dato h1{font:700 30px/1.15 var(--f-display);margin:20px 0}.dato h2{font:800 22px var(--f-sub);margin:34px 0 10px;padding-top:18px;border-top:1px solid var(--line)}@media(max-width:640px){.dato{padding:8px 16px 24px}}</style>
+</head>
+<body>
+<header class="dhead"><div class="cover_in"><div class="cover_top"><img class="cover_logo" src="https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a70bbec17f7fc765c2ea5d9_logo-actuaria.svg" alt="Actuaria Consultores"><a class="pill" href="../index.html"><i class="fa-solid fa-arrow-left"></i> Volver al informe</a></div></div></header>
+<div class="layout solo"><main><article class="dato"><h1 id="benchmark-nacional-y-regional-jugadores-con-alcance-fuera-de-quito-tamano-del-mercado-y-gremios">Benchmark nacional y regional: jugadores con alcance fuera de Quito, tamaño del mercado y gremios</h1>
+<p>Fecha de captura: 23-dic-2026. Solo información pública, sin sesión, sin formularios, sin contactar a nadie. Complementa (y no repite) <code>mercado-y-busqueda.md</code> y <code>logaritmo-y-otros.md</code>. Jugadores ya fichados y excluidos aquí: Actuaria Consultores, Volrisk, Iceberg Actuarial, Logaritmo, Risko Actuarios, HR&amp;SS, Patco, ABALT.</p>
+<p>Etiquetas: <strong><span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></strong> = lo leí en la fuente citada (página, PDF o texto de resultado del buscador, según se indica); <strong><span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span></strong> = deducción mía, con la cuenta o el motivo; <strong><span class="tag tag-info"><i class="fa-solid fa-circle-question"></i>no encontrado</span></strong> = no apareció en lo público que pude abrir (no equivale a «no existe»).</p>
+<hr>
+<h2 id="resumen">Resumen</h2>
+<ul>
+<li>Ninguna consultora internacional de beneficios o actuaría (Mercer/Marsh, WTW, Milliman, Buck) muestra una práctica actuarial de jubilación patronal y desahucio en Ecuador. Mercer ya no tiene página para Ecuador (la URL <code>/es-ec</code> devuelve 404 con el aviso «Mercer is now Marsh») y Milliman solo aparece por la iniciativa con el PNUD, no por oficina propia <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span>.</li>
+<li>Sí tienen oficina en Ecuador y venden a empresas Aon (Quito y Guayaquil, «entre los 10 corredores más grandes»), Gallagher (Quito) y Korn Ferry (Quito), pero en lo que pude abrir ofrecen seguros, corretaje y compensación, no estudios NIC 19 <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">la presencia; no encontrado el servicio actuarial</small>.</li>
+<li>Las firmas de auditoría de red (Deloitte, EY, PwC, BDO, Grant Thornton, Moore, Forvis Mazars) no muestran «actuarial» en sus portadas de Ecuador. Deloitte tiene práctica actuarial de beneficios a empleados en Colombia, Chile y Panamá <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en documentos regionales</small>. Su papel en Ecuador es de prescriptor, no de competidor directo <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span>.</li>
+<li>Los nuevos competidores nacionales son pequeños y de otro tipo: una firma de Guayaquil (ENIIF Consulting), una consultora de RR. HH. con «motor actuarial» propio y contenido sobre jubilación patronal (Tagline, cobertura nacional declarada), auditoras que publican guías y un repositorio abierto de cálculo NIC 19. Los programas de nómina y contabilidad (NóminaEC, Runa, Siigo Contífico) no muestran jubilación patronal en sus portadas.</li>
+<li>Mercado nacional: 1.241.279 empresas activas (INEC, REEM 2025); 172.615 entes societarios controlados por la SCVS a dic-2025; 149.165 con estados financieros presentados al corte del ranking 2025. Medianas y grandes: 23.840; con las pequeñas: 89.348. Techo razonable de empresas obligadas a provisionar: unas 149.000; núcleo de alta probabilidad: unas 24.000 <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span><small class="tag_rest">cuentas en la sección 3</small>.</li>
+<li>Oferta de actuarios muy escasa: la asociación gremial (AEACT) reporta 7 miembros en el recuento de la IAA y no publica padrón. La maestría PUCE-EPN lleva dos cohortes. No hay listado público de firmas calificadas por la SB ni por la SCVS <span class="tag tag-info"><i class="fa-solid fa-circle-question"></i>no encontrado</span>.</li>
+<li>Kcer Seguros: agencia asesora productora de seguros con matriz en Riobamba y oficinas en Quito y Ambato; no hay rastro público de servicio actuarial ni de alianza con una firma actuarial <span class="tag tag-info"><i class="fa-solid fa-circle-question"></i>no encontrado</span><small class="tag_rest">su sitio no cargó</small>.</li>
+</ul>
+<hr>
+<h2 id="tabla-de-jugadores-nuevos">1. Tabla de jugadores nuevos</h2>
+<p>Amenaza para Actuaria: alta / media / baja. Entre paréntesis, si es competidor directo o canal.</p>
+<div class="tabla"><table><thead><tr>
+<th>#</th>
+<th>Jugador</th>
+<th>Tipo</th>
+<th>Presencia en Ecuador</th>
+<th>Qué ofrece aquí</th>
+<th>Amenaza</th>
+</tr>
+</thead><tbody><tr>
+<td>1</td>
+<td>Mercer / Marsh</td>
+<td>Consultora de beneficios</td>
+<td>No encontrada. <code>mercer.com/es-ec</code> devuelve 404 («Mercer is now Marsh»); hay páginas actuariales de Chile y Colombia y de beneficios de Perú y México</td>
+<td>Valuaciones actuariales en otros países</td>
+<td><span class="tag tag-ok"><i class="fa-solid fa-shield-halved"></i>Baja</span> (directo)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>WTW</td>
+<td>Consultora y corredor</td>
+<td>No encontrada (listados de oficinas de otros países; <code>wtwco.com/es-ec</code> respondió 429 y no pude leerla)</td>
+<td>Retiro y beneficios en México, Perú, etc.</td>
+<td><span class="tag tag-ok"><i class="fa-solid fa-shield-halved"></i>Baja</span> (directo)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Milliman</td>
+<td>Firma actuarial global</td>
+<td>Sin oficina local; la lista de países de latinoamérica de su sitio solo incluye Brasil. Trabaja en Ecuador por la iniciativa GAIN con el PNUD (misión de abril de 2023)</td>
+<td>Fortalece la oferta de actuarios, no vende estudios</td>
+<td><span class="tag tag-ok"><i class="fa-solid fa-shield-halved"></i>Baja</span> (directo); alta influencia en la oferta de talento</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Aon Ecuador</td>
+<td>Corredor de seguros y RR. HH.</td>
+<td>Quito y Guayaquil; abrió en 2004, compró un asesor local en 2010, se declara entre los 10 mayores corredores</td>
+<td>Seguros, vida y asistencia médica para personas; sin estudio NIC 19 visible</td>
+<td><span class="tag tag-ok"><i class="fa-solid fa-shield-halved"></i>Baja</span> (canal: es dueño de la relación con clientes corporativos)</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Gallagher</td>
+<td>Corredor y consultoría</td>
+<td>Quito (Edif. T6, of. 702, Av. 6 de Diciembre y J. Boussingault)</td>
+<td>Menú global «Benefits &amp; HR Consulting»; nada específico de Ecuador</td>
+<td><span class="tag tag-ok"><i class="fa-solid fa-shield-halved"></i>Baja</span></td>
+</tr>
+<tr>
+<td>6</td>
+<td>Buck</td>
+<td>Consultora actuarial de beneficios (parte de Gallagher)</td>
+<td>No encontrada</td>
+<td>Países de otras regiones</td>
+<td><span class="tag tag-ok"><i class="fa-solid fa-shield-halved"></i>Baja</span></td>
+</tr>
+<tr>
+<td>7</td>
+<td>Lockton</td>
+<td>Corredor</td>
+<td>Solo un anuncio de 2012 (empresa de reaseguro en Quito con 18 personas y socio minorista Ecuaprimas); sin página actual</td>
+<td>Reaseguro y seguros corporativos</td>
+<td><span class="tag tag-ok"><i class="fa-solid fa-shield-halved"></i>Baja</span></td>
+</tr>
+<tr>
+<td>8</td>
+<td>Korn Ferry (Hay)</td>
+<td>Consultora de compensación</td>
+<td>Quito (Av. 12 de Octubre y Abraham Lincoln, Edif. 1492, piso 5)</td>
+<td>Total Rewards, compensación</td>
+<td><span class="tag tag-ok"><i class="fa-solid fa-shield-halved"></i>Baja</span></td>
+</tr>
+<tr>
+<td>9</td>
+<td>Deloitte, EY, PwC, KPMG, BDO, Grant Thornton, Moore, Forvis Mazars, Jauditag</td>
+<td>Auditoras y redes</td>
+<td>Todas con sitio local; ninguna muestra «actuarial» en la portada de Ecuador</td>
+<td>EY publica alertas tributarias sobre jubilación patronal; Deloitte tiene práctica actuarial en Colombia, Chile y Panamá</td>
+<td><span class="tag tag-warn"><i class="fa-solid fa-gauge-high"></i>Media</span> como prescriptor o subcontratista; baja como competidor</td>
+</tr>
+<tr>
+<td>10</td>
+<td>ENIIF Consulting</td>
+<td>Firma pequeña de Guayaquil</td>
+<td>Guayaquil (dirección en Av. Quito y 9 de Octubre, según el buscador)</td>
+<td>«Cálculo de jubilación patronal e indemnización por desahucio», NIIF, conciliación del patrimonio</td>
+<td><span class="tag tag-ok"><i class="fa-solid fa-shield-halved"></i>Baja</span> a media (local en Guayaquil)</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Tagline</td>
+<td>Consultora de gestión humana y cumplimiento</td>
+<td>Quito, «cobertura nacional»: Quito, Guayaquil, Cuenca, Ambato, Ibarra, Loja, Santo Domingo; desde 2007, «100+ empresas»</td>
+<td>Guías largas de jubilación patronal y desahucio con «motor actuarial y motor laboral de Tagline»; sin página de servicio actuarial</td>
+<td><span class="tag tag-warn"><i class="fa-solid fa-gauge-high"></i>Media</span> (captura búsquedas y trato con RR. HH.)</td>
+</tr>
+<tr>
+<td>12</td>
+<td>SMS Auditores / Deltech Audit</td>
+<td>Auditoría y contabilidad</td>
+<td>Ecuador; sin ciudad confirmada</td>
+<td>Guía de jubilación patronal; el menú muestra auditoría, nómina y valoraciones, no estudios actuariales</td>
+<td><span class="tag tag-ok"><i class="fa-solid fa-shield-halved"></i>Baja</span></td>
+</tr>
+<tr>
+<td>13</td>
+<td>NóminaEC (nomina.utiliec.com)</td>
+<td>Calculadora gratuita de nómina</td>
+<td>En línea</td>
+<td>Rol, décimos, vacaciones, utilidades, finiquito, horas extras, fondos de reserva, renta; sin jubilación patronal</td>
+<td><span class="tag tag-ok"><i class="fa-solid fa-shield-halved"></i>Baja</span></td>
+</tr>
+<tr>
+<td>14</td>
+<td>Runa HR</td>
+<td>Software de nómina</td>
+<td>Ecuador (módulo EC)</td>
+<td>Nómina, IESS, décimos, fondos de reserva; publica guía de jubilación patronal; RunaGO gratis hasta 25 empleados</td>
+<td><span class="tag tag-ok"><i class="fa-solid fa-shield-halved"></i>Baja</span> hoy; media si agrega un módulo</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Siigo Contífico</td>
+<td>Software contable</td>
+<td>Ecuador</td>
+<td>Facturación, contabilidad, plan para contadores; sin mención de jubilación en la portada</td>
+<td><span class="tag tag-ok"><i class="fa-solid fa-shield-halved"></i>Baja</span> hoy; media si agrega un módulo (canal contable)</td>
+</tr>
+<tr>
+<td>16</td>
+<td>Sistema-Valuador-Actuarial (GitHub)</td>
+<td>Repositorio abierto</td>
+<td>En línea</td>
+<td>Motor de provisiones NIC 19 con arts. 185 y 216 del Código del Trabajo</td>
+<td><span class="tag tag-ok"><i class="fa-solid fa-shield-halved"></i>Baja</span></td>
+</tr>
+<tr>
+<td>17</td>
+<td>Corredores locales (Multiapoyo, ZHM, Gilbert &amp; Boloña, Noboasociados)</td>
+<td>Corredores nacionales</td>
+<td>Quito y Guayaquil</td>
+<td>Seguros; sin servicio actuarial visible</td>
+<td><span class="tag tag-ok"><i class="fa-solid fa-shield-halved"></i>Baja</span></td>
+</tr>
+<tr>
+<td>18</td>
+<td>Kcer Seguros</td>
+<td>Agencia asesora productora</td>
+<td>Riobamba, Quito y Ambato</td>
+<td>Seguros; sin servicio actuarial ni alianza visible</td>
+<td><span class="tag tag-ok"><i class="fa-solid fa-shield-halved"></i>Baja</span></td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2 id="fichas">2. Fichas</h2>
+<h3 id="2-1-consultoras-internacionales-de-beneficios-y-actuaria">2.1 Consultoras internacionales de beneficios y actuaría</h3>
+<p><strong>Mercer / Marsh</strong></p>
+<ul>
+<li>Sitio: <a href="https://www.mercer.com/es-ec" target="_blank" rel="noopener">https://www.mercer.com/es-ec</a> (404, «Mercer is now Marsh») y <a href="https://www.marsh.com/ec" target="_blank" rel="noopener">https://www.marsh.com/ec</a> (404) <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">el 23-dic-2026</small>.</li>
+<li>Ofrece: valuación actuarial en Chile (<code>/es-cl/solutions/retirement/valuaciones-actuariales/</code>) y servicios actuariales de seguros en Colombia (<code>/es-co/solutions/retirement/analitica-y-consultoria-de-datos/servicios-actuariales-seguros/</code>); beneficios en Perú y México; nada para Ecuador <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en resultados del buscador</small>.</li>
+<li>Presencia local: no encontrada. Un informe de impacto social de Marsh Latinoamérica 2018-2019 lista las empresas por país y, según el resumen del buscador, no incluye Ecuador <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en resumen; PDF no abierto</small>.</li>
+<li>Amenaza: baja. Si atienden a multinacionales con sede en Quito, lo harían desde Colombia o Perú <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span>.</li>
+</ul>
+<p><strong>WTW (Willis Towers Watson)</strong></p>
+<ul>
+<li>Sitio: <a href="https://www.wtwco.com/es-ec" target="_blank" rel="noopener">https://www.wtwco.com/es-ec</a> respondió 429, no pude leerlo. Los listados de oficinas del buscador muestran otros países. Hay vacantes de consultoría actuarial de retiro en Ciudad de México <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en resultados</small>.</li>
+<li>Presencia local y servicio actuarial en Ecuador: <span class="tag tag-info"><i class="fa-solid fa-circle-question"></i>no encontrado</span>.</li>
+<li>Amenaza: baja.</li>
+</ul>
+<p><strong>Milliman</strong></p>
+<ul>
+<li>Ficha del programa: <a href="https://www.milliman.com/en/milliman-undp-global-actuarial-initiative/ecuador-fact-sheet" target="_blank" rel="noopener">https://www.milliman.com/en/milliman-undp-global-actuarial-initiative/ecuador-fact-sheet</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">leída completa</small>.</li>
+<li>Contenido: visión de una oferta y una demanda sostenibles de actuarios; intervenciones con universidades (maestría), AEACT, aseguradoras, Superintendencia de Seguros y Superintendencia de Bancos; plazo de 10 años o más; misión de facilitación del 19 al 27 de abril de 2023. Pide que la mayoría de las aseguradoras tengan un departamento actuarial local con uno o dos actuarios calificados y que se formalice la definición de actuario calificado.</li>
+<li>Oficina propia en Ecuador: <span class="tag tag-info"><i class="fa-solid fa-circle-question"></i>no encontrado</span>. El selector de países de su sitio solo lista Brasil en Latinoamérica <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span>.</li>
+<li>Amenaza: baja como competidor. Su influencia es sobre el mercado de talento: si crece el número de actuarios, bajará la barrera para firmas nuevas <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span>.</li>
+</ul>
+<p><strong>Aon Ecuador</strong></p>
+<ul>
+<li>Sitio: <a href="https://www.aon.com/ecuador/acerca-de-aon/aon-ecuador.jsp" target="_blank" rel="noopener">https://www.aon.com/ecuador/acerca-de-aon/aon-ecuador.jsp</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">leído</small>.</li>
+<li>Oficinas: Quito (Av. 6 de Diciembre y J. Boussingault, Edif. T6, piso 6, +593 2 393 3200) y Guayaquil (Km 1,5 vía Samborondón, Edif. Arcos Plaza 2, piso 2, of. 240) según <a href="https://www.aon.com/ecuador/acerca-de-aon/contactenos.jsp" target="_blank" rel="noopener">https://www.aon.com/ecuador/acerca-de-aon/contactenos.jsp</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span>.</li>
+<li>Historia declarada: abrió en Ecuador en 2004; en 2010 adquirió a un asesor local («Corredor de Seguros n.º 904»); «hoy nos ubicamos entre los 10 más grandes a nivel nacional» <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">como afirmación suya</small>.</li>
+<li>Oferta visible: Productos para Personas (vida y asistencia médica), Construyendo Organizaciones Saludables, Evaluaciones de Talento, seguros patrimoniales, ciber. Una encuesta de Aon sobre beneficios corporativos flexibles en Ecuador aparece en un medio (35 % de empresas) <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">solo como título</small>.</li>
+<li>Servicio actuarial NIC 19 en Ecuador: <span class="tag tag-info"><i class="fa-solid fa-circle-question"></i>no encontrado</span>. Aon México sí lista valuaciones actuariales dentro de retiro (otro país) <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en resultado</small>.</li>
+<li>Amenaza: baja como competidor, pero es un canal: quien gestiona el seguro colectivo de una empresa grande puede recomendar o subcontratar al actuario <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span>.</li>
+</ul>
+<p><strong>Gallagher y Buck</strong></p>
+<ul>
+<li>Ficha local: <a href="https://locations.ajg.com/ec/quito-ecuador/av-6-diciembre-y-juan-boussingault" target="_blank" rel="noopener">https://locations.ajg.com/ec/quito-ecuador/av-6-diciembre-y-juan-boussingault</a>, Quito, Av. 6 de Diciembre y Juan Boussingault, Ed. T6, suite 702 <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span>. El menú global trae «Benefits &amp; HR Consulting» sin detalle de Ecuador.</li>
+<li>Gallagher declara operar en Latinoamérica en Colombia, Perú, Ecuador, Chile y Brasil <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en resultado del buscador</small>. Buck aparece vinculada a Gallagher en el sitio de Buck, con páginas del Reino Unido y Canadá; nada de Ecuador <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en resultados</small>.</li>
+<li>Amenaza: baja; mismo razonamiento de canal que Aon.</li>
+</ul>
+<p><strong>Lockton</strong></p>
+<ul>
+<li>Solo un anuncio de 2012: empresa conjunta con Security Re, reaseguro facultativo, operada desde Quito con 18 personas, y socio minorista Ecuaprimas <a href="https://www.insurancejournal.com/news/international/2012/08/31/261480.htm" target="_blank" rel="noopener">https://www.insurancejournal.com/news/international/2012/08/31/261480.htm</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en resultado</small>. Páginas actuales de Lockton: Colombia, Chile, Perú, Uruguay, Argentina; no Ecuador. Estado actual del acuerdo: <span class="tag tag-info"><i class="fa-solid fa-circle-question"></i>no encontrado</span>.</li>
+<li>Amenaza: baja.</li>
+</ul>
+<p><strong>Korn Ferry (Hay Group)</strong></p>
+<ul>
+<li>Oficina de Quito en <a href="https://www.kornferry.com/about-us/global-offices/quito" target="_blank" rel="noopener">https://www.kornferry.com/about-us/global-offices/quito</a> (Av. 12 de Octubre 26-97 y Abraham Lincoln, Edif. 1492, piso 5, of. 501) <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">vía resultado; página abierta, texto de navegación</small>.</li>
+<li>Línea «Total Rewards» (compensación y beneficios); sin servicio actuarial <span class="tag tag-info"><i class="fa-solid fa-circle-question"></i>no encontrado</span>.</li>
+<li>Amenaza: baja; se cruza con RR. HH., no con el estudio.</li>
+</ul>
+<h3 id="2-2-auditoras-y-redes-deloitte-ey-pwc-kpmg-bdo-grant-thornton-moore-forvis-mazars-jauditag">2.2 Auditoras y redes (Deloitte, EY, PwC, KPMG, BDO, Grant Thornton, Moore, Forvis Mazars, Jauditag)</h3>
+<ul>
+<li>Leí las portadas locales (HTML) de BDO (<code>bdo.ec</code>), Grant Thornton (<code>grantthornton.ec</code>), Moore (<code>ec.moore-global.com</code>), PwC (<code>pwc.ec</code>), EY (<code>ey.com/es_ec</code>), Deloitte (<code>deloitte.com/latam/es/.../deloitte-ecuador.html</code>), Forvis Mazars (<code>forvismazars.com/ec/es/offices/quito</code>) y Jauditag (<code>jauditag-ec.com</code>): ninguna contiene la palabra «actuarial» <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">el 23-dic-2026; solo portada, no el sitio completo; en la tabla la fila 9 incluye a KPMG, pero su URL de Ecuador redirigió a la portada global, así que de KPMG no tengo evidencia</small>.</li>
+<li>EY Ecuador publica alertas laborales y tributarias sobre jubilación patronal (jurisprudencia, provisiones de desahucio, reforma): <a href="https://www.ey.com/content/dam/ey-unified-site/ey-com/es-ec/technical/tax/documents/ey-tax-alert-jul5-provisiones-atender-pagos-desahucio-pensiones-jubilares-patronales.pdf" target="_blank" rel="noopener">https://www.ey.com/content/dam/ey-unified-site/ey-com/es-ec/technical/tax/documents/ey-tax-alert-jul5-provisiones-atender-pagos-desahucio-pensiones-jubilares-patronales.pdf</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en resultado</small>.</li>
+<li>Deloitte tiene práctica actuarial de beneficios a empleados con NIC 19 en Colombia (folleto 2019), Chile (infografía) y Panamá (boletín 2023 con contactos de servicios actuariales para Latinoamérica hispana) <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en resultados del buscador; PDF no abiertos</small>. Ecuador: <span class="tag tag-info"><i class="fa-solid fa-circle-question"></i>no encontrado</span>.</li>
+<li>Lectura: en Ecuador estas firmas escriben sobre el tema pero no lo venden de forma visible. Para una multinacional cliente de auditoría, la red regional podría ofrecer un cálculo centralizado <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span><small class="tag_rest">no hay evidencia de que ocurra</small>.</li>
+<li>Amenaza: media como prescriptor (dictan quién calcula), baja como competidor directo.</li>
+</ul>
+<h3 id="2-3-firmas-regionales-colombia-peru-chile-mexico-argentina-espana">2.3 Firmas regionales (Colombia, Perú, Chile, México, Argentina, España)</h3>
+<ul>
+<li>Busqué firmas de esos países que vendan estudios a empresas ecuatorianas. <strong>No encontré ninguna distinta de Volrisk</strong> (que declara presencia en Colombia y Ecuador y ya está fichada). Los resultados fueron tesis, normas NIC 19 y páginas de las firmas globales de otros países <span class="tag tag-info"><i class="fa-solid fa-circle-question"></i>no encontrado</span><small class="tag_rest">mi herramienta de búsqueda es débil para listados comerciales, por eso no lo afirmo como ausencia</small>.</li>
+<li>Para cualquiera de esos mercados, el control es local: la calificación por la SB o la SCVS exige actuario con título en ciencias actuariales registrado en la SENESCYT (SB) o experiencia comprobada con aseguradoras (SCVS) <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en resultados del buscador; fichas de gob.ec no abrieron</small>. Eso encarece el ingreso de un actuario extranjero <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span>.</li>
+</ul>
+<h3 id="2-4-firmas-locales-con-alcance-fuera-de-quito">2.4 Firmas locales con alcance fuera de Quito</h3>
+<p><strong>ENIIF Consulting (Guayaquil)</strong></p>
+<ul>
+<li>Listada en AiYellow: «Consultores en Estudios Actuariales. Especialistas en Asesoría y Consultoría de Cálculos Matemáticos Actuariales. Implementación de las NIIF&#39;s: Plan de Capacitación e Implementación, Conciliación del Patrimonio. Estudios Actuariales: Cálculo Jubilación Patronal e Indemnización por Desahucio», teléfono 04 604 7007 <a href="https://www.aiyellow.com/search/EC/especialistas+estudios+actuariales?lang=es" target="_blank" rel="noopener">https://www.aiyellow.com/search/EC/especialistas+estudios+actuariales?lang=es</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span>.</li>
+<li>Dirección según el buscador: Edificio Induauto, Av. Quito 806 y Av. 9 de Octubre, piso 4, of. 402, Guayaquil <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">solo en resumen; su sitio no abrió</small>.</li>
+<li>Amenaza: baja a media. Es pequeña y poco visible, pero está en Guayaquil, donde Actuaria tiene oficina.</li>
+</ul>
+<p><strong>Tagline (Quito, cobertura nacional)</strong></p>
+<ul>
+<li>Sitio: <a href="https://tagline-soluciones.com" target="_blank" rel="noopener">https://tagline-soluciones.com</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span>. «Consultoría en Gestión Humana y Cumplimiento», desde 2007, 100+ empresas; «desde Quito, para todo el país»; cobertura nacional: Quito, Guayaquil, Cuenca, Ambato, Ibarra, Loja, Santo Domingo.</li>
+<li>Contenido: guía <a href="https://tagline-soluciones.com/blog/talento-humano/jubilacion-patronal-calculo-ecuador/" target="_blank" rel="noopener">https://tagline-soluciones.com/blog/talento-humano/jubilacion-patronal-calculo-ecuador/</a> que calcula la jubilación con «el motor actuarial y el motor laboral de Tagline» y cita Resoluciones 07-2021 y 16-2025 de la Corte Nacional; otra guía sobre desahucio <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span>.</li>
+<li>Servicio: de 840 URL del sitemap, ninguna es una página de servicio actuarial; solo las dos guías del blog <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">con el sitemap</small>.</li>
+<li>Amenaza: media. Captura la búsqueda «cuánto me toca» y es puerta de entrada a RR. HH. de todo el país. No vende el estudio firmado <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span><small class="tag_rest">no vi la oferta</small>.</li>
+</ul>
+<p><strong>SMS Auditores del Ecuador / Deltech Audit</strong></p>
+<ul>
+<li>Guía idéntica «Jubilación patronal en Ecuador: cálculo y efectos contables» en <a href="https://deltechaudit.ec/jubilacion-patronal-en-ecuador-calculo-y-efectos-contables/" target="_blank" rel="noopener">https://deltechaudit.ec/jubilacion-patronal-en-ecuador-calculo-y-efectos-contables/</a> (leída) y <a href="https://smsecuador.ec/" target="_blank" rel="noopener">https://smsecuador.ec/</a>... (no abrió) <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">Deltech</small>.</li>
+<li>Menú de Deltech: auditoría externa, forense, administración de nómina, valoraciones de marcas, implementación de la NIIF 18; no lista estudios actuariales <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span>.</li>
+<li>Amenaza: baja.</li>
+</ul>
+<p><strong>Corredores nacionales locales</strong> (Multiapoyo, ZHM Asesores, Gilbert &amp; Boloña, LA Brokers, Marseguros, Noboasociados)</p>
+<ul>
+<li>Aparecen como «firmas actuariales» en el directorio RevenueBase (43 coincidencias en Ecuador) porque el motor es semántico, no porque hagan estudios <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">el directorio; inferido el motivo</small> <a href="https://revenuebase.ai/companies/actuarial-firms/ecuador" target="_blank" rel="noopener">https://revenuebase.ai/companies/actuarial-firms/ecuador</a>.</li>
+<li>Leí las portadas de ZHM, Gilbert &amp; Boloña y Noboasociados: sin «actuarial», «jubilación patronal» ni «NIC 19»; Multiapoyo carga por JavaScript y no pude leerla <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">no encontrado</small>.</li>
+<li>Amenaza: baja.</li>
+</ul>
+<p><strong>Kcer Seguros</strong></p>
+<ul>
+<li>Kcer S.A.: agencia asesora productora de seguros con matriz en Riobamba y oficinas en Quito y Ambato <a href="https://www.emis.com/php/company-profile/EC/Kcer_SA_en_4913424.html" target="_blank" rel="noopener">https://www.emis.com/php/company-profile/EC/Kcer_SA_en_4913424.html</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en resultado</small>. Una carta de intención con la Universidad Nacional de Chimborazo (26-mar-2026) la describe igual <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en resultado</small>.</li>
+<li>Servicios actuariales o alianza con firma actuarial: <span class="tag tag-info"><i class="fa-solid fa-circle-question"></i>no encontrado</span>. Su sitio (<code>seguroskcer.com</code>, <code>segurokcer.com</code> según el documento de la universidad) no cargó en mi prueba. Para que una agencia preste servicio actuarial a aseguradoras necesitaría la calificación de la SCVS; no hallé constancia <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span>.</li>
+</ul>
+<h3 id="2-5-software-y-plataformas">2.5 Software y plataformas</h3>
+<div class="tabla"><table><thead><tr>
+<th>Producto</th>
+<th>Qué hace en Ecuador</th>
+<th>Jubilación patronal o desahucio</th>
+<th>Fuente</th>
+</tr>
+</thead><tbody><tr>
+<td>NóminaEC (nomina.utiliec.com)</td>
+<td>Calculadora gratuita de rol, décimos, vacaciones, utilidades, finiquito, horas extras, fondos de reserva, renta, valores 2026; menciona provisiones de décimos y vacaciones</td>
+<td>No: el menú no incluye jubilación patronal</td>
+<td><a href="https://nomina.utiliec.com" target="_blank" rel="noopener">https://nomina.utiliec.com</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></td>
+</tr>
+<tr>
+<td>Runa HR</td>
+<td>Nómina para Ecuador (IESS, décimos, fondos de reserva, roles); RunaGO gratis hasta 25 empleados; guía de jubilación patronal en su blog</td>
+<td>Guía informativa; no encontré módulo de provisión (su sitio devolvió 403 a mi lectura)</td>
+<td>resultados del buscador <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">solo en resumen</small></td>
+</tr>
+<tr>
+<td>Siigo Contífico</td>
+<td>Facturación, contabilidad, planes para contadores</td>
+<td>La portada no lo menciona; blog sobre liquidación de haberes</td>
+<td><a href="https://www.siigo.com/ec/" target="_blank" rel="noopener">https://www.siigo.com/ec/</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">la portada</small></td>
+</tr>
+<tr>
+<td>Buk</td>
+<td>Software de RR. HH. con ficha en Capterra Ecuador</td>
+<td><span class="tag tag-info"><i class="fa-solid fa-circle-question"></i>no encontrado</span></td>
+<td>resultado del buscador</td>
+</tr>
+<tr>
+<td>Sistema-Valuador-Actuarial</td>
+<td>Repositorio abierto: «motor actuarial de provisiones NIC 19 según el Código del Trabajo del Ecuador (Desahucio Art. 185 y Jubilación Patronal…)»</td>
+<td>Sí, es calculadora de código abierto</td>
+<td><a href="https://github.com/search?q=Sistema-Valuador-Actuarial&type=repositories" target="_blank" rel="noopener">https://github.com/search?q=Sistema-Valuador-Actuarial&amp;type=repositories</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></td>
+</tr>
+</tbody></table></div>
+<p>Lectura: el cálculo base ya se encuentra gratis (calculadoras, código abierto). Lo que sigue sin sustituto visible es el informe firmado por actuario con hipótesis y su respaldo ante el SRI <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span><small class="tag_rest">a partir de <code>mercado-y-busqueda.md</code>, sección 2.2</small>.</p>
+<hr>
+<h2 id="tamano-del-mercado-nacional">3. Tamaño del mercado nacional</h2>
+<h3 id="3-1-universo-de-empresas">3.1 Universo de empresas</h3>
+<div class="tabla"><table><thead><tr>
+<th>Dato</th>
+<th>Cifra</th>
+<th>Fuente</th>
+</tr>
+</thead><tbody><tr>
+<td>Empresas activas 2025 (INEC, REEM semidefinitivo)</td>
+<td><strong>1.241.279</strong></td>
+<td><a href="https://www.ecuadorencifras.gob.ec/documentos/web-inec/Estadisticas_Economicas/Registro_Empresas_Establecimientos/2025/Semestre_II/Principales_Resultados_REEM_2025.pdf" target="_blank" rel="noopener">https://www.ecuadorencifras.gob.ec/documentos/web-inec/Estadisticas_Economicas/Registro_Empresas_Establecimientos/2025/Semestre_II/Principales_Resultados_REEM_2025.pdf</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">PDF leído</small></td>
+</tr>
+<tr>
+<td>Por estrato de ventas y personal (REEM)</td>
+<td>Micro 1.151.931 · Pequeña 65.508 · Mediana A 10.548 · Mediana B 7.351 · Grande 5.941 (suma 1.241.279)</td>
+<td>misma fuente <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span>; límites: Grande USD 5.000.001 o más o 200+ personas; Mediana B USD 2.000.001–5.000.000; Mediana A USD 1.000.001–2.000.000; Pequeña USD 100.001–1.000.000; Micro hasta USD 100.000</td>
+</tr>
+<tr>
+<td>De las 1.241.279: solo RIMPE sin ventas ni empleo</td>
+<td>635.184 (51,2 %)</td>
+<td>misma fuente <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></td>
+</tr>
+<tr>
+<td>Con plazas de empleo registrado en el IESS</td>
+<td>447.207 (solo empleo) + 89.101 (ventas y empleo, productivas) + 5.920 (ventas y empleo, no productivas)</td>
+<td>misma fuente <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">cada cifra</small></td>
+</tr>
+<tr>
+<td>Entes societarios controlados por la SCVS, dic-2025</td>
+<td><strong>172.615</strong> (Mercado de Valores 14.295; Seguros 2.630 aparte)</td>
+<td>Plan Estratégico Institucional 2026-2029 de la SCVS <a href="https://www.supercias.gob.ec/portalscvs/doc/institucion/pi/Plan%20Estrat%C3%A9gico%20Institucional%202026%20-%202029.pdf" target="_blank" rel="noopener">https://www.supercias.gob.ec/portalscvs/doc/institucion/pi/Plan%20Estrat%C3%A9gico%20Institucional%202026%20-%202029.pdf</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">PDF leído</small></td>
+</tr>
+<tr>
+<td>Compañías activas 2025</td>
+<td>172.641, de las cuales <strong>149.165 con información financiera</strong> al corte del ranking (13-may-2026)</td>
+<td><a href="https://www.elcomercio.com/lideres/ranking-empresarial-ventas-millones-dolares/" target="_blank" rel="noopener">https://www.elcomercio.com/lideres/ranking-empresarial-ventas-millones-dolares/</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></td>
+</tr>
+<tr>
+<td>Compañías activas en jun-2025</td>
+<td>169.757, de ellas 75.576 S.A.S.</td>
+<td><a href="https://www.primicias.ec/economia/empresas/empresas-sas-ecuador-balance-2025-companias-superintendencia-98759/" target="_blank" rel="noopener">https://www.primicias.ec/economia/empresas/empresas-sas-ecuador-balance-2025-companias-superintendencia-98759/</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></td>
+</tr>
+<tr>
+<td>S.A.S. activas, dic-2026</td>
+<td>84.976</td>
+<td><a href="https://www.elcomercio.com/lideres/emprendimiento-ecuador-crece-sas-activas/" target="_blank" rel="noopener">https://www.elcomercio.com/lideres/emprendimiento-ecuador-crece-sas-activas/</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></td>
+</tr>
+<tr>
+<td>Cobertura de oficinas de la SCVS</td>
+<td>Las intendencias de Guayaquil, Quito y Cuenca atienden presencial a «más del 70 %» de las compañías activas</td>
+<td>Plan Estratégico SCVS <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">es cobertura por zonas, no reparto por ciudad</small></td>
+</tr>
+</tbody></table></div>
+<p>Las cifras de compañías difieren por fecha de corte (169.757 en jun-2025; 172.615 y 172.641 en dic-2025); no son contradicciones.</p>
+<h3 id="3-2-cuantas-estan-obligadas-a-niif-y-a-provisionar">3.2 Cuántas están obligadas a NIIF y a provisionar</h3>
+<ol>
+<li><strong>Contabilidad:</strong> todas las sociedades constituidas en Ecuador y las sucursales de compañías extranjeras están obligadas a llevar contabilidad (LRTI art. 19 y Reglamento art. 37); las personas naturales, si superan USD 300.000 de ingresos, USD 240.000 de costos o USD 180.000 de capital propio <a href="https://www.siigo.com/ec/blog/obligaciones-fiscales/obligados-a-llevar-contabilidad/" target="_blank" rel="noopener">https://www.siigo.com/ec/blog/obligaciones-fiscales/obligados-a-llevar-contabilidad/</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">fuente secundaria</small>.</li>
+<li><strong>NIIF:</strong> la Resolución 08.G.DSC.010 (2008) introdujo las NIIF para las compañías bajo control de la SCVS; la SC.ICI.CPAIFRS.G.11.010 (2011) definió PYMES (activos inferiores a USD 4 millones, ventas hasta USD 5 millones y menos de 200 trabajadores) y la SCVS-INC-DNCDN-2019-0009 permite aplicar la NIIF para PYMES a las compañías bajo su control no inscritas en el mercado de valores <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en la tesis de la Universidad de Cuenca y en el boletín del CCQ de sept-2019: <a href="https://dspace-test.ucuenca.edu.ec/bitstream/123456789/42262/1/Trabajo-de-Titulaci%c3%b3n.pdf" target="_blank" rel="noopener">https://dspace-test.ucuenca.edu.ec/bitstream/123456789/42262/1/Trabajo-de-Titulaci%c3%b3n.pdf</a> y <a href="https://ccq.ec/wp-content/uploads/2019/10/boletinjuridicosept.2019.pdf</small>" target="_blank" rel="noopener">https://ccq.ec/wp-content/uploads/2019/10/boletinjuridicosept.2019.pdf]</a>. Las resoluciones originales no las abrí.</li>
+<li><strong>Consecuencia:</strong> tanto NIC 19 (NIIF completas) como la sección 28 (NIIF para PYMES) exigen medir la obligación por beneficios definidos; desde 2012 las empresas ecuatorianas contabilizan jubilación patronal y desahucio así <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en resúmenes de estudios académicos: <a href="https://www.redalyc.org/journal/6955/695578805009/695578805009.pdf</small>" target="_blank" rel="noopener">https://www.redalyc.org/journal/6955/695578805009/695578805009.pdf]</a>. Por tanto, toda compañía bajo la SCVS con trabajadores debe provisionar <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span>. Las NIIF recomiendan, pero no exigen, contratar un actuario (NIC 19 párr. 59); en la práctica lo piden el SRI (para sostener el impuesto diferido) y los auditores externos [de <code>mercado-y-busqueda.md</code>, 2.1-2.2].</li>
+<li><strong>El tope no equivale a la demanda:</strong> una parte de las compañías no tiene empleados (las S.A.S. unipersonales y las tenedoras, por ejemplo) y otra no hace estudio. Dos estudios académicos citados por el buscador apuntan a incumplimiento: en una muestra de empresas industriales de Cuenca el 66 % reflejaba la provisión y el 25 % no; otro (Dialnet, 2023) concluye que la mayoría de las pymes no había constituido la provisión ni hecho estudio <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en resúmenes del buscador; muestras pequeñas, no representativas</small>.</li>
+</ol>
+<h3 id="3-3-cuentas-y-escenarios-inferido">3.3 Cuentas y escenarios <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span></h3>
+<div class="tabla"><table><thead><tr>
+<th>Escenario</th>
+<th>Cuenta</th>
+<th>Resultado</th>
+</tr>
+</thead><tbody><tr>
+<td>Techo: compañías con estados financieros presentados (todas bajo NIIF)</td>
+<td>149.165 (dato verificado). Peso sobre las activas: 149.165 / 172.641</td>
+<td>86,4 %</td>
+</tr>
+<tr>
+<td>Núcleo: medianas y grandes (ventas de USD 1.000.001 o más)</td>
+<td>10.548 + 7.351 + 5.941</td>
+<td><strong>23.840</strong> (1,9 % de 1.241.279)</td>
+</tr>
+<tr>
+<td>Intermedio: núcleo más pequeñas (ventas desde USD 100.001)</td>
+<td>23.840 + 65.508</td>
+<td><strong>89.348</strong> (7,2 %)</td>
+</tr>
+<tr>
+<td>Con empleo registrado (cualquier tamaño y forma legal)</td>
+<td>447.207 + 89.101 + 5.920</td>
+<td>542.228 (43,7 %)</td>
+</tr>
+<tr>
+<td>Peso de las S.A.S. en el universo de compañías</td>
+<td>84.976 / 172.615 (cortes distintos: dic-2026 y dic-2025)</td>
+<td>~49 %</td>
+</tr>
+<tr>
+<td>Pichincha en el total</td>
+<td>10,4 mil nuevas empresas / 3,2 % = ~325 mil en 2024; más 10,4 mil</td>
+<td>~335 mil, 27 % de 1.241.279</td>
+</tr>
+</tbody></table></div>
+<p>Notas sobre las cuentas:</p>
+<ul>
+<li>El REEM incluye personas naturales; el universo de la SCVS solo compañías. Por eso los 89.348 y los 149.165 no son comparables uno a uno.</li>
+<li>Pichincha: ambas cifras de partida están redondeadas por el INEC (10,4 mil y 3,2 %); sirve solo como orden de magnitud. Sugiere que cerca de tres cuartas partes de las empresas están fuera de Pichincha. No pude abrir una tabla por provincia (el PDF las presenta como gráficos).</li>
+<li>Mi estimación de «empresas que deberían tener estudio hoy»: <strong>entre 24.000 (núcleo) y 89.000 (con pequeñas)</strong>, con un tope de unas 149.000. El punto del rango no es un dato publicado: es el cruce entre la obligación contable, el tamaño y la probabilidad de tener plantilla estable.</li>
+</ul>
+<h3 id="3-4-penetracion-implicita-de-las-firmas-inferido-con-mucha-cautela">3.4 Penetración implícita de las firmas <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span><small class="tag_rest">con mucha cautela</small></h3>
+<ul>
+<li>Logaritmo afirma «más de 5.000 empresas» (de <code>logaritmo-y-otros.md</code>). El dato interno de Actuaria («6.000+ clientes» en 35 años) es histórico y acumulado, no clientes activos, y no está verificado públicamente.</li>
+<li>Cuenta con 6.000: 6.000 / 23.840 = 25 %; 6.000 / 89.348 = 6,7 %; 6.000 / 149.165 = 4,0 %. Con 5.000: 21 %, 5,6 % y 3,4 %.</li>
+<li>No se suman: las bases se solapan y mezclan clientes acumulados con empresas activas. Lo que sí dice la cuenta: aun tomando estas cifras al pie de la letra, quedan decenas de miles de empresas donde no hay ninguna de las grandes firmas, y no hay registro público de quién las atiende.</li>
+<li>Carga por firma: con unas 10 firmas con oferta explícita visible, hay 2.384 empresas del núcleo por firma (23.840 / 10), 8.935 si se cuentan las pequeñas y 14.917 en el techo <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span><small class="tag_rest">el número de firmas viene de 3.5</small>.</li>
+</ul>
+<h3 id="3-5-cuantas-firmas-visibles-hay-nivel-nacional">3.5 Cuántas firmas visibles hay (nivel nacional)</h3>
+<ul>
+<li>Oferta explícita de estudios, con sitio o directorio propio: Actuaria, Volrisk, Iceberg, Logaritmo, Risko, HR&amp;SS, Patco, ABALT, ENIIF Consulting, y Serviactuarial (solo en ZoomInfo, en <code>mercado-y-busqueda.md</code>). <strong>9 a 10</strong> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">cada una en algún archivo del benchmark; no todas con sitio vigente</small>.</li>
+<li>Con contenido pero sin servicio visible: Tagline, Deltech/SMS, Jauditag, y las auditoras de red. <strong>4 a 5</strong>.</li>
+<li>Ciudades: Quito concentra el grueso; Guayaquil tiene a Actuaria, ABALT y ENIIF más los corredores internacionales; en Cuenca (tercera plaza para la SCVS) no encontré ninguna firma actuarial con oficina <span class="tag tag-info"><i class="fa-solid fa-circle-question"></i>no encontrado</span>.</li>
+<li>Un directorio de datos comerciales (RevenueBase, nov-2026) cuenta 43 empresas «de perfil actuarial» y 610 contactos; es un conteo semántico que mezcla corredores y tasadores (de las 14 primeras, solo 2 son actuariales) <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">el conteo; inferido que no sirve para dimensionar firmas</small>.</li>
+</ul>
+<h3 id="3-6-oferta-de-actuarios-restriccion-de-capacidad">3.6 Oferta de actuarios (restricción de capacidad)</h3>
+<ul>
+<li>La IAA reporta <strong>7</strong> miembros (MWAC) de la Asociación Ecuatoriana de Actuarios para 2024, 2025 y 2026 <a href="https://actuaries.org/app/uploads/2025/07/MWAC_PerAssociation_PostedWebsite.pdf" target="_blank" rel="noopener">https://actuaries.org/app/uploads/2025/07/MWAC_PerAssociation_PostedWebsite.pdf</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en lectura sin formato del PDF</small>; el directorio de la IAA da el mismo número, fecha de incorporación 2017-11-09 y admisión 2018-12-01 <a href="https://actuaries.org/membership/full-member-directory/?pagenum=2" target="_blank" rel="noopener">https://actuaries.org/membership/full-member-directory/?pagenum=2</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span>. El PDF no define la sigla MWAC; asumo que mide miembros con credencial completa <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span>.</li>
+<li>AEACT fue admitida como miembro pleno en octubre de 2021 y nació con seis socios fundadores <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en resumen del buscador de la nota de la SOA; la página dio 404 al abrirla</small>.</li>
+<li>Maestría en Ciencias Actuariales (PUCE y EPN, con AEACT, FEDESEG, PNUD y Milliman): una publicación en LinkedIn celebra la primera cohorte, con 14 graduados según el resumen del buscador <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en resumen</small>; la PUCE ofrece un curso de nivelación «Estadística y Finanzas para Ciencias Actuariales» (USD 100, desde agosto de 2026) <a href="https://educacioncontinua.puce.edu.ec/wp-content/uploads/2026/08/Estadistica-y-Finanzas-agost2026-1.pdf" target="_blank" rel="noopener">https://educacioncontinua.puce.edu.ec/wp-content/uploads/2026/08/Estadistica-y-Finanzas-agost2026-1.pdf</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">el nombre del programa en el resultado del buscador; PDF no abierto</small>. La cifra de 18 de la segunda cohorte viene de <code>mercado-y-busqueda.md</code>; en la página de Milliman que abrí hoy <strong>no consta ninguna de las dos cifras</strong>, por lo que conviene corregir esa atribución.</li>
+<li>Lectura: hay muy pocos actuarios con credencial plena y la formación local acaba de empezar; quien tenga actuarios senior retenidos tiene una ventaja de capacidad difícil de copiar, y la capacidad en diciembre y enero es el cuello de botella <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span>.</li>
+</ul>
+<hr>
+<h2 id="gremios-y-directorios">4. Gremios y directorios</h2>
+<div class="tabla"><table><thead><tr>
+<th>Entidad</th>
+<th>Qué es</th>
+<th>¿Publica directorio o padrón de firmas o actuarios?</th>
+<th>Evidencia</th>
+</tr>
+</thead><tbody><tr>
+<td>AEACT (Asociación Ecuatoriana de Actuarios)</td>
+<td>Gremio profesional; miembro pleno de la IAA; sede en Av. Orellana E9-195 y 6 de Diciembre, Edificio Alisal de Orellana, oficina 605 (el mismo edificio que Actuaria)</td>
+<td><strong>No encontrado.</strong> <code>aeact.ec</code> y <code>aeact.org.ec</code> no cargaron en mi prueba; en los resultados no apareció ni su sitio ni una lista de socios</td>
+<td><a href="https://actuaries.org/membership/full-member-directory/?pagenum=2" target="_blank" rel="noopener">https://actuaries.org/membership/full-member-directory/?pagenum=2</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">el domicilio y los datos de la IAA</small></td>
+</tr>
+<tr>
+<td>IAA (International Actuarial Association)</td>
+<td>Federación internacional</td>
+<td>Lista asociaciones, no personas ni firmas; el directorio da MWAC 7 para Ecuador</td>
+<td>idem</td>
+</tr>
+<tr>
+<td>FEDESEG</td>
+<td>Federación de empresas de seguros y reaseguros</td>
+<td>Estadística del mercado asegurador tras registro con usuario; no es un padrón de actuarios</td>
+<td><a href="https://www.fedeseg.org/" target="_blank" rel="noopener">https://www.fedeseg.org/</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">portada</small></td>
+</tr>
+<tr>
+<td>SCVS</td>
+<td>Calificación de actuarios y personas jurídicas para aseguradoras, reaseguradoras y prepagadas (vigencia de 3 años)</td>
+<td>Solo el trámite; no encontré un registro consultable</td>
+<td><code>mercado-y-busqueda.md</code> 2.1</td>
+</tr>
+<tr>
+<td>Superintendencia de Bancos</td>
+<td>Calificación de actuarios para seguridad social (Libro II, Título IV, Cap. I)</td>
+<td>Solo el trámite; no encontré registro consultable</td>
+<td>idem</td>
+</tr>
+<tr>
+<td>Consejo de la Judicatura</td>
+<td>Registro de peritos acreditados (Resolución 216-2024; Reglamento del Sistema Pericial 147-2022)</td>
+<td>Existe un registro de peritos con catálogo de especialidades; <strong>no verifiqué si incluye la especialidad actuarial ni si es consultable por el público</strong></td>
+<td><a href="https://www.gob.ec/cj/tramites/perito-funcion-judicial" target="_blank" rel="noopener">https://www.gob.ec/cj/tramites/perito-funcion-judicial</a> y resultado del buscador <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">el trámite</small></td>
+</tr>
+<tr>
+<td>Colegios y federaciones (economistas, contadores, auditores)</td>
+<td>Gremios de prescriptores</td>
+<td>No encontrado un directorio de firmas actuariales; solo busqué en los resultados del buscador</td>
+<td><span class="tag tag-info"><i class="fa-solid fa-circle-question"></i>no encontrado</span></td>
+</tr>
+<tr>
+<td>Universidades (PUCE, EPN)</td>
+<td>Maestría en Ciencias Actuariales</td>
+<td>Publican convocatorias, no listas de graduados</td>
+<td>resultados del buscador</td>
+</tr>
+<tr>
+<td>Directorios comerciales (AiYellow, EMIS, ZoomInfo, RevenueBase, auditool.org/socios)</td>
+<td>Listados de pago o gratuitos</td>
+<td>Sí, pero incompletos o ruidosos; AiYellow listó a ENIIF; RevenueBase mezcla corredores</td>
+<td>enlaces en la sección 2</td>
+</tr>
+</tbody></table></div>
+<p>Cómo contar el mercado con lo público (de menos a más esfuerzo) <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span>:</p>
+<ol>
+<li>Barrer las notas de los estados financieros auditados que la SCVS publica y buscar el nombre de quien firma el estudio actuarial: ya vi que en ellos aparecen Actuaria Consultores y Logaritmo, según el resumen del buscador de un servidor espejo (<code>ecuadorpapers.org</code>). Mi intento de descargar una muestra falló (error 520 del servidor), así que no tengo cifras.</li>
+<li>Pedir por transparencia el listado de actuarios y personas jurídicas calificadas a la SB y a la SCVS.</li>
+<li>Consultar con la AEACT su padrón de socios y su política de publicación.</li>
+</ol>
+<hr>
+<h2 id="lo-que-no-pude-obtener">5. Lo que no pude obtener</h2>
+<ol>
+<li>Práctica actuarial en Ecuador de Mercer/Marsh, WTW, Buck, Lockton, Deloitte, KPMG, PwC, BDO, Grant Thornton, Crowe, UHY, RSM: no la encontré (ausencia en portadas y resultados, no prueba de que no exista). WTW (429) y PwC/Crowe (en la pasada anterior) no los pude leer por completo.</li>
+<li>Firmas actuariales de Colombia, Perú, Chile, México, Argentina o España con clientes en Ecuador: ninguna distinta de Volrisk apareció; el buscador es poco útil para listados comerciales.</li>
+<li>Servicio actuarial o alianza de Kcer Seguros: su sitio no cargó (tiempo de espera agotado) y ningún resultado lo menciona.</li>
+<li>Padrón de la AEACT y registros de calificación de la SB y de la SCVS.</li>
+<li>Páginas de gob.ec (fichas de la SB y la SCVS), la ficha del trámite del Ministerio del Trabajo, la nota de la SOA sobre AEACT, el sitio de ENIIF Consulting y el de Multiapoyo (JavaScript): no abrieron o no sirvieron.</li>
+<li>Resoluciones primarias de la SCVS sobre NIIF: me apoyé en una tesis y en un boletín del CCQ.</li>
+<li>Distribución de empresas por provincia y por forma legal (compañías frente a personas naturales) cruzada con tamaño y empleados. El REEM la trae en gráficos y no logré extraerla.</li>
+<li>Cuántas empresas hacen hoy el estudio, y cuáles lo compran a quién (cuotas de mercado).</li>
+<li>Precios de cualquier firma (siguen sin publicarse).</li>
+<li>Producción real de módulos de jubilación patronal en Runa, Siigo Contífico y Buk: leí portadas, no las ayudas.</li>
+</ol>
+<hr>
+<h2 id="fuentes-principales">Fuentes principales</h2>
+<ul>
+<li>INEC, Principales Resultados REEM 2025: <a href="https://www.ecuadorencifras.gob.ec/documentos/web-inec/Estadisticas_Economicas/Registro_Empresas_Establecimientos/2025/Semestre_II/Principales_Resultados_REEM_2025.pdf" target="_blank" rel="noopener">https://www.ecuadorencifras.gob.ec/documentos/web-inec/Estadisticas_Economicas/Registro_Empresas_Establecimientos/2025/Semestre_II/Principales_Resultados_REEM_2025.pdf</a></li>
+<li>SCVS, Plan Estratégico Institucional 2026-2029: <a href="https://www.supercias.gob.ec/portalscvs/doc/institucion/pi/Plan%20Estrat%C3%A9gico%20Institucional%202026%20-%202029.pdf" target="_blank" rel="noopener">https://www.supercias.gob.ec/portalscvs/doc/institucion/pi/Plan%20Estrat%C3%A9gico%20Institucional%202026%20-%202029.pdf</a></li>
+<li>El Comercio, ranking empresarial 2025: <a href="https://www.elcomercio.com/lideres/ranking-empresarial-ventas-millones-dolares/" target="_blank" rel="noopener">https://www.elcomercio.com/lideres/ranking-empresarial-ventas-millones-dolares/</a> · S.A.S. activas: <a href="https://www.elcomercio.com/lideres/emprendimiento-ecuador-crece-sas-activas/" target="_blank" rel="noopener">https://www.elcomercio.com/lideres/emprendimiento-ecuador-crece-sas-activas/</a></li>
+<li>Primicias, 17-jun-2025: <a href="https://www.primicias.ec/economia/empresas/empresas-sas-ecuador-balance-2025-companias-superintendencia-98759/" target="_blank" rel="noopener">https://www.primicias.ec/economia/empresas/empresas-sas-ecuador-balance-2025-companias-superintendencia-98759/</a></li>
+<li>Milliman-PNUD, ficha de Ecuador: <a href="https://www.milliman.com/en/milliman-undp-global-actuarial-initiative/ecuador-fact-sheet" target="_blank" rel="noopener">https://www.milliman.com/en/milliman-undp-global-actuarial-initiative/ecuador-fact-sheet</a></li>
+<li>IAA: <a href="https://actuaries.org/membership/full-member-directory/?pagenum=2" target="_blank" rel="noopener">https://actuaries.org/membership/full-member-directory/?pagenum=2</a> · <a href="https://actuaries.org/app/uploads/2025/07/MWAC_PerAssociation_PostedWebsite.pdf" target="_blank" rel="noopener">https://actuaries.org/app/uploads/2025/07/MWAC_PerAssociation_PostedWebsite.pdf</a></li>
+<li>Aon Ecuador: <a href="https://www.aon.com/ecuador/acerca-de-aon/aon-ecuador.jsp" target="_blank" rel="noopener">https://www.aon.com/ecuador/acerca-de-aon/aon-ecuador.jsp</a> · <a href="https://www.aon.com/ecuador/acerca-de-aon/contactenos.jsp" target="_blank" rel="noopener">https://www.aon.com/ecuador/acerca-de-aon/contactenos.jsp</a></li>
+<li>Gallagher Quito: <a href="https://locations.ajg.com/ec/quito-ecuador/av-6-diciembre-y-juan-boussingault" target="_blank" rel="noopener">https://locations.ajg.com/ec/quito-ecuador/av-6-diciembre-y-juan-boussingault</a></li>
+<li>Korn Ferry Quito: <a href="https://www.kornferry.com/about-us/global-offices/quito" target="_blank" rel="noopener">https://www.kornferry.com/about-us/global-offices/quito</a></li>
+<li>Lockton 2012: <a href="https://www.insurancejournal.com/news/international/2012/08/31/261480.htm" target="_blank" rel="noopener">https://www.insurancejournal.com/news/international/2012/08/31/261480.htm</a></li>
+<li>Mercer/Marsh (404): <a href="https://www.mercer.com/es-ec" target="_blank" rel="noopener">https://www.mercer.com/es-ec</a> · <a href="https://www.marsh.com/ec" target="_blank" rel="noopener">https://www.marsh.com/ec</a></li>
+<li>Tagline: <a href="https://tagline-soluciones.com/blog/talento-humano/jubilacion-patronal-calculo-ecuador/" target="_blank" rel="noopener">https://tagline-soluciones.com/blog/talento-humano/jubilacion-patronal-calculo-ecuador/</a></li>
+<li>Deltech Audit: <a href="https://deltechaudit.ec/jubilacion-patronal-en-ecuador-calculo-y-efectos-contables/" target="_blank" rel="noopener">https://deltechaudit.ec/jubilacion-patronal-en-ecuador-calculo-y-efectos-contables/</a></li>
+<li>NóminaEC: <a href="https://nomina.utiliec.com" target="_blank" rel="noopener">https://nomina.utiliec.com</a> · Siigo Contífico: <a href="https://www.siigo.com/ec/" target="_blank" rel="noopener">https://www.siigo.com/ec/</a></li>
+<li>AiYellow (ENIIF): <a href="https://www.aiyellow.com/search/EC/especialistas+estudios+actuariales?lang=es" target="_blank" rel="noopener">https://www.aiyellow.com/search/EC/especialistas+estudios+actuariales?lang=es</a></li>
+<li>RevenueBase: <a href="https://revenuebase.ai/companies/actuarial-firms/ecuador" target="_blank" rel="noopener">https://revenuebase.ai/companies/actuarial-firms/ecuador</a></li>
+<li>Kcer (EMIS): <a href="https://www.emis.com/php/company-profile/EC/Kcer_SA_en_4913424.html" target="_blank" rel="noopener">https://www.emis.com/php/company-profile/EC/Kcer_SA_en_4913424.html</a></li>
+<li>NIIF para PYMES: <a href="https://ccq.ec/wp-content/uploads/2019/10/boletinjuridicosept.2019.pdf" target="_blank" rel="noopener">https://ccq.ec/wp-content/uploads/2019/10/boletinjuridicosept.2019.pdf</a> · <a href="https://dspace-test.ucuenca.edu.ec/bitstream/123456789/42262/1/Trabajo-de-Titulaci%c3%b3n.pdf" target="_blank" rel="noopener">https://dspace-test.ucuenca.edu.ec/bitstream/123456789/42262/1/Trabajo-de-Titulaci%c3%b3n.pdf</a></li>
+<li>Obligación de contabilidad: <a href="https://www.siigo.com/ec/blog/obligaciones-fiscales/obligados-a-llevar-contabilidad/" target="_blank" rel="noopener">https://www.siigo.com/ec/blog/obligaciones-fiscales/obligados-a-llevar-contabilidad/</a></li>
+</ul>
+</article></main></div>
+<footer class="foot"><span><b>Actuaria Consultores</b> · Datos de respaldo</span><span>23-dic-2026 · Sin indexar</span></footer>
+</body></html>
