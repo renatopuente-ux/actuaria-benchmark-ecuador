@@ -4,134 +4,264 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Benchmark de la competencia en Quito</title>
+<title>Benchmark nacional de la competencia actuarial en Ecuador</title>
+<link rel="icon" type="image/png" href="https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a9883c0a48926ccd2c2e1f4_Light.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&family=Prompt:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
 <style>
-:root{--navy:#151f47;--indigo:#4c64d9;--bg:#f3f6fc;--card:#fff;--line:#d9e0f0;--text:#1d2440;--muted:#5b6585;--orange:#df5e2d}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 Nunito,system-ui,sans-serif}
-header.top{background:var(--navy);color:#fff;padding:28px 20px}
-header.top .in{max-width:1100px;margin:0 auto}
-header.top small{color:#ffbba1;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
-header.top p{margin:6px 0 0;color:#c9d2f3}
-.wrap{max-width:1100px;margin:0 auto;padding:24px 20px 80px;display:grid;grid-template-columns:230px minmax(0,1fr);gap:32px}
-.toc{position:sticky;top:16px;align-self:start;display:flex;flex-direction:column;gap:2px;font-size:14px;max-height:calc(100vh - 32px);overflow:auto}
-.toc strong{color:var(--navy);margin-bottom:6px}
-.toc a{color:var(--muted);text-decoration:none;padding:4px 8px;border-left:2px solid var(--line)}
-.toc a:hover{color:var(--indigo);border-color:var(--indigo)}
-main{overflow-wrap:anywhere}.solo{grid-template-columns:minmax(0,1fr)}
-main{background:var(--card);border-radius:20px;padding:12px 36px 36px;box-shadow:0 10px 30px rgba(21,31,71,.08);min-width:0}
-h1{display:none}
-h2{color:var(--navy);font-size:1.6rem;margin:2.2em 0 .5em;padding-top:.4em;border-top:1px solid var(--line)}
-h2:first-of-type{border-top:0}
-h3{color:var(--navy);font-size:1.2rem;margin:1.8em 0 .4em}
-h4{color:var(--indigo);margin:1.4em 0 .3em}
-a{color:var(--indigo)}
-hr{border:0;border-top:1px solid var(--line);margin:2em 0}
-code{background:#eef1fa;padding:1px 6px;border-radius:6px;font-size:.9em}
-blockquote{margin:1em 0;padding:.4em 1em;border-left:4px solid var(--orange);background:#fff6f2;border-radius:0 10px 10px 0}
-.tabla{overflow-x:auto;margin:1em 0;border:1px solid var(--line);border-radius:12px}
-table{border-collapse:collapse;width:100%;font-size:14px;min-width:560px}
-th{background:var(--navy);color:#fff;text-align:left;padding:10px 12px;position:sticky;top:0}
-td{padding:9px 12px;border-top:1px solid var(--line);vertical-align:top}
-tr:nth-child(even) td{background:#f8faff}
-li{margin:.25em 0}
-@media(max-width:860px){.wrap{grid-template-columns:minmax(0,1fr);padding:16px 12px 60px}.toc a{white-space:normal}header.top h2{font-size:1.4rem!important}.toc{position:static;flex-direction:row;flex-wrap:wrap;max-height:none}.toc strong{width:100%}main{padding:4px 18px 28px}}
+@font-face{font-family:"Lemon Milk Pro";src:url("https://webflow-files-prod.global.ssl.fastly.net/6967c96e0fba2ea4f94d3c69/fonts/6aeba20ae9d18b17fe9e2840-lemon-milk-pro-400.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Lemon Milk Pro";src:url("https://webflow-files-prod.global.ssl.fastly.net/6967c96e0fba2ea4f94d3c69/fonts/6aeba20a563b6dd8d197f85f-lemon-milk-pro-700.woff2") format("woff2");font-weight:700;font-display:swap}
+:root{--f-display:"Lemon Milk Pro",Tahoma,sans-serif;--f-sub:Nunito,system-ui,sans-serif;--f-body:Prompt,system-ui,sans-serif;
+--navy:#151f47;--indigo:#4c64d9;--blue:#3061aa;--orange:#df5e2d;--orange-text:#a8431c;--orange-soft:#ffbba1;--bg:#f3f6fc;--box:#e8ecf4;--page:#e6eaf2;
+--ink-2:rgba(21,31,71,.78);--ink-3:rgba(21,31,71,.58);--line:rgba(21,31,71,.1);
+--ok:#1b5e20;--ok-bg:rgba(76,175,80,.16);--warn:#663c00;--warn-bg:rgba(255,179,0,.2);--bad:#5f2120;--bad-bg:rgba(229,57,53,.13);--info:#2f5fcc;--info-bg:rgba(76,100,217,.13);
+--neu:10px 10px 26px rgba(15,23,42,.08),-10px -10px 24px rgba(255,255,255,.9);--neu-sm:4px 4px 10px rgba(15,23,42,.07),-4px -4px 10px rgba(255,255,255,.9)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--page);color:var(--navy);font:400 15.5px/1.7 var(--f-body);-webkit-font-smoothing:antialiased}
+a{color:var(--blue);text-underline-offset:3px}a:hover{color:var(--indigo)}
+a[target=_blank]::after{content:"\f35d";font-family:"Font Awesome 6 Free";font-weight:900;font-size:.7em;margin-left:.35em;opacity:.7}
+code{font-family:ui-monospace,Consolas,monospace;font-size:.84em;background:rgba(21,31,71,.06);border-radius:6px;padding:.1em .4em;overflow-wrap:anywhere}
+h1,h2,h3,h4{margin:0;color:var(--navy);line-height:1.2;font-family:var(--f-sub)}
+p{margin:0 0 12px}ul,ol{margin:0 0 12px;padding-left:22px}li{margin-bottom:6px}strong{font-weight:600}
+/* cover */
+.cover{position:relative;overflow:hidden;background:var(--bg)}
+.cover_bg{position:absolute;inset:0;background:url("https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a831672361773e17ee3358b_background.png") center/620px;opacity:.5}
+.cover_glow{position:absolute;inset:0;background:radial-gradient(900px 520px at 90% -10%,rgba(76,100,217,.18),transparent 60%),radial-gradient(700px 420px at -5% 105%,rgba(223,94,45,.14),transparent 60%)}
+.cover_in{position:relative;max-width:1240px;margin:0 auto;padding:30px 28px 56px}
+.cover_top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:46px}
+.cover_logo{height:36px;width:auto;display:block}
+.pill{display:inline-flex;align-items:center;gap:9px;padding:10px 18px;border-radius:999px;background:var(--navy);color:#fff;font:800 14px var(--f-sub);text-decoration:none;box-shadow:var(--neu-sm)}
+.pill:hover{background:var(--indigo);color:#fff}.pill.alt{background:var(--bg);color:var(--navy)}.pill.alt:hover{background:var(--box);color:var(--navy)}
+.pill::after{display:none!important}
+.cover_grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center}
+.eyebrow{display:flex;align-items:center;gap:14px;font:900 11px var(--f-sub);letter-spacing:.22em;text-transform:uppercase;color:var(--orange-text);margin:0 0 12px}
+.eyebrow::before{content:"";width:36px;height:2px;background:var(--orange)}
+.cover h1{font:700 clamp(32px,4.6vw,56px)/1.08 var(--f-display);letter-spacing:-.5px;margin:0 0 18px}
+.cover h1 span{color:var(--orange)}
+.cover_lead{font-size:18px;color:var(--ink-2);max-width:620px;margin:0 0 26px}
+.cover_cta{display:flex;flex-wrap:wrap;gap:12px}
+.video{background:var(--box);border-radius:24px;box-shadow:var(--neu);padding:12px}
+.video video{display:block;width:100%;border-radius:16px;background:var(--navy);aspect-ratio:16/9}
+.video figcaption{display:flex;align-items:center;gap:10px;padding:12px 6px 2px;font:700 13.5px var(--f-sub);color:var(--ink-2)}
+.video figcaption i{color:var(--orange)}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:40px}
+.kpi{position:relative;background:var(--box);border-radius:18px;padding:18px 18px 16px;box-shadow:var(--neu-sm)}
+.kpi>i{position:absolute;top:16px;right:16px;color:rgba(223,94,45,.6);font-size:17px}
+.kpi b{display:block;font:700 34px/1.05 var(--f-display);color:var(--navy)}
+.kpi span{display:block;margin-top:6px;font-size:13.5px;color:var(--ink-2);line-height:1.4}
+/* layout */
+.layout{max-width:1320px;margin:0 auto;padding:34px 24px 40px;display:grid;grid-template-columns:240px minmax(0,1fr);gap:34px;align-items:start}
+.layout.solo{grid-template-columns:minmax(0,1fr)}
+main{min-width:0;overflow-wrap:anywhere}
+.toc{position:sticky;top:18px;max-height:calc(100vh - 36px);overflow:auto;padding:18px 12px;background:var(--bg);border-radius:18px;box-shadow:var(--neu-sm)}
+.toc_title{font:900 11px var(--f-sub);letter-spacing:.2em;text-transform:uppercase;color:var(--ink-3);margin:0 8px 10px}
+.toc ol{list-style:none;margin:0;padding:0;counter-reset:toc}.toc li{margin:0;counter-increment:toc}
+.toc a{display:flex;gap:10px;align-items:baseline;padding:6px 8px;border-radius:10px;font:700 13.5px var(--f-sub);color:var(--ink-2);text-decoration:none}
+.toc a::before{content:counter(toc,decimal-leading-zero);font-size:11px;font-weight:900;color:var(--ink-3);min-width:18px}
+.toc a:hover{background:var(--box);color:var(--navy)}.toc a.on{background:var(--navy);color:#fff}.toc a.on::before{color:var(--orange-soft)}
+/* sheets */
+.sec{background:var(--bg);border-radius:22px;box-shadow:var(--neu);padding:24px 44px 30px;margin-bottom:28px}
+.sheet_head{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-bottom:14px;margin-bottom:26px;border-bottom:1px solid var(--line)}
+.sheet_head img{height:22px;width:auto;display:block}
+.sheet_head span{font:900 11px var(--f-sub);letter-spacing:.22em;text-transform:uppercase;color:var(--ink-3)}
+.sec h2{display:flex;align-items:center;gap:16px;font:700 30px/1.15 var(--f-display);letter-spacing:-.5px;margin:0 0 20px}
+.h2_ico,.foda_ico{flex:none;width:48px;height:48px;border-radius:50%;display:inline-grid;place-items:center;background:rgba(223,94,45,.12);color:var(--orange);font-size:20px}
+.sec h3{display:flex;align-items:center;gap:12px;font:800 20px/1.25 var(--f-sub);margin:30px 0 10px}
+.sec h3::before{content:"\f111";font-family:"Font Awesome 6 Free";font-weight:900;font-size:9px;color:var(--orange)}
+#cada-competidor-en-detalle h3::before,#competencia-por-zona h3::before{content:"\f1ad";font-size:15px;width:34px;height:34px;border-radius:50%;display:inline-grid;place-items:center;background:rgba(223,94,45,.12)}
+.sec h4{font:800 16px var(--f-sub);color:var(--blue);margin:20px 0 6px}
+.sec>p,.sec>ul,.sec>ol{color:var(--ink-2)}
+.sec_resumen>ol{counter-reset:r;list-style:none;padding:0;display:grid;gap:12px}
+.sec_resumen>ol>li{counter-increment:r;position:relative;background:var(--box);border-radius:16px;box-shadow:var(--neu-sm);padding:16px 18px 14px 64px;margin:0}
+.sec_resumen>ol>li::before{content:counter(r);position:absolute;left:16px;top:14px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:var(--orange-soft);font:900 15px var(--f-sub)}
+hr{border:0;border-top:1px solid var(--line);margin:26px 0}
+blockquote{margin:14px 0;padding:6px 16px;border-left:4px solid var(--orange);background:rgba(223,94,45,.08);border-radius:0 12px 12px 0}
+.tabla{overflow-x:auto;margin:16px 0;border-radius:16px;background:var(--box);box-shadow:var(--neu-sm)}
+table{border-collapse:collapse;width:100%;font-size:13.8px;min-width:600px}
+th{background:var(--navy);color:#fff;text-align:left;padding:11px 14px;font:800 12.5px var(--f-sub);letter-spacing:.04em}
+td{padding:10px 14px;border-top:1px solid var(--line);vertical-align:top;color:var(--ink-2)}td:first-child{color:var(--navy);font-weight:600}
+tr:nth-child(even) td{background:rgba(255,255,255,.45)}
+.tag{display:inline-flex;align-items:center;gap:6px;font:800 11.5px var(--f-sub);letter-spacing:.03em;padding:2px 10px;border-radius:999px;margin:0 2px;vertical-align:middle;white-space:nowrap}
+.tag i{font-size:11px}.tag_rest{color:var(--ink-3);font-size:.82em;margin-left:2px}
+.tag-ok{background:var(--ok-bg);color:var(--ok)}.tag-warn{background:var(--warn-bg);color:var(--warn)}.tag-bad{background:var(--bad-bg);color:var(--bad)}.tag-info{background:var(--info-bg);color:var(--info)}
+.foda{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:10px 0 6px}
+.foda_card{position:relative;background:var(--box);border-radius:18px;box-shadow:var(--neu-sm);padding:20px 22px 12px;border-top:4px solid var(--orange)}
+.foda_card h3{margin-top:0;font-family:var(--f-display);font-weight:700;font-size:19px}.foda_card h3::before{display:none}
+.foda_card .foda_ico{position:absolute;right:16px;top:14px;width:42px;height:42px;font-size:17px}
+.foda_card ul{padding-left:20px;color:var(--ink-2);font-size:14.5px}
+.foda_f{border-color:#2e7d32}.foda_f .foda_ico{background:var(--ok-bg);color:var(--ok)}
+.foda_o{border-color:var(--indigo)}.foda_o .foda_ico{background:var(--info-bg);color:var(--info)}
+.foda_d{border-color:#ffb300}.foda_d .foda_ico{background:var(--warn-bg);color:var(--warn)}
+.foda_a{border-color:#e53935}.foda_a .foda_ico{background:var(--bad-bg);color:var(--bad)}
+.foot{max-width:1320px;margin:0 auto;padding:0 24px 50px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;color:var(--ink-3);font-size:13px}
+.foot b{font:900 13px var(--f-sub);color:var(--orange-text)}
+.dhead{background:var(--bg);box-shadow:var(--neu-sm)}.dhead .cover_in{padding:22px 28px}.dhead .cover_top{margin:0}
+@media(max-width:980px){.cover_grid{grid-template-columns:minmax(0,1fr)}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.layout{grid-template-columns:minmax(0,1fr);padding:20px 12px}.toc{position:static;max-height:none}.toc ol{display:flex;flex-wrap:wrap;gap:2px 6px}.foda{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.sec{padding:18px 18px 22px}.sec h2{font-size:22px;gap:12px}.h2_ico{width:40px;height:40px;font-size:16px}.cover_in{padding:22px 16px 40px}.cover_top{margin-bottom:30px}.pill{padding:9px 14px;font-size:13px}.sec_resumen>ol>li{padding:14px 14px 12px 56px}.kpi b{font-size:28px}}
 </style>
 </head>
 <body>
-<header class="top"><div class="in"><small>Uso interno · Actuaria Consultores</small><h2 style="color:#fff;border:0;margin:.2em 0 0;padding:0;font-size:1.9rem">Benchmark de la competencia en Quito</h2><p>23-dic-2026 · Solo información pública · Sin indexar en buscadores</p></div></header>
-<div class="wrap"><nav class="toc"><strong>Contenido</strong><a href="#1-resumen-ejecutivo">1. Resumen ejecutivo</a><a href="#2-mapa-de-la-competencia">2. Mapa de la competencia</a><a href="#3-comparacion-lado-a-lado">3. Comparación lado a lado</a><a href="#4-cada-competidor-en-detalle">4. Cada competidor en detalle</a><a href="#5-sustitutos-y-presion-desde-abajo">5. Sustitutos y presión desde abajo</a><a href="#6-busqueda-y-contexto-de-mercado">6. Búsqueda y contexto de mercado</a><a href="#7-foda-de-actuaria-frente-a-este-mercado">7. FODA de Actuaria frente a este mercado</a><a href="#8-que-copiar-que-vigilar-que-evitar">8. Qué copiar, qué vigilar, qué evitar</a><a href="#9-lo-que-no-pude-obtener-y-como-cerrarlo">9. Lo que no pude obtener (y cómo cerrarlo)</a><a href="#10-metodo-y-limites">10. Método y límites</a></nav><main><h1 id="benchmark-de-la-competencia-en-quito-actuaria-consultores">Benchmark de la competencia en Quito — Actuaria Consultores</h1>
-<p><strong>Fecha:</strong> 23-dic-2026 · <strong>Alcance:</strong> solo información pública, sin sesiones iniciadas ni formularios enviados · <strong>Para:</strong> Renato y el equipo de producto y marketing de Actuaria (uso interno; la página está en GitHub Pages sin indexar en buscadores).</p>
-<p><strong>Cómo leer las etiquetas.</strong> <strong>[verificado]</strong> = lo leí en la fuente citada. <strong>[inferido]</strong> = es deducción mía y digo por qué. <strong>[no encontrado]</strong> = lo busqué y no apareció (no prueba que no exista). Las evidencias de cada firma, con sus enlaces, están en la carpeta <code>datos/</code>.</p>
+<header class="cover">
+  <div class="cover_bg"></div><div class="cover_glow"></div>
+  <div class="cover_in">
+    <div class="cover_top"><img class="cover_logo" src="https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a70bbec17f7fc765c2ea5d9_logo-actuaria.svg" alt="Actuaria Consultores">
+      <a class="pill" href="#resumen-ejecutivo">Ir al resumen <i class="fa-solid fa-arrow-down"></i></a></div>
+    <div class="cover_grid">
+      <div>
+        <p class="eyebrow">Benchmark nacional · 23-dic-2026</p>
+        <h1>La competencia actuarial en <span>todo Ecuador</span></h1>
+        <p class="cover_lead">Quién compite con Actuaria en Quito, Guayaquil y las provincias: su web, sus plataformas, sus servicios, un FODA y lo que conviene hacer ahora.</p>
+        <div class="cover_cta">
+          <a class="pill" href="#foda-de-actuaria-frente-a-este-mercado">Ver el FODA <i class="fa-solid fa-bullseye"></i></a>
+          <a class="pill alt" href="#que-copiar-que-vigilar-que-evitar">Qué hacer ahora <i class="fa-solid fa-bolt"></i></a>
+        </div>
+      </div>
+      <figure class="video">
+        <video controls playsinline preload="metadata" poster="media/poster.jpg"><source src="media/resumen.mp4" type="video/mp4"></video>
+        <figcaption><i class="fa-solid fa-circle-play"></i>Resumen en video · 1 min</figcaption>
+      </figure>
+    </div>
+    <div class="kpis"><div class="kpi"><i class="fa-solid fa-building"></i><b>1,24 M</b><span>empresas activas en Ecuador (INEC 2025)</span></div><div class="kpi"><i class="fa-solid fa-bullseye"></i><b>24–89 mil</b><span>empresas que deberían tener estudio actuarial (estimación)</span></div><div class="kpi"><i class="fa-solid fa-people-group"></i><b>9–10</b><span>firmas con oferta explícita de estudios actuariales</span></div><div class="kpi"><i class="fa-solid fa-tags"></i><b>0</b><span>firmas que publican precios</span></div></div>
+  </div>
+</header>
+<div class="layout"><nav class="toc" aria-label="Contenido"><p class="toc_title">Contenido</p><ol><li><a href="#resumen-ejecutivo">Resumen ejecutivo</a></li><li><a href="#mapa-de-la-competencia-nacional">Mapa de la competencia nacional</a></li><li><a href="#comparacion-lado-a-lado">Comparación lado a lado</a></li><li><a href="#cada-competidor-en-detalle">Cada competidor en detalle</a></li><li><a href="#competencia-por-zona">Competencia por zona</a></li><li><a href="#tamano-del-mercado-nacional">Tamaño del mercado nacional</a></li><li><a href="#sustitutos-y-presion-desde-abajo">Sustitutos y presión desde abajo</a></li><li><a href="#busqueda-y-contexto-regulatorio">Búsqueda y contexto regulatorio</a></li><li><a href="#foda-de-actuaria-frente-a-este-mercado">FODA de Actuaria frente a este mercado</a></li><li><a href="#que-copiar-que-vigilar-que-evitar">Qué copiar, qué vigilar, qué evitar</a></li><li><a href="#lo-que-no-pude-obtener-y-como-cerrarlo">Lo que no pude obtener (y cómo cerrarlo)</a></li><li><a href="#metodo-y-limites">Método y límites</a></li></ol></nav><main>
+
+<p><strong>Fecha:</strong> 23-dic-2026 · <strong>Alcance:</strong> todo Ecuador (Quito, Guayaquil y la Costa, Sierra centro y Austro, Amazonía), solo información pública, sin sesiones iniciadas ni formularios enviados · <strong>Para:</strong> Renato y el equipo de producto y marketing de Actuaria (uso interno; la página está en GitHub Pages sin indexar en buscadores).</p>
+<p><strong>Cómo leer las etiquetas.</strong> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span> = lo leí en la fuente citada. <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span> = es deducción mía y digo por qué. <span class="tag tag-info"><i class="fa-solid fa-circle-question"></i>no encontrado</span> = lo busqué y no apareció (no prueba que no exista). Las evidencias de cada zona y de cada firma, con sus enlaces, están en los <a href="#metodo-y-limites">datos de respaldo</a>.</p>
 <hr>
-<h2 id="1-resumen-ejecutivo">1. Resumen ejecutivo</h2>
+
+<section class="sec sec_resumen" id="resumen-ejecutivo">
+  <div class="sheet_head"><img src="https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a70bbec17f7fc765c2ea5d9_logo-actuaria.svg" alt="Actuaria"><span>Benchmark nacional · 23-dic-2026</span></div>
+  <p class="eyebrow">Sección 01</p>
+  <h2><span class="h2_ico"><i class="fa-solid fa-chart-line"></i></span>Resumen ejecutivo</h2>
+  
 <ol>
-<li><strong>El mercado visible es pequeño y está en Quito.</strong> Hay al menos 9 oferentes visibles. Solo 5 son firmas actuariales «puras»: Actuaria, Volrisk, Iceberg, Logaritmo y Risko. Los demás son auditoras o consultoras generales con servicio actuarial, o firmas muy pequeñas. No hay lista oficial de firmas calificadas. [verificado / inferido]</li>
-<li><strong>Los dos competidores reales son Iceberg y Volrisk; Logaritmo es el tercero a vigilar.</strong> Risko tiene prestigio técnico (firmó las tablas de mortalidad del IESS 2020) pero casi no tiene presencia comercial. HR&amp;SS Consulting no tiene sitio activo. Patco es pequeña y antigua.</li>
-<li><strong>Iceberg es el rival más agresivo en marketing.</strong> Vende casi todo en jubilación patronal y desahucio. Tiene tres paquetes sin precio, una calculadora gratuita que capta leads y un caso con cifra en dólares ($31.809 en glosas del SRI evitadas). En octubre lanzó una landing que ataca a «otros actuarios». Es la mejor posicionada para «cotización Quito» dentro de las firmas.</li>
-<li><strong>Volrisk es la más grande y la que tiene más credenciales visibles.</strong> Dice tener 15 años, más de 1.500 empresas y oficinas en Quito y Bogotá. Muestra 36 logos de clientes, credenciales ASA/FCA/ACA y calificación de la Superintendencia de Bancos (SB) y de la Superintendencia de Compañías (SCVS). Su debilidad es técnica y de cuidado: portal de clientes caído, simulador sin respuesta, calculadora con restos de 2018 y 2022, y blog casi parado.</li>
-<li><strong>Logaritmo copió bien el manual de conversión.</strong> Ofrece WhatsApp y cotización, «tu fecha de cierre es nuestra fecha límite», regularizar estudios de años anteriores y acompañamiento ante el SRI. Tiene <code>llms.txt</code>, que ya existe también en actuaria.com. No tiene calculadora ni portal.</li>
-<li><strong>Actuaria tiene la mayor huella de contenido y de producto.</strong> Tiene 634 URL en el sitemap (281 artículos en español e inglés), 12 calculadoras, plataformas propias y ISO 27001 e ISO 9001. En las búsquedas de jubilación patronal restringidas a dominios de firmas, 8 de los 10 resultados fueron de actuaria.com. Este dato es de la API de búsqueda, no de Google real (ver sección 9).</li>
-<li><strong>Dónde Actuaria está expuesta.</strong> (a) Las calculadoras tardan entre 6 y 39 s en cargar en frío y es lo que más se usa. (b) No tiene paquetes ni tarifas orientativas, ni un caso con cifra en dólares. (c) El rival más peligroso (Iceberg) tiene una calculadora de captación de leads. (d) La competencia está pasando del cálculo al <strong>respaldo tributario</strong> (SRI, impuesto diferido). Actuaria ya publica de eso, pero no lo empaqueta como oferta. (e) En las búsquedas genéricas («estudio actuarial Quito», «actuarios Ecuador») ninguna firma privada sale; mandan el IESS, la prensa y las tesis.</li>
-<li><strong>Hay una ventana de tiempo.</strong> Las firmas venden estudios con corte al 31-dic y la entrega va antes del balance y la auditoría [inferido: cierre fiscal]. Lo que se mueva en la web en estas semanas (landing con fecha de entrega, «regularizamos años anteriores») se ve en el cierre.</li>
+<li><strong>El mercado visible es pequeño y casi toda la oferta sale de Quito.</strong> Hay 9 a 10 firmas con oferta explícita de estudios actuariales y otras 4 a 5 con contenido pero sin servicio visible. Solo 5 son firmas actuariales «puras»: Actuaria, Volrisk, Iceberg, Logaritmo y Risko. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">inferido</small></li>
+<li><strong>Fuera de Quito y Guayaquil no encontré ninguna firma actuarial con oficina.</strong> Lo busqué en Cuenca, Loja, Ambato, Riobamba, Ibarra, Latacunga, Azogues, Tulcán y la Amazonía, con unas 35 consultas. En esas ciudades compiten las firmas de Quito y Guayaquil que dicen atender «todo el país», sin presencia local. Puede haber actuarios independientes que mi método no ve. <span class="tag tag-info"><i class="fa-solid fa-circle-question"></i>no encontrado</span></li>
+<li><strong>Los competidores reales son Iceberg y Volrisk; Logaritmo es el tercero a vigilar; ABALT pesa en Guayaquil.</strong> Risko tiene prestigio técnico (firmó las tablas de mortalidad del IESS 2020) pero su sitio entero está en <code>noindex</code>. Ninguna consultora internacional (Mercer/Marsh, WTW, Milliman, Buck) muestra una práctica de jubilación patronal en Ecuador.</li>
+<li><strong>Iceberg es el más agresivo en marketing:</strong> casi todo su negocio es jubilación patronal y desahucio, tiene una calculadora gratuita que capta contactos, un caso con cifra ($31.809 en glosas del SRI evitadas) y una landing de octubre que ataca a «otros actuarios». Es además la única firma de Quito que hallé con una nota en prensa de provincia (El Mercurio de Cuenca, 2023).</li>
+<li><strong>El mercado es grande y está poco atendido.</strong> Hay 1.241.279 empresas activas (INEC 2025). Mi estimación de las que deberían tener estudio va de unas <strong>24.000 (medianas y grandes) a unas 89.000 (con pequeñas)</strong>, con techo cercano a 149.000 <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span><small class="tag_rest">con la cuenta en la sección 6</small>. Pichincha y Guayas suman 49 % de las empresas y 62,6 % del empleo registrado, pero <strong>632.779 empresas quedan fuera de esas dos provincias</strong>.</li>
+<li><strong>Nadie publica precios.</strong> Logaritmo ocupa el primer lugar en «cuánto cuesta estudio actuarial Ecuador» con una página que explica los factores y no da cifras. Hay un espacio para quien publique rangos o paquetes. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></li>
+<li><strong>Actuaria tiene la mayor huella de contenido y de producto.</strong> 634 URL, 12 calculadoras, plataformas propias, ISO 27001 e ISO 9001, oficina en Guayaquil y actividad propia en provincia en 2026 (lanzamiento de Actuaria Academy en Cuenca y giras en Manta y Ambato). En las búsquedas restringidas a dominios de firmas, 8 de 10 resultados fueron de actuaria.com (orden de una API de búsqueda, no ranking de Google; ver sección 11).</li>
+<li><strong>Dónde Actuaria está expuesta.</strong> (a) Las calculadoras tardan de 6 a 39 s en cargar en frío. (b) No hay paquetes con rango de precio ni caso con cifra y cliente nombrado. (c) Iceberg tiene una calculadora que capta leads. (d) La competencia se mueve del cálculo al <strong>respaldo tributario</strong> (SRI, impuesto diferido). (e) En las búsquedas por ciudad («estudio actuarial Cuenca», «…Ambato», «…Loja») no sale ninguna firma privada: mandan tesis, trámites del Ministerio de Trabajo y prensa; actuaria.com no tiene páginas locales.</li>
+<li><strong>Hay segmentos nacionales que no dependen del corporativo de Quito:</strong> universidades públicas (estudio de pasivos laborales cada año), fondos previsionales y de cesantía (estudio al menos cada dos años, con entrega hasta el 31 de mayo), municipios, cooperativas y empresas públicas. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en normas y resoluciones citadas en la sección 6</small></li>
+<li><strong>Hay una ventana de tiempo.</strong> Las firmas venden estudios con corte al 31-dic y los entregan antes del balance y la auditoría <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span><small class="tag_rest">cierre fiscal</small>. Lo que se mueva en la web en estas semanas se ve en el cierre.</li>
 </ol>
-<hr>
-<h2 id="2-mapa-de-la-competencia">2. Mapa de la competencia</h2>
+
+</section>
+<section class="sec" id="mapa-de-la-competencia-nacional">
+  <div class="sheet_head"><img src="https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a70bbec17f7fc765c2ea5d9_logo-actuaria.svg" alt="Actuaria"><span>Benchmark nacional · 23-dic-2026</span></div>
+  <p class="eyebrow">Sección 02</p>
+  <h2><span class="h2_ico"><i class="fa-solid fa-map-location-dot"></i></span>Mapa de la competencia nacional</h2>
+  
 <div class="tabla"><table><thead><tr>
 <th>Firma</th>
 <th>Qué es</th>
-<th>Tamaño estimado</th>
+<th>Dónde</th>
 <th>Amenaza</th>
 <th>Por qué</th>
 </tr>
 </thead><tbody><tr>
 <td><strong>Iceberg Actuarial</strong></td>
-<td>Firma joven de Quito, centrada en jubilación patronal y desahucio (NIC 19)</td>
-<td>~10 personas</td>
-<td><strong>Alta</strong></td>
-<td>Marketing más agresivo, calculadora que capta leads, caso con cifra, ataques directos a otros actuarios</td>
+<td>Firma joven, centrada en jubilación patronal y desahucio (NIC 19)</td>
+<td>Quito; dice atender todo el país</td>
+<td><strong><span class="tag tag-bad"><i class="fa-solid fa-fire"></i>Alta</span></strong></td>
+<td>Marketing más agresivo, calculadora que capta leads, caso con cifra, prensa en Cuenca</td>
 </tr>
 <tr>
 <td><strong>Volrisk</strong></td>
 <td>Consultora actuarial con oficinas en Quito y Bogotá</td>
-<td>11–50</td>
-<td><strong>Alta</strong></td>
-<td>Marca fuerte, credenciales, clientes grandes, estudios para el IESS, subdominios temáticos</td>
+<td>Quito; eventos en Guayaquil; «a nivel nacional»</td>
+<td><strong><span class="tag tag-bad"><i class="fa-solid fa-fire"></i>Alta</span></strong></td>
+<td>Marca fuerte, credenciales, clientes grandes, estudios para el IESS</td>
 </tr>
 <tr>
 <td><strong>Logaritmo</strong></td>
 <td>Firma familiar fundada en 1988</td>
-<td>~12</td>
-<td><strong>Media</strong></td>
-<td>Embudo WhatsApp + cotización, ángulo tributario, SEO nuevo (jul-2026), <code>llms.txt</code></td>
+<td>Quito; «a nivel nacional»</td>
+<td><strong><span class="tag tag-warn"><i class="fa-solid fa-gauge-high"></i>Media</span></strong></td>
+<td>Primero en «cuánto cuesta», embudo WhatsApp, ángulo tributario, <code>llms.txt</code></td>
+</tr>
+<tr>
+<td><strong>ABALT</strong></td>
+<td>Auditora con estudio actuarial como uno de diez servicios</td>
+<td>Quito y <strong>Guayaquil</strong> (oficina propia); «todo el Ecuador»</td>
+<td><strong><span class="tag tag-warn"><i class="fa-solid fa-gauge-high"></i>Media</span></strong></td>
+<td>Un solo proveedor para auditoría, impuestos y estudio; 60+ profesionales</td>
+</tr>
+<tr>
+<td><strong>Tagline</strong></td>
+<td>Consultora de gestión humana con «motor actuarial» propio</td>
+<td>Quito; cobertura nacional declarada</td>
+<td><strong><span class="tag tag-warn"><i class="fa-solid fa-gauge-high"></i>Media</span></strong></td>
+<td>Guías largas de jubilación patronal que captan a RR. HH. de todo el país; no vende el estudio firmado</td>
 </tr>
 <tr>
 <td><strong>Risko Actuarios</strong></td>
 <td>Firma de 2013; firmó las tablas de mortalidad IESS 2020</td>
-<td>2–10</td>
-<td><strong>Baja (comercial) / alta (técnica)</strong></td>
-<td>Su sitio entero está en <code>noindex</code>; su peso está en lo institucional</td>
+<td>Quito</td>
+<td><strong><span class="tag tag-ok"><i class="fa-solid fa-shield-halved"></i>Baja</span> (comercial) / alta (técnica)</strong></td>
+<td>Sitio en <code>noindex</code>; su peso está en lo institucional</td>
 </tr>
 <tr>
-<td><strong>HR&amp;SS Consulting</strong></td>
-<td>Cía. Ltda. de 2010</td>
-<td>4</td>
-<td>Baja</td>
-<td><code>hrss-consulting.com</code> devuelve 403; solo se halló un PDF de credenciales de 2019</td>
+<td><strong>ENIIF Consulting</strong></td>
+<td>Firma pequeña de Guayaquil</td>
+<td>Guayaquil</td>
+<td><strong><span class="tag tag-ok"><i class="fa-solid fa-shield-halved"></i>Baja</span></strong></td>
+<td>Solo anuncio en un directorio; su sitio no responde</td>
 </tr>
 <tr>
 <td><strong>Patco Consultores</strong></td>
 <td>Firma pequeña desde 1993</td>
-<td>n/d</td>
-<td>Baja</td>
-<td>Sitio antiguo, sin HTTPS en la versión de 2013</td>
+<td>Quito; clientes en Ambato y Guayas (2011–2013)</td>
+<td><strong><span class="tag tag-ok"><i class="fa-solid fa-shield-halved"></i>Baja</span></strong></td>
+<td>Sitio de 2013; declara unos 300 clientes por año</td>
 </tr>
 <tr>
-<td><strong>Auditoras</strong> (ABALT, Jauditag, Deltech, Moore)</td>
-<td>Ofrecen el estudio como parte de la auditoría</td>
-<td>n/d</td>
-<td><strong>Media (canal)</strong></td>
-<td>Hacen el estudio ellas mismas o recomiendan a quien lo hace</td>
+<td><strong>HR&amp;SS Consulting</strong></td>
+<td>Cía. Ltda. de 2010, 4 personas</td>
+<td>Quito</td>
+<td><strong><span class="tag tag-ok"><i class="fa-solid fa-shield-halved"></i>Baja</span></strong></td>
+<td><code>hrss-consulting.com</code> devuelve 403; solo un PDF de 2019</td>
 </tr>
 <tr>
-<td><strong>Big Four y redes</strong></td>
-<td>EY y Andersen publican análisis; PwC tiene página regional</td>
-<td>n/a</td>
-<td>Baja</td>
-<td>No hallé una práctica actuarial en Ecuador de Deloitte, KPMG, BDO ni Grant Thornton. Las páginas de UHY, PwC y Crowe no abrieron: no es prueba de ausencia</td>
+<td><strong>Ekoactuarial, Tactary</strong></td>
+<td>Firmas pequeñas nuevas en el mapa</td>
+<td>Quito</td>
+<td><strong><span class="tag tag-ok"><i class="fa-solid fa-shield-halved"></i>Baja</span></strong></td>
+<td>Sitio de 2019 con Universal Analytics obsoleto; enfoque en riesgos y datos</td>
+</tr>
+<tr>
+<td><strong>Auditoras de red</strong> (Deloitte, EY, PwC, BDO, Grant Thornton, Moore, Forvis Mazars)</td>
+<td>Publican alertas sobre jubilación patronal</td>
+<td>Quito y Guayaquil</td>
+<td><strong><span class="tag tag-warn"><i class="fa-solid fa-gauge-high"></i>Media</span> (como prescriptoras)</strong></td>
+<td>Ninguna muestra «actuarial» en su portada de Ecuador; dictan quién calcula</td>
+</tr>
+<tr>
+<td><strong>Corredores</strong> (Aon, Gallagher, Korn Ferry, Kcer y locales)</td>
+<td>Seguros y compensación</td>
+<td>Quito y Guayaquil</td>
+<td><strong><span class="tag tag-ok"><i class="fa-solid fa-shield-halved"></i>Baja</span> (canal)</strong></td>
+<td>Sin servicio NIC 19 visible; son dueños de la relación con clientes corporativos</td>
 </tr>
 </tbody></table></div>
-<hr>
-<h2 id="3-comparacion-lado-a-lado">3. Comparación lado a lado</h2>
+
+</section>
+<section class="sec" id="comparacion-lado-a-lado">
+  <div class="sheet_head"><img src="https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a70bbec17f7fc765c2ea5d9_logo-actuaria.svg" alt="Actuaria"><span>Benchmark nacional · 23-dic-2026</span></div>
+  <p class="eyebrow">Sección 03</p>
+  <h2><span class="h2_ico"><i class="fa-solid fa-table-columns"></i></span>Comparación lado a lado</h2>
+  
 <div class="tabla"><table><thead><tr>
 <th>Rubro</th>
 <th>Actuaria</th>
 <th>Iceberg</th>
 <th>Volrisk</th>
 <th>Logaritmo</th>
+<th>ABALT</th>
 <th>Risko</th>
 </tr>
 </thead><tbody><tr>
@@ -139,7 +269,8 @@ li{margin:.25em 0}
 <td>Webflow</td>
 <td>WordPress + Elementor Pro</td>
 <td>Odoo</td>
-<td>WordPress + Elementor Pro (hecho por la agencia Serendipia, nov-2024)</td>
+<td>WordPress + Elementor Pro (agencia Serendipia, nov-2024)</td>
+<td>Sitio propio</td>
 <td>Plantilla, 8 páginas</td>
 </tr>
 <tr>
@@ -149,14 +280,16 @@ li{margin:.25em 0}
 <td>Español e inglés (inglés con fallas)</td>
 <td>Español</td>
 <td>Español</td>
+<td>Español</td>
 </tr>
 <tr>
 <td><strong>Indexación</strong></td>
-<td>Sitemap de 634 URL</td>
-<td>61 páginas con restos de plantilla en inglés; sitemaps de páginas y posts</td>
+<td>Sitemap de 634 URL, <code>llms.txt</code></td>
+<td>61 páginas con restos de plantilla en inglés</td>
 <td>Sin schema; blog de 5 artículos</td>
 <td>Sitemap índice, <code>llms.txt</code>, KML local</td>
-<td><strong><code>noindex, nofollow</code> en todo; sin sitemap</strong></td>
+<td>n/d</td>
+<td><strong><code>noindex, nofollow</code>; sin sitemap</strong></td>
 </tr>
 <tr>
 <td><strong>Blog</strong></td>
@@ -164,62 +297,70 @@ li{margin:.25em 0}
 <td>36 posts, último 25-sep-2026</td>
 <td>5 posts, último 22-abr-2026</td>
 <td>23 artículos (12 modificados en jul-2026)</td>
+<td>n/d</td>
 <td>4 posts, último 28-oct-2025</td>
 </tr>
 <tr>
 <td><strong>Calculadoras</strong></td>
-<td><strong>12</strong> (apps R Shiny en iframe, con protección anti-reventa)</td>
+<td><strong>12</strong> (R Shiny en iframe, protegidas)</td>
 <td>1, gratuita, <strong>capta leads</strong></td>
 <td>1 pública, con restos de 2018 y 2022</td>
+<td><strong>Ninguna</strong></td>
 <td><strong>Ninguna</strong></td>
 <td>Ninguna</td>
 </tr>
 <tr>
-<td><strong>Portal o producto de software</strong></td>
+<td><strong>Portal o software</strong></td>
 <td>actuaria+, ActuaFast, Data Wave, Data Analytics, Cliente 360</td>
 <td>Paquete «Iceberg Pro» con dashboard</td>
-<td>Portal de clientes <strong>caído</strong> (404 / certificado inválido); simulador «VR-PRO» sin respuesta</td>
+<td>Portal de clientes <strong>caído</strong>; simulador sin respuesta</td>
+<td>Ninguno</td>
 <td>Ninguno</td>
 <td>«Sistema risk o pensiones» sin página</td>
 </tr>
 <tr>
 <td><strong>Servicios</strong></td>
-<td>4 frentes: beneficios laborales, seguros y medicina, análisis de datos, riesgos y finanzas</td>
-<td>~90 % jubilación patronal y desahucio; RHST (trazabilidad fiscal) y triangulación</td>
-<td>Planes de pensión, seguros y medicina prepagada, seguridad social, finanzas corporativas, capacitación</td>
+<td>4 frentes: beneficios laborales, seguros y medicina, datos, riesgos y finanzas</td>
+<td>~90 % jubilación patronal y desahucio; RHST y triangulación</td>
+<td>Pensiones, seguros y medicina prepagada, seguridad social, finanzas, capacitación</td>
 <td>Pasivos laborales, tributario/contable, seguros, fondos de pensiones</td>
-<td>Beneficios laborales, seguros, seguridad social, riesgo financiero, datos e IA, capacitación</td>
+<td>Auditoría, impuestos, contabilidad y estudio actuarial (1 de 10 servicios)</td>
+<td>Beneficios laborales, seguros, seguridad social, riesgo, datos, capacitación</td>
 </tr>
 <tr>
 <td><strong>Precios</strong></td>
 <td>No publica</td>
 <td>No publica (3 paquetes sin precio)</td>
 <td>No publica</td>
-<td>No publica; su artículo «cuánto cuesta» no da cifras</td>
+<td>No publica («cuánto cuesta» sin cifras)</td>
+<td>No publica («Solicitar propuesta»)</td>
 <td>No publica</td>
 </tr>
 <tr>
 <td><strong>Prueba social</strong></td>
-<td>«+6.500 clientes en la región»; clientes institucionales (ISSPOL, PUCE)</td>
+<td>«+6.500 clientes»; ISSPOL, PUCE</td>
 <td>1 caso con cifra; equipo con fotos de plantilla; «200 % empresas atendidas»</td>
-<td>36 logos (La Favorita, KFC, Petroecuador, BIESS, Telconet…)</td>
+<td>36 logos de clientes</td>
 <td>Testimonios con nombre</td>
+<td>«466 clientes atendidos en 2025»</td>
 <td>Testimonios de plantilla</td>
 </tr>
 <tr>
 <td><strong>Credenciales</strong></td>
-<td>ISO 27001:2022, ISO 9001:2015</td>
-<td>Se declara calificada por SB; «Most Loved Workplace» (autocertificación, no un ranking)</td>
+<td>ISO 27001:2022 e ISO 9001:2015</td>
+<td>Se declara calificada por SB; «Most Loved Workplace» (autocertificación)</td>
 <td>ASA/FCA/ACA; SB y SCVS (declaradas)</td>
-<td>SB (declarada, no verificada)</td>
+<td>SB (declarada, sin prueba)</td>
+<td>Registro de auditores SCVS; <strong>sin calificación actuarial visible</strong></td>
 <td>Firma las tablas IESS 2020</td>
 </tr>
 <tr>
 <td><strong>Redes</strong></td>
-<td>Activas (LinkedIn, etc.)</td>
-<td>LinkedIn 818, Facebook 1.464, IG 238</td>
+<td>Activas</td>
+<td>LinkedIn 818, FB 1.464, IG 238</td>
 <td>LinkedIn 4.189, IG 416, FB 1.287</td>
 <td>n/d</td>
+<td>LinkedIn, FB y X</td>
 <td>LinkedIn 137, FB 50, IG 32</td>
 </tr>
 <tr>
@@ -228,6 +369,7 @@ li{margin:.25em 0}
 <td>GTM, GA4, HubSpot, Meta Pixel</td>
 <td>GTM + 2 cuentas de Google Ads</td>
 <td>GTM</td>
+<td>GA4</td>
 <td>n/d</td>
 </tr>
 <tr>
@@ -235,60 +377,301 @@ li{margin:.25em 0}
 <td>Sí (landing)</td>
 <td>n/d</td>
 <td><strong>No</strong></td>
-<td><strong>Sí</strong> (Joinchat)</td>
+<td><strong>Sí</strong></td>
+<td>n/d</td>
 <td>n/d</td>
 </tr>
+<tr>
+<td><strong>Oficinas</strong></td>
+<td>Quito y Guayaquil</td>
+<td>Quito</td>
+<td>Quito y Bogotá</td>
+<td>Quito</td>
+<td>Quito y Guayaquil</td>
+<td>Quito</td>
+</tr>
 </tbody></table></div>
-<p>Fuentes de cada celda: <code>datos/iceberg-hrss.md</code>, <code>datos/volrisk-risko.md</code>, <code>datos/logaritmo-y-otros.md</code>, <code>datos/linea-base-actuaria.json</code>. Todas son lecturas del 23-dic-2026 salvo las que dicen otra fecha.</p>
-<hr>
-<h2 id="4-cada-competidor-en-detalle">4. Cada competidor en detalle</h2>
+
+</section>
+<section class="sec" id="cada-competidor-en-detalle">
+  <div class="sheet_head"><img src="https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a70bbec17f7fc765c2ea5d9_logo-actuaria.svg" alt="Actuaria"><span>Benchmark nacional · 23-dic-2026</span></div>
+  <p class="eyebrow">Sección 04</p>
+  <h2><span class="h2_ico"><i class="fa-solid fa-building"></i></span>Cada competidor en detalle</h2>
+  
 <h3 id="4-1-iceberg-actuarial-https-iceberg-actuarial-com">4.1 Iceberg Actuarial — <a href="https://iceberg-actuarial.com" target="_blank" rel="noopener">https://iceberg-actuarial.com</a></h3>
-<p><strong>Qué hacen.</strong> Jubilación patronal y desahucio concentran cerca del 90 % de sus ventas (según su propio sitio). Tres paquetes sin precio: <em>Informe NIC 19</em>, <em>NIC 19 + NIC 12</em> («Más elegido») e <em>Iceberg Pro</em> (con dashboard). Servicios de nicho: <strong>RHST</strong> (informe de trazabilidad fiscal) y <a href="https://iceberg-actuarial.com/servicios/triangulacion-actuarial/" target="_blank" rel="noopener">triangulación actuarial</a>. [verificado]</p>
-<p><strong>Web y plataformas.</strong> WordPress con Elementor Pro (tema Finovate), GTM, GA4, HubSpot y píxel de Meta. Tiene <a href="https://iceberg-actuarial.com/calculadora-jubilacion-patronal/" target="_blank" rel="noopener">calculadora gratuita</a> que pide datos de contacto. [verificado]</p>
-<p><strong>Cómo venden.</strong> <a href="https://iceberg-actuarial.com/como-un-cliente-de-iceberg-evito-31-809-en-glosas-del-sri-con-el-rhst/" target="_blank" rel="noopener">Caso de éxito</a>: $31.809 en glosas del SRI evitadas. La landing <a href="https://iceberg-actuarial.com/estudio-actuarial-niif-2026/" target="_blank" rel="noopener">«NIIF 2026»</a> (20-oct-2026) dice que «cambiarse de actuario es fácil» y promete entrega en 5 días frente a 8–12 de otros. [verificado]</p>
-<p><strong>Fortalezas.</strong> Mensaje claro, una sola especialidad, prueba con dinero, calculadora que alimenta el embudo, velocidad de respuesta prometida (menos de 24 h, según el resumen del buscador).</p>
-<p><strong>Debilidades.</strong> Equipo con nombres de plantilla (John Smith, Megan Fox); «200 % empresas atendidas»; 61 páginas con restos de la plantilla en inglés; tres landings casi iguales; una URL antigua da 404; blog parado desde el 25-sep; redes pequeñas; la alianza con Kcer Seguros que se mencionó <strong>no la encontré en ninguna fuente</strong>; «Most Loved Workplaces» es una certificación que se aplica la propia firma. Su 4,9 en Google es autodeclarado. [verificado]</p>
-<p><strong>FODA breve.</strong></p>
-<ul>
-<li><strong>F:</strong> foco, prueba cuantificada, calculadora con captura de leads, velocidad.</li>
-<li><strong>O:</strong> ganar el segmento pyme que busca «cotización rápida».</li>
-<li><strong>D:</strong> poca profundidad fuera de NIC 19, sitio descuidado, equipo de plantilla, credibilidad frágil si alguien revisa sus afirmaciones.</li>
-<li><strong>A:</strong> su ataque a «otros actuarios» puede generar reacciones; depende de un solo producto.</li>
-</ul>
+<p><strong>Qué hacen.</strong> Jubilación patronal y desahucio concentran cerca del 90 % de sus ventas (según su sitio). Tres paquetes sin precio: <em>Informe NIC 19</em>, <em>NIC 19 + NIC 12</em> («Más elegido») e <em>Iceberg Pro</em> (con dashboard). Nichos: <strong>RHST</strong> (informe de trazabilidad fiscal) y <a href="https://iceberg-actuarial.com/servicios/triangulacion-actuarial/" target="_blank" rel="noopener">triangulación actuarial</a>. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></p>
+<p><strong>Web y plataformas.</strong> WordPress con Elementor Pro, GTM, GA4, HubSpot y píxel de Meta. <a href="https://iceberg-actuarial.com/calculadora-jubilacion-patronal/" target="_blank" rel="noopener">Calculadora gratuita</a> que pide datos de contacto. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></p>
+<p><strong>Cómo venden.</strong> <a href="https://iceberg-actuarial.com/como-un-cliente-de-iceberg-evito-31-809-en-glosas-del-sri-con-el-rhst/" target="_blank" rel="noopener">Caso de éxito</a>: $31.809 en glosas del SRI evitadas. La landing <a href="https://iceberg-actuarial.com/estudio-actuarial-niif-2026/" target="_blank" rel="noopener">«NIIF 2026»</a> (20-oct-2026) dice que «cambiarse de actuario es fácil» y promete entrega en 5 días frente a 8–12. Publicó una nota sobre el SRI en El Mercurio de Cuenca (16-nov-2023) y en EKOS (9-nov-2023). <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></p>
+<p><strong>Fortalezas.</strong> Mensaje claro, una sola especialidad, prueba con dinero, calculadora que alimenta el embudo, respuesta prometida en menos de 24 h.</p>
+<p><strong>Debilidades.</strong> Equipo con nombres de plantilla (John Smith, Megan Fox); «200 % empresas atendidas»; 61 páginas con restos de plantilla en inglés; tres landings casi iguales; una URL antigua da 404; blog parado desde el 25-sep; la alianza con Kcer Seguros que se mencionó no aparece en ninguna fuente; «Most Loved Workplaces» es una certificación que se aplica la propia firma; su 4,9 en Google es autodeclarado. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></p>
 <h3 id="4-2-volrisk-https-www-volrisk-com">4.2 Volrisk — <a href="https://www.volrisk.com" target="_blank" rel="noopener">https://www.volrisk.com</a></h3>
-<p><strong>Qué hacen.</strong> Consultora con 15 años, más de 1.500 empresas, oficinas en Quito y Bogotá. Líneas: plan de pensiones, DTA, proyecciones, dashboard, capacitación, seguros y medicina prepagada, seguridad social, finanzas corporativas y calculadoras. Estudios para el IESS. [verificado]</p>
-<p><strong>Web y plataformas.</strong> Odoo; la portada pesa cerca de 1,9 MB; GTM más dos cuentas de Google Ads. Tiene <a href="https://calculadora-jubilacion-patronal.volrisk.com" target="_blank" rel="noopener">calculadora de jubilación patronal en subdominio propio</a> (el micrositio <code>jubilacion-patronal.volrisk.com</code> no respondió a mi descarga). Domina la búsqueda «consultora actuarial» con su <a href="https://www.volrisk.com/en" target="_blank" rel="noopener">versión en inglés</a>. Hace eventos y almuerzos corporativos. [verificado]</p>
-<p><strong>Fortalezas.</strong> Marca más conocida, clientes grandes, credenciales profesionales, subdominios temáticos que atrapan búsquedas, redes más grandes (LinkedIn 4.189).</p>
-<p><strong>Debilidades.</strong> Portal de clientes caído, simulador VR-PRO sin respuesta, calculadora pública con restos de 2018 y 2022, título de la portada en inglés con el texto por defecto («This is the homepage of the website»), texto de plantilla visible, blog con 5 artículos, sin WhatsApp, sin datos estructurados. [verificado]</p>
-<p><strong>FODA breve.</strong></p>
-<ul>
-<li><strong>F:</strong> marca, clientes, credenciales, presencia regional.</li>
-<li><strong>O:</strong> su base de clientes grandes; podría arreglar su sitio rápido y volver a competir fuerte.</li>
-<li><strong>D:</strong> deuda técnica visible, producto digital que no funciona.</li>
-<li><strong>A:</strong> una sola persona clave que se vaya pesa mucho en una firma de este tamaño [inferido].</li>
-</ul>
+<p><strong>Qué hacen.</strong> Consultora con 15 años, más de 1.500 empresas «a nivel nacional e internacional», oficinas en Quito y Bogotá. Planes de pensión, DTA, proyecciones, dashboard, capacitación, seguros y medicina prepagada, seguridad social, finanzas corporativas y calculadoras. Estudios para el IESS. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></p>
+<p><strong>Web y plataformas.</strong> Odoo; portada de cerca de 1,9 MB; GTM más dos cuentas de Google Ads. <a href="https://calculadora-jubilacion-patronal.volrisk.com" target="_blank" rel="noopener">Calculadora en subdominio propio</a> y versión en <a href="https://www.volrisk.com/en" target="_blank" rel="noopener">inglés</a> que domina la búsqueda «consultora actuarial». Eventos y almuerzos corporativos en Quito y Guayaquil. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></p>
+<p><strong>Fortalezas.</strong> Marca más conocida, 36 logos de clientes grandes, credenciales profesionales, subdominios temáticos, redes más grandes.</p>
+<p><strong>Debilidades.</strong> Portal de clientes caído, simulador VR-PRO sin respuesta, calculadora con restos de 2018 y 2022, meta por defecto en inglés en <code>/en</code> («This is the homepage of the website»), texto de plantilla visible, blog de 5 artículos, sin WhatsApp, sin datos estructurados. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></p>
 <h3 id="4-3-logaritmo-https-logaritmoec-com">4.3 Logaritmo — <a href="https://logaritmoec.com" target="_blank" rel="noopener">https://logaritmoec.com</a></h3>
-<p><strong>Qué hacen.</strong> Firma familiar fundada en 1988 (~12 personas). Pasivos laborales, tributario/contable, seguros y fondos de pensiones. Página específica de <a href="https://logaritmoec.com/desahucio/" target="_blank" rel="noopener">desahucio</a>, <a href="https://logaritmoec.com/landing-jubilacion-patronal/" target="_blank" rel="noopener">landing de jubilación patronal</a> y <a href="https://logaritmoec.com/estudio-actuarial-en-ecuador-cuanto-cuesta/" target="_blank" rel="noopener">artículo «cuánto cuesta»</a> (sin cifras). [verificado]</p>
-<p><strong>Cómo venden.</strong> Embudo de WhatsApp y cotización; mensaje «tu fecha de cierre es nuestra fecha límite»; ofrece regularizar estudios de años anteriores; acompañamiento en determinaciones del SRI; testimonios con nombre. Tiene <a href="https://logaritmoec.com/llms.txt" target="_blank" rel="noopener"><code>llms.txt</code></a>. [verificado]</p>
-<p><strong>Debilidades.</strong> Sin calculadora ni portal; la página <a href="https://logaritmoec.com/guias-actuariales/" target="_blank" rel="noopener">«Guías actuariales»</a> muestra «Lorem ipsum»; afirma «más de 5.000 empresas» y calificación SB sin pruebas públicas; solo en español. [verificado / afirmaciones no verificadas]</p>
-<p><strong>FODA breve.</strong></p>
+<p><strong>Qué hacen.</strong> Firma familiar fundada en 1988 (~12 personas). Pasivos laborales, tributario/contable, seguros y fondos de pensiones. Página específica de <a href="https://logaritmoec.com/desahucio/" target="_blank" rel="noopener">desahucio</a>, <a href="https://logaritmoec.com/landing-jubilacion-patronal/" target="_blank" rel="noopener">landing de jubilación patronal</a> y el <a href="https://logaritmoec.com/estudio-actuarial-en-ecuador-cuanto-cuesta/" target="_blank" rel="noopener">artículo «cuánto cuesta»</a>, primero en esa consulta a nivel nacional. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></p>
+<p><strong>Cómo venden.</strong> Embudo de WhatsApp y cotización; «tu fecha de cierre es nuestra fecha límite»; regularizar estudios de años anteriores; acompañamiento en determinaciones del SRI; testimonios con nombre; <a href="https://logaritmoec.com/llms.txt" target="_blank" rel="noopener"><code>llms.txt</code></a>. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></p>
+<p><strong>Debilidades.</strong> Sin calculadora ni portal; «Guías actuariales» con <a href="https://logaritmoec.com/guias-actuariales/" target="_blank" rel="noopener">«Lorem ipsum»</a>; «más de 5.000 empresas» y calificación SB sin pruebas públicas; solo en español. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">afirmaciones no verificadas</small></p>
+<h3 id="4-4-abalt-auditores-consultores-https-www-abaltecuador-com">4.4 ABALT Auditores &amp; Consultores — <a href="https://www.abaltecuador.com" target="_blank" rel="noopener">https://www.abaltecuador.com</a></h3>
+<p>Auditora con oficinas en Quito y Guayaquil (Urdesa), «más de 17 años en Ecuador», «466 clientes atendidos en 2025» y «más de 60 profesionales» (todo declarado por la firma). El estudio actuarial es uno de diez servicios, con corte al 31-dic y la recomendación de contratar en noviembre o diciembre, proceso en 4 pasos y botón «Solicitar propuesta». Figura en el registro de auditores externos de la SCVS; <strong>no muestra calificación actuarial ni nombra al actuario que firma</strong>. Sin calculadora ni portal. Su ventaja es vender el estudio junto a la auditoría y la presencia física en Guayaquil. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></p>
+<h3 id="4-5-tagline-https-tagline-soluciones-com">4.5 Tagline — <a href="https://tagline-soluciones.com" target="_blank" rel="noopener">https://tagline-soluciones.com</a></h3>
+<p>Consultora de gestión humana y cumplimiento (desde 2007, «100+ empresas»), con cobertura nacional declarada: Quito, Guayaquil, Cuenca, Ambato, Ibarra, Loja y Santo Domingo. Sus guías de jubilación patronal y desahucio calculan con «el motor actuarial y el motor laboral de Tagline» y citan las resoluciones 07-2021 y 16-2025 de la Corte Nacional. De 840 URL del sitemap, <strong>ninguna es página de servicio actuarial</strong>: capta la búsqueda «cuánto me toca» y la puerta de RR. HH., no vende el estudio firmado. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">el contenido; inferido el alcance comercial</small></p>
+<h3 id="4-6-risko-actuarios-https-webrisko-com">4.6 Risko Actuarios — <a href="https://webrisko.com" target="_blank" rel="noopener">https://webrisko.com</a></h3>
+<p>Sitio de 8 páginas con <strong><code>noindex, nofollow</code> en todas</strong>, sin sitemap, testimonios de plantilla y logos que son archivos <code>client-N-copyright.png</code>. Su peso real está fuera de la web: <strong>firma las <a href="https://iess.gob.ec/documents/10162/28917097/Tablas_Mortalidad_IESS_2020_es-signed-signed.pdf" target="_blank" rel="noopener">tablas de mortalidad IESS 2020</a></strong> y revisiones de valuaciones del IESS. Redes mínimas; blog con 4 artículos, el último del 28-oct-2025. Compite por reputación técnica e institucional, no por la web. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></p>
+<h3 id="4-7-otras-firmas-pequenas">4.7 Otras firmas pequeñas</h3>
 <ul>
-<li><strong>F:</strong> ángulo tributario, conversión (WhatsApp), antigüedad.</li>
-<li><strong>O:</strong> arreglar las guías y publicar calculadora.</li>
-<li><strong>D:</strong> sin producto digital; claims sin respaldo.</li>
-<li><strong>A:</strong> si el SRI cambia el tratamiento de las provisiones, cambia su pitch [inferido].</li>
+<li><strong>ENIIF Consulting</strong> (Guayaquil): anuncio en un directorio que ofrece cálculo de jubilación patronal y desahucio; su sitio (<code>grupocampos.org</code>) no respondió y las reseñas visibles son de 2020 y en portugués. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">el anuncio</small></li>
+<li><strong>Patco</strong> (<a href="https://patco.com.ec" target="_blank" rel="noopener">patco.com.ec</a>): sitio con «Copyright 2013», declara unos 300 clientes por año y tiene clientes verificables fuera de Quito (Banco de Guayaquil, fondo de la Universidad Técnica de Ambato, Comisión de Tránsito del Guayas), de 2011 a 2013. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></li>
+<li><strong>HR&amp;SS Consulting</strong>: sin sitio activo; solo un <a href="https://connectamericas.com/sites/default/files/company_files/Credenciales%20HRSS%20Consulting%202019.pdf" target="_blank" rel="noopener">PDF de credenciales de 2019</a>. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></li>
+<li><strong>Ekoactuarial</strong> (5 empleados, sitio de 2019 con WordPress 5.2 y Universal Analytics, que dejó de medir en 2023) y <strong>Tactary</strong> (riesgos financieros y datos): amenaza baja. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></li>
+<li><strong>Dudosas, no las cuento como competidoras:</strong> Actupacsa y Coofia (Guayaquil) aparecen en EMIS con otra actividad o sin oferta visible; Serviactuarial solo figura en ZoomInfo. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">no encontrado</small></li>
 </ul>
-<h3 id="4-4-risko-actuarios-https-webrisko-com">4.4 Risko Actuarios — <a href="https://webrisko.com" target="_blank" rel="noopener">https://webrisko.com</a></h3>
-<p>Sitio de 8 páginas con <strong><code>noindex, nofollow</code> en todas</strong>, sin sitemap, testimonios de plantilla («Elementra») y logos que son archivos <code>client-N-copyright.png</code>. Servicios amplios (beneficios laborales, seguros, seguridad social, riesgo financiero, datos e IA, capacitación). Su peso real está fuera de la web: <strong>firma las <a href="https://iess.gob.ec/documents/10162/28917097/Tablas_Mortalidad_IESS_2020_es-signed-signed.pdf" target="_blank" rel="noopener">tablas de mortalidad IESS 2020</a></strong> y revisiones de valuaciones del IESS. Redes mínimas (LinkedIn 137, FB 50, IG 32). Blog con 4 artículos, el último del 28-oct-2025. [verificado]</p>
-<p><strong>Lectura:</strong> compite por reputación técnica e institucional, no por la web. No es una amenaza en captación; sí en licitaciones o encargos institucionales.</p>
-<h3 id="4-5-otros">4.5 Otros</h3>
+
+</section>
+<section class="sec" id="competencia-por-zona">
+  <div class="sheet_head"><img src="https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a70bbec17f7fc765c2ea5d9_logo-actuaria.svg" alt="Actuaria"><span>Benchmark nacional · 23-dic-2026</span></div>
+  <p class="eyebrow">Sección 05</p>
+  <h2><span class="h2_ico"><i class="fa-solid fa-building"></i></span>Competencia por zona</h2>
+  
+<div class="tabla"><table><thead><tr>
+<th>Zona</th>
+<th>Oferta local con oficina</th>
+<th>Quién compite sin oficina</th>
+<th>Lectura</th>
+</tr>
+</thead><tbody><tr>
+<td><strong>Quito</strong></td>
+<td>Actuaria, Volrisk, Iceberg, Logaritmo, Risko, ABALT, Patco, HR&amp;SS, Ekoactuarial, Tactary</td>
+<td>—</td>
+<td>El mercado más competido; casi toda la oferta</td>
+</tr>
+<tr>
+<td><strong>Guayaquil y la Costa</strong></td>
+<td>Actuaria y ABALT (oficinas propias); ENIIF (dudosa)</td>
+<td>Iceberg, Logaritmo, Volrisk (eventos), Patco (clientes históricos)</td>
+<td>La mayor plaza empresarial (Guayas facturó cerca del 44 % de las ventas reportadas en 2025) con poca oferta local visible</td>
+</tr>
+<tr>
+<td><strong>Sierra centro, Austro y Amazonía</strong></td>
+<td><strong>Ninguna encontrada</strong></td>
+<td>Las de Quito y Guayaquil; Iceberg con prensa en Cuenca</td>
+<td>Actuaria es quien más se mueve en la zona; el riesgo es que otra firma copie el modelo presencial</td>
+</tr>
+</tbody></table></div>
+<h3 id="5-1-quito">5.1 Quito</h3>
+<p>Es el mercado descrito en las secciones 2 a 4. En búsquedas transaccionales de Quito («cotizar estudio actuarial Quito») salen Iceberg (dos páginas), Actuaria, Logaritmo, Patco, ecuadorpapers.org y Tagline. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en la API de búsqueda</small></p>
+<h3 id="5-2-guayaquil-y-la-costa">5.2 Guayaquil y la Costa</h3>
 <ul>
-<li><strong>HR&amp;SS Consulting</strong> (2010, 4 personas): <code>hrss-consulting.com</code> devuelve 403 y no tiene redes; solo hay un <a href="https://connectamericas.com/sites/default/files/company_files/Credenciales%20HRSS%20Consulting%202019.pdf" target="_blank" rel="noopener">PDF de credenciales de 2019</a>. Amenaza baja.</li>
-<li><strong>Patco Consultores</strong> (<a href="https://patco.com.ec" target="_blank" rel="noopener">patco.com.ec</a>): firma pequeña con sitio antiguo; aparece en búsquedas de desahucio.</li>
-<li><strong>Auditoras que hacen el estudio</strong> (ABALT, Jauditag, Deltech): compiten y a la vez son prescriptoras de estudios. [verificado que existen; que sean un canal de referidos es inferido]</li>
+<li><strong>Hallazgo central:</strong> no encontré ninguna firma actuarial propia de la Costa con sitio y oferta visible de jubilación patronal o desahucio. Es un resultado de búsqueda, no prueba de ausencia: los registros de la SB y la SCVS no son consultables desde mi acceso. <span class="tag tag-info"><i class="fa-solid fa-circle-question"></i>no encontrado</span></li>
+<li><strong>ABALT</strong> es la presencia más sólida: oficina en Lomas de Urdesa, un solo contrato para auditoría, impuestos y estudio, sin calificación actuarial pública. <strong>Amenaza media.</strong></li>
+<li><strong>Actuaria</strong> tiene oficina en Guayaquil (Edif. Millenium). En las consultas naturales («estudio actuarial Guayaquil») no aparece ninguna firma; solo en la consulta ampliada y con exclusión de dominios académicos, actuaria.com sale en segundo lugar.</li>
+<li><strong>Mercado:</strong> Guayas lideró las ventas de las compañías en 2025 (US$ 73.202 millones de 165.890 millones reportados, cerca del 44 %, cuenta de un agente) y el Gran Guayaquil concentra el 32,3 % de las empresas constituidas del país, según la Cámara de Comercio de Guayaquil. La reforma de la jubilación patronal tuvo mesas de diálogo en Guayaquil, Samborondón y Durán (agosto de 2025). <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en prensa</small></li>
+<li><strong>Auditoras locales</strong> (Jaramillo Asesores, Forvis Mazars, Moore, BDO): sin servicio actuarial visible; sirven más como canal de referidos. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en portadas; Moore devolvió 403</small></li>
+<li><strong>Manta, Portoviejo, Machala, Esmeraldas, Santo Domingo:</strong> sin firmas encontradas. En Manta hay señales de demanda pública: el municipio planeó jubilar a 40 obreros (mar-2026) y tiene atrasos con unos 90 exfuncionarios (dic-2025). <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en El Diario</small></li>
 </ul>
-<hr>
-<h2 id="5-sustitutos-y-presion-desde-abajo">5. Sustitutos y presión desde abajo</h2>
+<h3 id="5-3-sierra-centro-austro-y-amazonia">5.3 Sierra centro, Austro y Amazonía</h3>
+<ul>
+<li><strong>Ninguna firma actuarial con sede en Cuenca, Loja, Ambato, Riobamba, Ibarra, Latacunga, Azogues, Tulcán ni la Amazonía.</strong> Declaran alcance nacional ABALT («atendemos a empresas en todo el Ecuador») y Volrisk, ambas sin oficina local. <span class="tag tag-info"><i class="fa-solid fa-circle-question"></i>no encontrado</span></li>
+<li><strong>Actuaria se mueve sola en la zona:</strong> en 2026 lanzó Actuaria Academy en Cuenca y hizo giras en Manta y Ambato (50+ ejecutivos de 40 organizaciones), dentro de un programa de 5 ciudades. No encontré actividad equivalente de otra firma. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en LinkedIn de Actuaria</small></li>
+<li><strong>Demanda visible:</strong> la Empresa Eléctrica Riobamba abrió en septiembre de 2026 una ínfima cuantía para un estudio actuarial; la Empresa Pública de la Universidad de Cuenca figura entre los compradores; en una muestra de empresas industriales de Cuenca, el 25 % no reflejaba la provisión de jubilación patronal y desahucio (muestra pequeña, no representativa). <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></li>
+<li><strong>Canal posible:</strong> asesorías contables de Cuenca (Atlas Consultores, Servibas Asesores) no muestran oferta actuarial en su portada. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></li>
+<li><strong>Corrección a un dato previo:</strong> un resumen del buscador atribuía a Risko un evento en el Hotel Ambato; no pude abrir esa publicación y no la uso. El evento de Ambato que sí verifiqué es de Actuaria.</li>
+</ul>
+
+</section>
+<section class="sec" id="tamano-del-mercado-nacional">
+  <div class="sheet_head"><img src="https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a70bbec17f7fc765c2ea5d9_logo-actuaria.svg" alt="Actuaria"><span>Benchmark nacional · 23-dic-2026</span></div>
+  <p class="eyebrow">Sección 06</p>
+  <h2><span class="h2_ico"><i class="fa-solid fa-magnifying-glass-chart"></i></span>Tamaño del mercado nacional</h2>
+  
+<h3 id="6-1-universo-de-empresas">6.1 Universo de empresas</h3>
+<div class="tabla"><table><thead><tr>
+<th>Dato</th>
+<th>Cifra</th>
+<th>Fuente</th>
+</tr>
+</thead><tbody><tr>
+<td>Empresas activas, 2025</td>
+<td><strong>1.241.279</strong> (+3,7 % frente a 2024)</td>
+<td><a href="https://www.ecuadorencifras.gob.ec/documentos/web-inec/Estadisticas_Economicas/Registro_Empresas_Establecimientos/2025/Semestre_II/Principales_Resultados_REEM_2025.pdf" target="_blank" rel="noopener">INEC, REEM 2025</a></td>
+</tr>
+<tr>
+<td>Por tamaño</td>
+<td>Micro 1.151.931 · Pequeña 65.508 · Mediana A 10.548 · Mediana B 7.351 · Grande 5.941</td>
+<td>misma fuente</td>
+</tr>
+<tr>
+<td>Solo RIMPE sin ventas ni empleo</td>
+<td>635.184 (51,2 %)</td>
+<td>misma fuente</td>
+</tr>
+<tr>
+<td>Entes societarios bajo la SCVS, dic-2025</td>
+<td>172.615</td>
+<td>Plan Estratégico Institucional de la SCVS 2026-2029</td>
+</tr>
+<tr>
+<td>Compañías activas con información financiera</td>
+<td>149.165 de 172.641</td>
+<td>ranking empresarial de El Comercio</td>
+</tr>
+</tbody></table></div>
+<h3 id="6-2-cuantas-deberian-tener-estudio-inferido">6.2 Cuántas deberían tener estudio <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span></h3>
+<div class="tabla"><table><thead><tr>
+<th>Escenario</th>
+<th>Cuenta</th>
+<th>Resultado</th>
+</tr>
+</thead><tbody><tr>
+<td>Techo: compañías con estados financieros presentados</td>
+<td>149.165</td>
+<td>86,4 % de las activas</td>
+</tr>
+<tr>
+<td><strong>Núcleo: medianas y grandes</strong></td>
+<td>10.548 + 7.351 + 5.941</td>
+<td><strong>23.840</strong> (1,9 % del total)</td>
+</tr>
+<tr>
+<td><strong>Intermedio: núcleo más pequeñas</strong></td>
+<td>23.840 + 65.508</td>
+<td><strong>89.348</strong> (7,2 %)</td>
+</tr>
+<tr>
+<td>Con empleo registrado, cualquier tamaño</td>
+<td>447.207 + 89.101 + 5.920</td>
+<td>542.228</td>
+</tr>
+</tbody></table></div>
+<p>El punto del rango no es un dato publicado: cruza la obligación contable (NIIF o NIIF para pymes), el tamaño y la probabilidad de tener plantilla estable. El tope no es demanda: parte de las compañías no tiene empleados (S.A.S. unipersonales, tenedoras) y otra parte no hace estudio. Con las cifras que cita Actuaria («6.000+ clientes» acumulados en 35 años) o Logaritmo («+5.000») la penetración implícita queda entre 4 % y 25 % según el escenario, pero mezclan clientes acumulados con empresas activas y no se suman. <strong>Lo que sí dicen las cuentas:</strong> quedan decenas de miles de empresas donde no hay registro público de quién las atiende.</p>
+<h3 id="6-3-por-provincia-inec-reem-2025">6.3 Por provincia (INEC, REEM 2025)</h3>
+<div class="tabla"><table><thead><tr>
+<th>Provincia</th>
+<th>Empresas (miles)</th>
+<th>% del total</th>
+<th>Plazas de empleo registrado</th>
+<th>% del empleo</th>
+</tr>
+</thead><tbody><tr>
+<td>Pichincha</td>
+<td>337,6</td>
+<td>27,2 %</td>
+<td>986.486</td>
+<td>33,1 %</td>
+</tr>
+<tr>
+<td>Guayas</td>
+<td>270,9</td>
+<td>21,8 %</td>
+<td>879.973</td>
+<td>29,5 %</td>
+</tr>
+<tr>
+<td>Manabí</td>
+<td>89,0</td>
+<td>7,2 %</td>
+<td>161.756</td>
+<td>5,4 %</td>
+</tr>
+<tr>
+<td>Azuay</td>
+<td>78,8</td>
+<td>6,3 %</td>
+<td>169.205</td>
+<td>5,7 %</td>
+</tr>
+<tr>
+<td>Tungurahua</td>
+<td>56,5</td>
+<td>4,6 %</td>
+<td>82.162</td>
+<td>2,8 %</td>
+</tr>
+<tr>
+<td>El Oro</td>
+<td>54,6</td>
+<td>4,4 %</td>
+<td>115.272</td>
+<td>3,9 %</td>
+</tr>
+<tr>
+<td>Imbabura</td>
+<td>39,1</td>
+<td>3,1 %</td>
+<td>59.782</td>
+<td>2,0 %</td>
+</tr>
+<tr>
+<td>Santo Domingo de los Tsáchilas</td>
+<td>38,6</td>
+<td>3,1 %</td>
+<td>47.759</td>
+<td>1,6 %</td>
+</tr>
+<tr>
+<td>Loja</td>
+<td>36,8</td>
+<td>3,0 %</td>
+<td>59.148</td>
+<td>2,0 %</td>
+</tr>
+<tr>
+<td>Resto (15 provincias, suma mía)</td>
+<td>239,8</td>
+<td>19,3 %</td>
+<td>421.839</td>
+<td>14,1 %</td>
+</tr>
+</tbody></table></div>
+<p>Las cifras provinciales salen de gráficos de imagen del PDF del INEC y conviene que otra persona las contraste. El INEC cuenta por domicilio fiscal, así que <strong>sobrerrepresenta a Pichincha y Guayas</strong>. Fuera de esas dos provincias hay 632.779 empresas y 1,12 millones de plazas de empleo registrado <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span>.</p>
+<h3 id="6-4-segmentos-nacionales-fuera-del-corporativo-de-quito">6.4 Segmentos nacionales fuera del corporativo de Quito</h3>
+<div class="tabla"><table><thead><tr>
+<th>Segmento</th>
+<th>Qué se encontró</th>
+<th>Etiqueta</th>
+</tr>
+</thead><tbody><tr>
+<td><strong>Universidades públicas</strong> (32 o 33)</td>
+<td>Deben actualizar cada año el estudio de pasivos laborales por jubilación; lo leí en una resolución de la UTMACH del 15-jul-2026</td>
+<td><span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></td>
+</tr>
+<tr>
+<td><strong>Fondos previsionales y de cesantía</strong></td>
+<td>Norma de la Superintendencia de Bancos: estudio actuarial al menos cada 2 años, entrega hasta el 31 de mayo</td>
+<td><span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></td>
+</tr>
+<tr>
+<td><strong>Municipios</strong> (221)</td>
+<td>Jubilación patronal por ordenanza; no encontré una norma general que exija estudio actuarial</td>
+<td><span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">la ordenanza; no encontrado la exigencia</small></td>
+</tr>
+<tr>
+<td><strong>Cooperativas</strong> (395 entidades según la SEPS, sept-2025)</td>
+<td>No encontré una norma de estudio para su personal</td>
+<td><span class="tag tag-info"><i class="fa-solid fa-circle-question"></i>no encontrado</span></td>
+</tr>
+<tr>
+<td><strong>Empresas públicas</strong></td>
+<td>Compras visibles (Eléctrica Riobamba, Universidad de Cuenca)</td>
+<td><span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></td>
+</tr>
+</tbody></table></div>
+<h3 id="6-5-cuantas-firmas-y-cuantos-actuarios">6.5 Cuántas firmas y cuántos actuarios</h3>
+<ul>
+<li><strong>Firmas visibles:</strong> 9 a 10 con oferta explícita (Actuaria, Volrisk, Iceberg, Logaritmo, Risko, HR&amp;SS, Patco, ABALT, ENIIF y Serviactuarial), más 4 a 5 con contenido pero sin servicio visible (Tagline, Deltech/SMS, Jauditag y las auditoras de red). Un directorio comercial cuenta 43 «empresas de perfil actuarial», pero mezcla corredores y tasadores: no sirve para dimensionar. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">inferido</small></li>
+<li><strong>Carga por firma</strong> <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span>: con unas 10 firmas, 2.384 empresas del núcleo por firma, y 8.935 si se cuentan las pequeñas.</li>
+<li><strong>Actuarios:</strong> la IAA reporta <strong>7</strong> miembros de la AEACT (2024, 2025 y 2026); la AEACT no publica padrón y no hay listado público de actuarios calificados por la SB ni por la SCVS. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">el dato de la IAA</small></li>
+<li><strong>Maestría en Ciencias Actuariales (PUCE–EPN):</strong> hay una primera cohorte con 14 graduados según el resumen de una publicación de LinkedIn. La cifra de 18 en la segunda cohorte no la pude confirmar. <strong>Corrijo el informe anterior</strong>: esas dos cifras no constan en la ficha de Milliman/UNDP que cité. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">la existencia del programa; cifras sin confirmar</small></li>
+<li><strong>Lectura</strong> <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span>: hay muy pocos actuarios con credencial plena; quien tenga actuarios senior retenidos tiene una ventaja de capacidad difícil de copiar, y diciembre y enero son el cuello de botella.</li>
+</ul>
+
+</section>
+<section class="sec" id="sustitutos-y-presion-desde-abajo">
+  <div class="sheet_head"><img src="https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a70bbec17f7fc765c2ea5d9_logo-actuaria.svg" alt="Actuaria"><span>Benchmark nacional · 23-dic-2026</span></div>
+  <p class="eyebrow">Sección 07</p>
+  <h2><span class="h2_ico"><i class="fa-solid fa-shuffle"></i></span>Sustitutos y presión desde abajo</h2>
+  
 <div class="tabla"><table><thead><tr>
 <th>Sustituto</th>
 <th>Qué hace</th>
@@ -300,144 +683,172 @@ li{margin:.25em 0}
 <td><strong>El más peligroso</strong>: ataca el mismo embudo que las calculadoras de Actuaria, con captura de leads</td>
 </tr>
 <tr>
+<td><strong>Guías y «motor actuarial» de Tagline</strong></td>
+<td>Calculan «cuánto me toca» y llevan a RR. HH.</td>
+<td><span class="tag tag-warn"><i class="fa-solid fa-gauge-high"></i>Media</span>: capta el tráfico de la búsqueda genérica en todo el país</td>
+</tr>
+<tr>
 <td><strong><a href="https://www.elcomercio.com/datos/calculadora-jubilacionpatronal-iess-trabajadores-remuneracion/" target="_blank" rel="noopener">Calculadora de El Comercio Data</a></strong></td>
 <td>Calculadora para personas naturales</td>
-<td>Media (otro público; atrae tráfico de la misma búsqueda)</td>
+<td><span class="tag tag-warn"><i class="fa-solid fa-gauge-high"></i>Media</span> (otro público; mismo tráfico)</td>
 </tr>
 <tr>
 <td><strong><a href="https://hacecuentas.com/ec/calculadora-jubilacion-patronal-ecuador" target="_blank" rel="noopener">Hacecuentas</a></strong> y otras (CalculaEcuador, advise.ec)</td>
 <td>Calculadoras gratuitas para trabajadores</td>
-<td>Baja en empresas, alta en el tráfico genérico</td>
+<td><span class="tag tag-ok"><i class="fa-solid fa-shield-halved"></i>Baja</span> en empresas, alta en el tráfico genérico</td>
 </tr>
 <tr>
 <td><strong>Trámite gratuito del Ministerio de Trabajo</strong></td>
-<td>Cálculo oficial de jubilación patronal</td>
-<td>Baja</td>
+<td>Cálculo oficial, presencial en cada capital provincial</td>
+<td><span class="tag tag-ok"><i class="fa-solid fa-shield-halved"></i>Baja</span></td>
 </tr>
 <tr>
-<td><strong>Código abierto en GitHub</strong> («Sistema-Valuador-Actuarial»)</td>
+<td><strong>Software de nómina y contabilidad</strong> (Runa HR, Siigo Contífico, NóminaEC)</td>
+<td>Publican guías; sin módulo de provisión visible</td>
+<td><span class="tag tag-ok"><i class="fa-solid fa-shield-halved"></i>Baja</span> hoy; media si agregan un módulo</td>
+</tr>
+<tr>
+<td><strong>Código abierto</strong> (Sistema-Valuador-Actuarial en GitHub)</td>
 <td>Motor NIC 19 gratuito</td>
-<td>Riesgo de que el cálculo base se vuelva commodity [inferido]</td>
-</tr>
-<tr>
-<td>Plantillas Excel</td>
-<td>No encontré ninguna</td>
-<td>—</td>
+<td>Riesgo de que el cálculo base se vuelva commodity <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span></td>
 </tr>
 </tbody></table></div>
-<hr>
-<h2 id="6-busqueda-y-contexto-de-mercado">6. Búsqueda y contexto de mercado</h2>
-<p><strong>Búsqueda.</strong> Las consultas genéricas («estudio actuarial jubilación patronal Ecuador», «estudio actuarial Quito», «actuarios Ecuador») las ocupan el IESS, la prensa y los repositorios universitarios; las firmas privadas casi no aparecen. Las firmas compiten en consultas transaccionales («calculadora jubilación patronal», «consultora actuarial», «cotización»). En ellas aparecen Actuaria (primera en la consulta de calculadoras de la API de búsqueda), Iceberg (mejor en «cotización Quito»), Volrisk (en «consultora actuarial») y Logaritmo (desahucio). <strong>Nadie publica precios.</strong> [verificado con la API de búsqueda; <strong>no</strong> es el ranking real de Google]</p>
-<p><strong>Demanda y regulación.</strong></p>
+<p>Lo que sigue sin sustituto visible es el <strong>informe firmado por un actuario, con hipótesis y respaldo ante el SRI</strong>. <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span></p>
+
+</section>
+<section class="sec" id="busqueda-y-contexto-regulatorio">
+  <div class="sheet_head"><img src="https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a70bbec17f7fc765c2ea5d9_logo-actuaria.svg" alt="Actuaria"><span>Benchmark nacional · 23-dic-2026</span></div>
+  <p class="eyebrow">Sección 08</p>
+  <h2><span class="h2_ico"><i class="fa-solid fa-magnifying-glass-chart"></i></span>Búsqueda y contexto regulatorio</h2>
+  
+<p><strong>Búsqueda.</strong> Las consultas genéricas («estudio actuarial jubilación patronal Ecuador», «estudio actuarial Quito», «actuarios Ecuador») las ocupan el IESS, la prensa y los repositorios universitarios. Las consultas con nombre de ciudad <strong>no discriminan</strong>: para Cuenca, Ambato, Manta, Machala y Loja devuelven lo mismo que para el país, y cuando salen firmas son siempre las mismas, sin nada que las vincule con la ciudad. Las firmas compiten en consultas transaccionales («calculadora jubilación patronal», «consultora actuarial», «cuánto cuesta»): ahí <strong>Logaritmo es primera en precio</strong>, Actuaria primera en calculadoras con exclusión de dominios académicos, Volrisk domina «consultora actuarial» y Iceberg «cotización Quito». El dominio antiguo <code>actuaria.com.ec</code> sigue indexado en «mejor empresa» y su ruta <code>/es/conocenos/</code> responde 404: conviene confirmar que redirija con 301. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">con la API de búsqueda; <strong>no</strong> es el ranking real de Google</small></p>
+<p><strong>Regulación y demanda.</strong></p>
 <ul>
-<li>El SRI, desde 2022, trata las provisiones de desahucio y jubilación patronal como <strong>gasto no deducible</strong> que genera impuesto diferido (circular citada por <a href="https://nmslaw.com.ec/blog/2023/07/30/sri-dudas-deducibilidad-provisiones/" target="_blank" rel="noopener">NMS Law</a>). El estudio sigue siendo necesario para sostener el diferido; por eso la competencia se mueve hacia la <strong>conciliación tributaria y el acompañamiento ante el SRI</strong>. [verificado en fuente secundaria; la circular primaria no se abrió]</li>
-<li>Ninguna fuente que encontré exige que un estudio ordinario de jubilación patronal lo firme un actuario calificado por la SCVS o la SB. Esa calificación aplica a aseguradoras, prepagadas y seguridad social. La exigencia para empresas comunes es de hecho (SRI, auditoría). Conviene confirmarlo con la norma primaria antes de usarlo en un mensaje comercial. [verificado parcialmente]</li>
-<li>La reforma de la jubilación patronal (fideicomiso con el Biess) se propuso el 29-abr-2025 y sigue sin confirmarse. La reforma laboral 2026 cambia los supuestos de rotación y desahucio. [verificado como propuesta; estado final no encontrado]</li>
-<li>Oferta de profesionales muy pequeña: 14 graduados en la primera maestría de ciencias actuariales y una segunda promoción de 18 desde octubre de 2026. [verificado en la ficha de Milliman/UNDP]</li>
-<li>Actuaria elaboró el estudio actuarial del proyecto de ley del ISSPOL (jul-2025) y es proveedor recurrente de la PUCE. Ese es un canal institucional que los demás casi no muestran. [verificado]</li>
+<li>Desde 2022 el SRI trata las provisiones de desahucio y jubilación patronal como <strong>gasto no deducible</strong> que genera impuesto diferido (circular citada por <a href="https://nmslaw.com.ec/blog/2023/07/30/sri-dudas-deducibilidad-provisiones/" target="_blank" rel="noopener">NMS Law</a>). El estudio sigue siendo necesario para sostener el diferido: por eso la competencia se mueve hacia la <strong>conciliación tributaria y el acompañamiento ante el SRI</strong>. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en fuente secundaria</small></li>
+<li>Ninguna fuente que encontré exige que un estudio ordinario de jubilación patronal lo firme un actuario calificado por la SCVS o la SB; esa calificación aplica a aseguradoras, prepagadas y seguridad social. <strong>UR Global afirma que el estudio es obligatorio «con más de 20 empleados»; no hallé una norma que lo respalde y no debe usarse en mensajes comerciales.</strong> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">como afirmación comercial</small></li>
+<li>La reforma de la jubilación patronal (fideicomiso con el Biess) se propuso el 29-abr-2025 y sigue sin confirmarse; la reforma laboral 2026 cambia los supuestos de rotación y desahucio. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">como propuesta</small></li>
+<li>Actuaria elaboró el estudio actuarial del proyecto de ley del ISSPOL (jul-2025) y es proveedor recurrente de la PUCE: un canal institucional que los demás casi no muestran. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></li>
+<li>Ninguna consultora internacional de beneficios muestra práctica de jubilación patronal en Ecuador: <code>mercer.com/es-ec</code> da 404 («Mercer is now Marsh»); Aon, Gallagher y Korn Ferry tienen oficina pero venden seguros y compensación; Deloitte tiene práctica actuarial en Colombia, Chile y Panamá, no en Ecuador. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en portadas; ausencia no prueba</small></li>
+<li>Kcer Seguros es una agencia asesora productora con matriz en Riobamba; <strong>no hay rastro público de servicio actuarial ni de alianza con una firma actuarial</strong>. <span class="tag tag-info"><i class="fa-solid fa-circle-question"></i>no encontrado</span></li>
 </ul>
-<p><strong>Corrección a un dato del subagente de mercado.</strong> Dijo que «no existe una página que responda cuánto cuesta». Sí existe: la de Logaritmo (arriba). Lo correcto es que ninguna da cifras.</p>
-<hr>
-<h2 id="7-foda-de-actuaria-frente-a-este-mercado">7. FODA de Actuaria frente a este mercado</h2>
-<h3 id="fortalezas">Fortalezas</h3>
+
+</section>
+<section class="sec" id="foda-de-actuaria-frente-a-este-mercado">
+  <div class="sheet_head"><img src="https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a70bbec17f7fc765c2ea5d9_logo-actuaria.svg" alt="Actuaria"><span>Benchmark nacional · 23-dic-2026</span></div>
+  <p class="eyebrow">Sección 09</p>
+  <h2><span class="h2_ico"><i class="fa-solid fa-bullseye"></i></span>FODA de Actuaria frente a este mercado</h2>
+  
+<div class="foda"><section class="foda_card foda_f"><span class="foda_ico"><i class="fa-solid fa-dumbbell"></i></span><h3 id="fortalezas">Fortalezas</h3>
 <ul>
-<li><strong>Mayor huella de contenido:</strong> 634 URL, 281 artículos en español e inglés, y los artículos técnicos recientes (conciliación tributaria con el SRI, 27-ago-2026; tasa pasiva referencial) que ninguna otra firma iguala. [verificado]</li>
-<li><strong>12 calculadoras</strong> con protección anti-reventa y aviso legal; es el activo que mejor posiciona en búsquedas transaccionales. [verificado]</li>
+<li><strong>Mayor huella de contenido:</strong> 634 URL, 281 artículos en español e inglés, y artículos técnicos recientes sobre el SRI que ninguna otra firma iguala. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></li>
+<li><strong>12 calculadoras</strong> con protección anti-reventa y aviso legal: el activo que mejor posiciona en búsquedas transaccionales.</li>
 <li><strong>Cuatro líneas de servicio</strong> y <strong>plataformas propias</strong> (actuaria+, ActuaFast, Data Wave, Data Analytics, Cliente 360) que los demás no tienen o no mantienen.</li>
-<li><strong>Sitio bilingüe</strong> completo (de las otras firmas, solo verifiqué inglés en Volrisk, y con fallas).</li>
-<li><strong>ISO 27001 e ISO 9001</strong> publicadas en su propia página.</li>
-<li><strong>Medición propia</strong> (GTM, GA4, Clarity, Search Console) y rutina semanal de estado del sitio.</li>
-<li><strong>Clientes institucionales</strong> (ISSPOL, PUCE) y trayectoria («más de 40 años», «+6.500 clientes»).</li>
-<li><strong><code>llms.txt</code> publicado</strong> (como Logaritmo; Iceberg y Volrisk no).</li>
+<li><strong>Presencia física y de eventos en provincia:</strong> oficina en Guayaquil y Actuaria Academy en Cuenca, Manta y Ambato; nadie más muestra algo parecido. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></li>
+<li><strong>Sitio bilingüe</strong> completo y <code>llms.txt</code> publicado (como Logaritmo; Iceberg y Volrisk no).</li>
+<li><strong>ISO 27001 e ISO 9001</strong>, medición propia (GTM, GA4, Clarity, Search Console) y clientes institucionales (ISSPOL, PUCE).</li>
 </ul>
-<h3 id="oportunidades">Oportunidades</h3>
+</section><section class="foda_card foda_o"><span class="foda_ico"><i class="fa-solid fa-rocket"></i></span><h3 id="oportunidades">Oportunidades</h3>
 <ul>
-<li><strong>Empaquetar el respaldo tributario</strong> (impuesto diferido, conciliación con el SRI, defensa de glosas) como oferta con nombre. Hoy Actuaria lo publica como artículos; Iceberg (RHST) y Logaritmo lo venden como servicio.</li>
-<li><strong>Paquetes con alcance definido y precio «desde»</strong>: ninguna firma publica tarifas. Quien lo haga primero captura la intención «cuánto cuesta».</li>
-<li><strong>Landing con fecha de entrega y proceso en 5 pasos</strong> en plena temporada de cierre, más la oferta de <strong>regularizar estudios de años anteriores</strong>.</li>
-<li><strong>Casos con cifras y empresa nombrada</strong> (con permiso del cliente).</li>
-<li><strong>Captura de leads al final de cada calculadora</strong> (hoy, según lo medido, el valor está en el tráfico; no verifiqué cuántas calculadoras piden contacto).</li>
-<li><strong>Aprovechar las fallas de Volrisk</strong> (portal caído, calculadora desactualizada) en su base de clientes grandes.</li>
-<li><strong>Canal de auditoras y contadores</strong> como prescriptores de estudios.</li>
-<li><strong>Escenarios sobre la reforma de jubilación patronal</strong> como contenido y servicio, mientras siga sin resolverse.</li>
+<li><strong>Empaquetar el respaldo tributario</strong> (impuesto diferido, conciliación, defensa de glosas) como oferta con nombre: Iceberg (RHST) y Logaritmo ya lo venden.</li>
+<li><strong>Paquetes con alcance definido y precio «desde»:</strong> nadie publica tarifas y la búsqueda de precio nacional la gana una página sin cifras.</li>
+<li><strong>Landing con fecha de entrega y proceso en 5 pasos</strong>, más la oferta de <strong>regularizar estudios de años anteriores</strong>.</li>
+<li><strong>Convertir las giras en contenido local:</strong> páginas por ciudad (Cuenca, Guayaquil, Ambato, Manta) que hoy no existen en ninguna firma.</li>
+<li><strong>Segmentos con obligación anual:</strong> universidades públicas, fondos previsionales y de cesantía, empresas públicas y municipios.</li>
+<li><strong>Casos con cifras y cliente nombrado</strong>, y captura de leads al final de cada calculadora.</li>
+<li><strong>Canal de contadores y auditoras</strong> (en Cuenca, Guayaquil y Quito) como prescriptores.</li>
+<li><strong>Aprovechar las fallas de Volrisk</strong> y de ABALT (sin actuario nombrado ni calificación pública) con evidencia de credenciales propias.</li>
 </ul>
-<h3 id="debilidades">Debilidades</h3>
+</section><section class="foda_card foda_d"><span class="foda_ico"><i class="fa-solid fa-triangle-exclamation"></i></span><h3 id="debilidades">Debilidades</h3>
 <ul>
-<li><strong>Calculadoras con carga en frío de 6 a 39 s</strong> (apps R Shiny en iframe). Es lo primero que ve quien llega por búsqueda. [verificado en mediciones propias]</li>
+<li><strong>Calculadoras con carga en frío de 6 a 39 s</strong> (R Shiny en iframe). <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en mediciones propias</small></li>
 <li><strong>Sin precios ni paquetes</strong> y sin caso con cifra en dólares.</li>
-<li><strong>Resultados que dependen de la marca</strong>: sin restringir a dominios, la API de búsqueda no recupera actuaria.com en consultas genéricas. [verificado en la API; falta confirmar en Google]</li>
-<li><strong>Caída en las páginas relacionadas con IESS</strong> en Search Console, mientras las calculadoras suben. [verificado en GSC, según el estado del sitio]</li>
-<li><strong>Prueba social visible</strong>: en la landing de jubilación patronal los testimonios siguen ocultos; no hay casos con cifra ni testimonios por vertical.</li>
-<li><strong>Mensajes con datos distintos entre canales</strong> (la web dice «más de 40 años»; materiales internos usan 35+): conviene fijar una sola cifra. [inferido de documentos propios]</li>
+<li><strong>Sin páginas ni señales locales en búsqueda:</strong> en las consultas por ciudad actuaria.com no aparece (solo en la ampliada); sin restringir dominios la API no recupera el sitio en consultas genéricas. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en la API; falta confirmar en Google</small></li>
+<li><strong>Caída en páginas relacionadas con IESS</strong> en Search Console mientras las calculadoras suben. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en GSC</small></li>
+<li><strong>Prueba social poco visible:</strong> en la landing de jubilación patronal los testimonios siguen ocultos; no hay casos con cifra ni testimonios por vertical.</li>
+<li><strong>Capacidad en temporada alta</strong>, con muy pocos actuarios en el país. <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span></li>
 </ul>
-<h3 id="amenazas">Amenazas</h3>
+</section><section class="foda_card foda_a"><span class="foda_ico"><i class="fa-solid fa-cloud-bolt"></i></span><h3 id="amenazas">Amenazas</h3>
 <ul>
-<li><strong>Iceberg</strong>: ataque directo («cambiarse de actuario es fácil»), calculadora con captación de leads y rapidez de respuesta.</li>
-<li><strong>Commoditización del cálculo base</strong> (código abierto, calculadoras de prensa y de terceros).</li>
-<li><strong>Cambio normativo</strong> (reforma de jubilación patronal, criterio del SRI): obliga a reescribir mensajes y estudios.</li>
-<li><strong>Escasez de actuarios</strong> (oferta pequeña): encarece el equipo y limita el crecimiento en temporada alta.</li>
-<li><strong>Auditoras que hacen el estudio ellas mismas</strong> y se quedan con el cliente.</li>
-<li><strong>Respuestas de asistentes de IA</strong>: Logaritmo ya se preparó (<code>llms.txt</code>); la reputación en esas respuestas puede mover decisiones sin que se vea en Google.</li>
+<li><strong>Iceberg:</strong> ataque directo, calculadora con captación de leads, rapidez de respuesta y prensa de provincia.</li>
+<li><strong>Commoditización del cálculo base</strong> (código abierto, calculadoras de prensa y de terceros, guías con «motor actuarial» como las de Tagline).</li>
+<li><strong>Cambio normativo</strong> (reforma de jubilación patronal, criterio del SRI).</li>
+<li><strong>Escasez de actuarios</strong> (7 miembros de la AEACT en la IAA): encarece el equipo y limita el crecimiento.</li>
+<li><strong>Auditoras que venden el estudio dentro del contrato de auditoría</strong> (ABALT) y se quedan con el cliente.</li>
+<li><strong>Una firma nacional que copie el modelo presencial</strong> de Actuaria Academy.</li>
+<li><strong>Respuestas de asistentes de IA:</strong> Logaritmo ya se preparó y salió primera en «mejor empresa» en la API de búsqueda; Actuaria aparece más abajo, y con su dominio antiguo. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en la API</small></li>
 </ul>
-<hr>
-<h2 id="8-que-copiar-que-vigilar-que-evitar">8. Qué copiar, qué vigilar, qué evitar</h2>
+</section></div>
+</section>
+<section class="sec" id="que-copiar-que-vigilar-que-evitar">
+  <div class="sheet_head"><img src="https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a70bbec17f7fc765c2ea5d9_logo-actuaria.svg" alt="Actuaria"><span>Benchmark nacional · 23-dic-2026</span></div>
+  <p class="eyebrow">Sección 10</p>
+  <h2><span class="h2_ico"><i class="fa-solid fa-lightbulb"></i></span>Qué copiar, qué vigilar, qué evitar</h2>
+  
 <h3 id="copiar-con-mejora">Copiar (con mejora)</h3>
 <ol>
-<li><strong>Landing de jubilación patronal con proceso en 5 pasos y fecha de entrega garantizada</strong> (Logaritmo, Iceberg). Actuaria ya tiene la landing; falta el compromiso de fecha y la oferta de regularizar años anteriores.</li>
-<li><strong>Un artículo por intención de compra</strong> («cuánto cuesta un estudio actuarial», «qué hacer ante una glosa del SRI», «qué exige NIC 19»), cada uno con una calculadora al final. Esto último Logaritmo no lo puede hacer.</li>
+<li><strong>Landing de jubilación patronal con proceso en 5 pasos y fecha de entrega garantizada</strong> (Logaritmo, Iceberg, ABALT). Actuaria ya tiene la landing; falta el compromiso de fecha y la oferta de regularizar años anteriores.</li>
+<li><strong>Un artículo por intención de compra</strong> («cuánto cuesta un estudio actuarial», «qué hacer ante una glosa del SRI», «qué exige NIC 19»), cada uno con una calculadora al final, que Logaritmo y ABALT no pueden ofrecer.</li>
 <li><strong>Caso con cifra y nombre</strong> (Iceberg: $31.809). Pedir permiso a un cliente y publicarlo.</li>
 <li><strong>Testimonios con nombre de empresa y año</strong> (Logaritmo).</li>
-<li><strong>Tres paquetes con alcance claro</strong>, con el del medio como «más elegido» (Iceberg), pero con precio «desde» o rango.</li>
+<li><strong>Tres paquetes con alcance claro</strong>, con el del medio como «más elegido» (Iceberg), con precio «desde» o rango.</li>
+<li><strong>Prensa en ciudades de provincia</strong> (Iceberg en El Mercurio de Cuenca): cada gira de Actuaria Academy puede salir con una nota local.</li>
 </ol>
 <h3 id="vigilar-cada-mes">Vigilar (cada mes)</h3>
 <ul>
-<li>Si Iceberg publica precios o amplía más allá de NIC 19.</li>
+<li>Si Iceberg publica precios, abre ciudades o amplía más allá de NIC 19.</li>
 <li>Si Volrisk arregla su portal y su calculadora, o publica contenido.</li>
 <li>Si Logaritmo publica calculadora o las guías (hoy con relleno).</li>
-<li>Si alguien declara calificación SB/SCVS con número de registro.</li>
-<li>Posición en Google para «estudio actuarial Quito», «calculadora jubilación patronal», «cuánto cuesta estudio actuarial» y la respuesta de los asistentes de IA a «mejor empresa de estudios actuariales en Ecuador».</li>
-<li>Cualquier avance de la reforma de la jubilación patronal.</li>
+<li>Si ABALT muestra calificación actuarial o nombra a su actuario.</li>
+<li>Si Tagline, Runa o Siigo agregan un módulo de provisión.</li>
+<li>Posición en Google para «estudio actuarial Quito», «estudio actuarial Guayaquil», «estudio actuarial Cuenca», «calculadora jubilación patronal» y «cuánto cuesta estudio actuarial», y la respuesta de los asistentes de IA a «mejor empresa de estudios actuariales en Ecuador».</li>
+<li>El avance de la reforma de la jubilación patronal.</li>
 </ul>
 <h3 id="evitar">Evitar</h3>
 <ul>
-<li>Copiar los <strong>claims sin respaldo</strong> de otros («200 % empresas», «Most Loved» como ranking, «+5.000 empresas»).</li>
+<li>Copiar los <strong>claims sin respaldo</strong> de otros («200 % empresas», «Most Loved» como ranking, «+5.000 empresas», «obligatorio con más de 20 empleados»).</li>
 <li>Responder con ataques directos: la ventaja de Actuaria es la evidencia pública, no la comparación.</li>
 <li>Nombrar a competidores en contenido público (tampoco en los prompts de los videos: solo se usaron colores).</li>
 </ul>
 <h3 id="acciones-rapidas-1-2-semanas-sin-desarrollo-grande">Acciones rápidas (1–2 semanas, sin desarrollo grande)</h3>
 <ol>
-<li>Landing de «Entrega garantizada del cierre 2026» en la landing actual.</li>
-<li>Artículo «¿Cuánto cuesta un estudio actuarial en Ecuador?» con rango y factores, más enlace a la calculadora.</li>
-<li>Medir y mostrar un estado de carga (esqueleto) más honesto en las calculadoras, y revisar si se pueden precalentar (el esqueleto ya existe; falta el tiempo de arranque).</li>
-<li>Revisar que cada calculadora termine con un llamado a cotizar.</li>
+<li>Landing de «Entrega garantizada del cierre 2026» sobre la landing actual.</li>
+<li>Artículo «¿Cuánto cuesta un estudio actuarial en Ecuador?» con rango y factores, y enlace a la calculadora.</li>
+<li>Confirmar que <code>actuaria.com.ec</code> redirija con 301 al sitio nuevo.</li>
+<li>Revisar que cada calculadora termine con un llamado a cotizar y atacar el arranque en frío.</li>
 <li>Pedir un caso con cifra a un cliente.</li>
+<li>Preparar tres páginas de ciudad (Guayaquil, Cuenca, Ambato) con lo ya hecho en las giras.</li>
 </ol>
-<hr>
-<h2 id="9-lo-que-no-pude-obtener-y-como-cerrarlo">9. Lo que no pude obtener (y cómo cerrarlo)</h2>
+
+</section>
+<section class="sec" id="lo-que-no-pude-obtener-y-como-cerrarlo">
+  <div class="sheet_head"><img src="https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a70bbec17f7fc765c2ea5d9_logo-actuaria.svg" alt="Actuaria"><span>Benchmark nacional · 23-dic-2026</span></div>
+  <p class="eyebrow">Sección 11</p>
+  <h2><span class="h2_ico"><i class="fa-solid fa-circle-question"></i></span>Lo que no pude obtener (y cómo cerrarlo)</h2>
+  
 <div class="tabla"><table><thead><tr>
 <th>Pendiente</th>
 <th>Por qué quedó abierto</th>
 <th>Cómo cerrarlo</th>
 </tr>
 </thead><tbody><tr>
-<td><strong>Posiciones reales en Google desde Quito y anuncios pagados</strong></td>
-<td>La herramienta usa una API de búsqueda, no la página de resultados de Google</td>
-<td>Correr las mismas consultas con el navegador de GStack, con ubicación Quito (avisándote antes de usarlo)</td>
+<td><strong>Posiciones reales en Google por ciudad y anuncios pagados</strong></td>
+<td>La herramienta usa una API de búsqueda de EE. UU., no la página de resultados de Google</td>
+<td>Correr las mismas consultas con el navegador de GStack, con ubicación (avisándote antes de usarlo)</td>
 </tr>
 <tr>
-<td><strong>Estacionalidad medida</strong></td>
-<td>No consulté Google Trends</td>
-<td>Consultarlo en el navegador</td>
+<td><strong>Listas oficiales de actuarios y firmas calificadas (SCVS y SB)</strong></td>
+<td>El consultor de la SCVS exige JavaScript y <code>gob.ec</code> rechazó mi descarga</td>
+<td>Abrir el consultor en el navegador compartido, o solicitud de información pública</td>
 </tr>
 <tr>
-<td><strong>Listas oficiales de actuarios o firmas calificadas (SCVS y SB)</strong></td>
-<td>No hay registro público consultable que yo haya hallado; <code>gob.ec</code> rechazó mi descarga</td>
-<td>Solicitud de información pública a ambas superintendencias</td>
+<td><strong>Padrón de la AEACT</strong></td>
+<td>Su sitio no cargó</td>
+<td>Preguntar a la AEACT; está en el mismo edificio que Actuaria</td>
 </tr>
 <tr>
 <td><strong>Precios</strong></td>
 <td>Nadie los publica</td>
-<td>Solo con una cotización encubierta, que no hice (fuera del alcance)</td>
+<td>Solo con una cotización encubierta, que no hice</td>
 </tr>
 <tr>
 <td><strong>Alianza con Kcer Seguros</strong></td>
@@ -446,34 +857,51 @@ li{margin:.25em 0}
 </tr>
 <tr>
 <td><strong>«Tercer lugar» de un ranking</strong></td>
-<td>No identifiqué de qué ranking hablan: puede ser posición en Google, Google Maps o respuesta de un asistente de IA</td>
+<td>No identifiqué de qué ranking hablan: posición en Google, Maps o asistente de IA</td>
 <td>Preguntar quién lo dijo y con qué herramienta</td>
 </tr>
 <tr>
-<td><strong>Reseñas de Google de cada firma</strong></td>
-<td>Las de Iceberg (4,9) son autodeclaradas</td>
-<td>Revisar el perfil de cada una en Maps</td>
+<td><strong>Antigüedad de los trabajadores por provincia (el filtro de más de 10 y 25 años)</strong></td>
+<td>No es público</td>
+<td>No cerrable con fuentes abiertas</td>
 </tr>
 <tr>
-<td><strong>Estado final de la reforma de jubilación patronal</strong></td>
+<td><strong>Cuántas compañías usan NIIF completas y cuántas NIIF pymes</strong></td>
+<td>No lo encontré</td>
+<td>Pedir los datos a la SCVS</td>
+</tr>
+<tr>
+<td><strong>Estacionalidad medida</strong></td>
+<td>No consulté Google Trends</td>
+<td>Consultarlo en el navegador</td>
+</tr>
+<tr>
+<td><strong>Estado final de la reforma de la jubilación patronal</strong></td>
 <td>No hallé aprobación</td>
 <td>Seguimiento mensual</td>
 </tr>
-<tr>
-<td><strong>Micrositio de Volrisk (jubilacion-patronal.volrisk.com)</strong></td>
-<td>No respondió a mi descarga (certificado)</td>
-<td>Abrirlo en un navegador</td>
-</tr>
 </tbody></table></div>
-<hr>
-<h2 id="10-metodo-y-limites">10. Método y límites</h2>
+
+</section>
+<section class="sec" id="metodo-y-limites">
+  <div class="sheet_head"><img src="https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a70bbec17f7fc765c2ea5d9_logo-actuaria.svg" alt="Actuaria"><span>Benchmark nacional · 23-dic-2026</span></div>
+  <p class="eyebrow">Sección 12</p>
+  <h2><span class="h2_ico"><i class="fa-solid fa-flask"></i></span>Método y límites</h2>
+  
 <ul>
-<li><strong>Fuentes:</strong> sitios públicos de cada firma (HTML, sitemaps, robots, metadatos), directorios corporativos (EMIS, ConnectAmericas), páginas de normativa y prensa, y una API de búsqueda web. Cuatro agentes de investigación trabajaron en paralelo y yo leí sus resultados, contrasté los puntos que contradecían a otros y verifiqué en vivo las líneas base de Actuaria y los enlaces citados.</li>
-<li><strong>Verificación de enlaces del 23-dic-2026:</strong> responden 200 los sitios principales de cada firma y las páginas de Actuaria. No respondieron a mi descarga <code>jubilacion-patronal.volrisk.com</code> y la ficha <code>gob.ec</code> de la SB (se cita como fuente de la norma; no la abrí).</li>
-<li><strong>No se hizo:</strong> ningún contacto con las firmas, ningún formulario enviado, ninguna cotización pedida, ninguna sesión iniciada. Solo este informe se publicó en una página de GitHub Pages sin indexar.</li>
-<li><strong>Sesgo:</strong> casi todo lo que se sabe de cada competidor es lo que ellos mismos dicen de sí. Donde una cifra no se pudo contrastar (clientes, calificaciones, años), se marcó como afirmación de la firma.</li>
+<li><strong>Fuentes:</strong> sitios públicos de cada firma (HTML, sitemaps, robots, metadatos), directorios corporativos (EMIS, AiYellow, ConnectAmericas), normas y estadísticas oficiales (INEC, SCVS, Superintendencia de Bancos, SEPS), prensa y una API de búsqueda web. Cuatro agentes de investigación cubrieron Guayaquil y la Costa, la Sierra y el Austro, los jugadores nacionales y regionales, y la búsqueda y la demanda por ciudad, además de los cuatro del informe de Quito. Yo leí sus resultados y verifiqué en vivo la línea base de Actuaria y los enlaces citados.</li>
+<li><strong>Correcciones respecto del informe de Quito:</strong> la afirmación de que no existía una página sobre «cuánto cuesta» era falsa (la tiene Logaritmo, sin cifras); las cifras de 14 y 18 graduados de la maestría no constan en la ficha de Milliman que se citó.</li>
+<li><strong>No se hizo:</strong> ningún contacto con las firmas, ningún formulario enviado, ninguna cotización pedida, ninguna sesión iniciada.</li>
+<li><strong>Sesgo:</strong> casi todo lo que se sabe de cada competidor es lo que ellos mismos dicen de sí. Donde una cifra no se pudo contrastar (clientes, calificaciones, años), se marcó como afirmación de la firma. Las cifras del INEC por provincia se leyeron de gráficos de imagen.</li>
 </ul>
-<p>Los datos de respaldo con enlaces completos están en <a href="datos/iceberg-hrss.html">datos/iceberg-hrss.md</a>, <a href="datos/volrisk-risko.html">datos/volrisk-risko.md</a>, <a href="datos/logaritmo-y-otros.html">datos/logaritmo-y-otros.md</a>, <a href="datos/mercado-y-busqueda.html">datos/mercado-y-busqueda.md</a> y <a href="datos/linea-base-actuaria.json">datos/linea-base-actuaria.json</a>.</p>
+<p>Los datos de respaldo con enlaces completos están en <a href="datos/iceberg-hrss.html">Quito: Iceberg y HR&amp;SS</a>, <a href="datos/volrisk-risko.html">Quito: Volrisk y Risko</a>, <a href="datos/logaritmo-y-otros.html">Quito: Logaritmo y otros</a>, <a href="datos/mercado-y-busqueda.html">mercado y búsqueda en Quito</a>, <a href="datos/guayaquil-costa.html">Guayaquil y la Costa</a>, <a href="datos/cuenca-sierra-amazonia.html">Sierra, Austro y Amazonía</a>, <a href="datos/nacional-y-regional.html">jugadores nacionales y regionales</a>, <a href="datos/busqueda-y-demanda-nacional.html">búsqueda y demanda nacional</a> y <a href="datos/linea-base-actuaria.json">línea base de Actuaria</a>.</p>
+
+</section>
 </main></div>
-</body>
-</html>
+<footer class="foot"><span><b>Actuaria Consultores</b> · Área de Diseño de Producto UX UI</span><span>23-dic-2026 · Solo información pública · Sin indexar</span></footer>
+<script>
+(function(){var l=[].slice.call(document.querySelectorAll('.toc a')),s=l.map(function(a){return document.getElementById(a.getAttribute('href').slice(1))});
+function f(){var y=window.scrollY+120,c=0;s.forEach(function(e,i){if(e&&e.offsetTop<=y)c=i});l.forEach(function(a,i){a.classList.toggle('on',i===c)})}
+addEventListener('scroll',f,{passive:true});f()})();
+</script>
+</body></html>
