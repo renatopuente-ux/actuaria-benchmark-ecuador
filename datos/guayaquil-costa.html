@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Guayaquil y la Costa</title>
+<link rel="icon" type="image/png" href="https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a9883c0a48926ccd2c2e1f4_Light.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&family=Prompt:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+<style>
+@font-face{font-family:"Lemon Milk Pro";src:url("https://webflow-files-prod.global.ssl.fastly.net/6967c96e0fba2ea4f94d3c69/fonts/6aeba20ae9d18b17fe9e2840-lemon-milk-pro-400.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Lemon Milk Pro";src:url("https://webflow-files-prod.global.ssl.fastly.net/6967c96e0fba2ea4f94d3c69/fonts/6aeba20a563b6dd8d197f85f-lemon-milk-pro-700.woff2") format("woff2");font-weight:700;font-display:swap}
+:root{--f-display:"Lemon Milk Pro",Tahoma,sans-serif;--f-sub:Nunito,system-ui,sans-serif;--f-body:Prompt,system-ui,sans-serif;
+--navy:#151f47;--indigo:#4c64d9;--blue:#3061aa;--orange:#df5e2d;--orange-text:#a8431c;--orange-soft:#ffbba1;--bg:#f3f6fc;--box:#e8ecf4;--page:#e6eaf2;
+--ink-2:rgba(21,31,71,.78);--ink-3:rgba(21,31,71,.58);--line:rgba(21,31,71,.1);
+--ok:#1b5e20;--ok-bg:rgba(76,175,80,.16);--warn:#663c00;--warn-bg:rgba(255,179,0,.2);--bad:#5f2120;--bad-bg:rgba(229,57,53,.13);--info:#2f5fcc;--info-bg:rgba(76,100,217,.13);
+--neu:10px 10px 26px rgba(15,23,42,.08),-10px -10px 24px rgba(255,255,255,.9);--neu-sm:4px 4px 10px rgba(15,23,42,.07),-4px -4px 10px rgba(255,255,255,.9)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--page);color:var(--navy);font:400 15.5px/1.7 var(--f-body);-webkit-font-smoothing:antialiased}
+a{color:var(--blue);text-underline-offset:3px}a:hover{color:var(--indigo)}
+a[target=_blank]::after{content:"\f35d";font-family:"Font Awesome 6 Free";font-weight:900;font-size:.7em;margin-left:.35em;opacity:.7}
+code{font-family:ui-monospace,Consolas,monospace;font-size:.84em;background:rgba(21,31,71,.06);border-radius:6px;padding:.1em .4em;overflow-wrap:anywhere}
+h1,h2,h3,h4{margin:0;color:var(--navy);line-height:1.2;font-family:var(--f-sub)}
+p{margin:0 0 12px}ul,ol{margin:0 0 12px;padding-left:22px}li{margin-bottom:6px}strong{font-weight:600}
+/* cover */
+.cover{position:relative;overflow:hidden;background:var(--bg)}
+.cover_bg{position:absolute;inset:0;background:url("https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a831672361773e17ee3358b_background.png") center/620px;opacity:.5}
+.cover_glow{position:absolute;inset:0;background:radial-gradient(900px 520px at 90% -10%,rgba(76,100,217,.18),transparent 60%),radial-gradient(700px 420px at -5% 105%,rgba(223,94,45,.14),transparent 60%)}
+.cover_in{position:relative;max-width:1240px;margin:0 auto;padding:30px 28px 56px}
+.cover_top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:46px}
+.cover_logo{height:36px;width:auto;display:block}
+.pill{display:inline-flex;align-items:center;gap:9px;padding:10px 18px;border-radius:999px;background:var(--navy);color:#fff;font:800 14px var(--f-sub);text-decoration:none;box-shadow:var(--neu-sm)}
+.pill:hover{background:var(--indigo);color:#fff}.pill.alt{background:var(--bg);color:var(--navy)}.pill.alt:hover{background:var(--box);color:var(--navy)}
+.pill::after{display:none!important}
+.cover_grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center}
+.eyebrow{display:flex;align-items:center;gap:14px;font:900 11px var(--f-sub);letter-spacing:.22em;text-transform:uppercase;color:var(--orange-text);margin:0 0 12px}
+.eyebrow::before{content:"";width:36px;height:2px;background:var(--orange)}
+.cover h1{font:700 clamp(32px,4.6vw,56px)/1.08 var(--f-display);letter-spacing:-.5px;margin:0 0 18px}
+.cover h1 span{color:var(--orange)}
+.cover_lead{font-size:18px;color:var(--ink-2);max-width:620px;margin:0 0 26px}
+.cover_cta{display:flex;flex-wrap:wrap;gap:12px}
+.video{background:var(--box);border-radius:24px;box-shadow:var(--neu);padding:12px}
+.video video{display:block;width:100%;border-radius:16px;background:var(--navy);aspect-ratio:16/9}
+.video figcaption{display:flex;align-items:center;gap:10px;padding:12px 6px 2px;font:700 13.5px var(--f-sub);color:var(--ink-2)}
+.video figcaption i{color:var(--orange)}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:40px}
+.kpi{position:relative;background:var(--box);border-radius:18px;padding:18px 18px 16px;box-shadow:var(--neu-sm)}
+.kpi>i{position:absolute;top:16px;right:16px;color:rgba(223,94,45,.6);font-size:17px}
+.kpi b{display:block;font:700 34px/1.05 var(--f-display);color:var(--navy)}
+.kpi span{display:block;margin-top:6px;font-size:13.5px;color:var(--ink-2);line-height:1.4}
+/* layout */
+.layout{max-width:1320px;margin:0 auto;padding:34px 24px 40px;display:grid;grid-template-columns:240px minmax(0,1fr);gap:34px;align-items:start}
+.layout.solo{grid-template-columns:minmax(0,1fr)}
+main{min-width:0;overflow-wrap:anywhere}
+.toc{position:sticky;top:18px;max-height:calc(100vh - 36px);overflow:auto;padding:18px 12px;background:var(--bg);border-radius:18px;box-shadow:var(--neu-sm)}
+.toc_title{font:900 11px var(--f-sub);letter-spacing:.2em;text-transform:uppercase;color:var(--ink-3);margin:0 8px 10px}
+.toc ol{list-style:none;margin:0;padding:0;counter-reset:toc}.toc li{margin:0;counter-increment:toc}
+.toc a{display:flex;gap:10px;align-items:baseline;padding:6px 8px;border-radius:10px;font:700 13.5px var(--f-sub);color:var(--ink-2);text-decoration:none}
+.toc a::before{content:counter(toc,decimal-leading-zero);font-size:11px;font-weight:900;color:var(--ink-3);min-width:18px}
+.toc a:hover{background:var(--box);color:var(--navy)}.toc a.on{background:var(--navy);color:#fff}.toc a.on::before{color:var(--orange-soft)}
+/* sheets */
+.sec{background:var(--bg);border-radius:22px;box-shadow:var(--neu);padding:24px 44px 30px;margin-bottom:28px}
+.sheet_head{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-bottom:14px;margin-bottom:26px;border-bottom:1px solid var(--line)}
+.sheet_head img{height:22px;width:auto;display:block}
+.sheet_head span{font:900 11px var(--f-sub);letter-spacing:.22em;text-transform:uppercase;color:var(--ink-3)}
+.sec h2{display:flex;align-items:center;gap:16px;font:700 30px/1.15 var(--f-display);letter-spacing:-.5px;margin:0 0 20px}
+.h2_ico,.foda_ico{flex:none;width:48px;height:48px;border-radius:50%;display:inline-grid;place-items:center;background:rgba(223,94,45,.12);color:var(--orange);font-size:20px}
+.sec h3{display:flex;align-items:center;gap:12px;font:800 20px/1.25 var(--f-sub);margin:30px 0 10px}
+.sec h3::before{content:"\f111";font-family:"Font Awesome 6 Free";font-weight:900;font-size:9px;color:var(--orange)}
+#cada-competidor-en-detalle h3::before,#competencia-por-zona h3::before{content:"\f1ad";font-size:15px;width:34px;height:34px;border-radius:50%;display:inline-grid;place-items:center;background:rgba(223,94,45,.12)}
+.sec h4{font:800 16px var(--f-sub);color:var(--blue);margin:20px 0 6px}
+.sec>p,.sec>ul,.sec>ol{color:var(--ink-2)}
+.sec_resumen>ol{counter-reset:r;list-style:none;padding:0;display:grid;gap:12px}
+.sec_resumen>ol>li{counter-increment:r;position:relative;background:var(--box);border-radius:16px;box-shadow:var(--neu-sm);padding:16px 18px 14px 64px;margin:0}
+.sec_resumen>ol>li::before{content:counter(r);position:absolute;left:16px;top:14px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:var(--orange-soft);font:900 15px var(--f-sub)}
+hr{border:0;border-top:1px solid var(--line);margin:26px 0}
+blockquote{margin:14px 0;padding:6px 16px;border-left:4px solid var(--orange);background:rgba(223,94,45,.08);border-radius:0 12px 12px 0}
+.tabla{overflow-x:auto;margin:16px 0;border-radius:16px;background:var(--box);box-shadow:var(--neu-sm)}
+table{border-collapse:collapse;width:100%;font-size:13.8px;min-width:600px}
+th{background:var(--navy);color:#fff;text-align:left;padding:11px 14px;font:800 12.5px var(--f-sub);letter-spacing:.04em}
+td{padding:10px 14px;border-top:1px solid var(--line);vertical-align:top;color:var(--ink-2)}td:first-child{color:var(--navy);font-weight:600}
+tr:nth-child(even) td{background:rgba(255,255,255,.45)}
+.tag{display:inline-flex;align-items:center;gap:6px;font:800 11.5px var(--f-sub);letter-spacing:.03em;padding:2px 10px;border-radius:999px;margin:0 2px;vertical-align:middle;white-space:nowrap}
+.tag i{font-size:11px}.tag_rest{color:var(--ink-3);font-size:.82em;margin-left:2px}
+.tag-ok{background:var(--ok-bg);color:var(--ok)}.tag-warn{background:var(--warn-bg);color:var(--warn)}.tag-bad{background:var(--bad-bg);color:var(--bad)}.tag-info{background:var(--info-bg);color:var(--info)}
+.foda{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:10px 0 6px}
+.foda_card{position:relative;background:var(--box);border-radius:18px;box-shadow:var(--neu-sm);padding:20px 22px 12px;border-top:4px solid var(--orange)}
+.foda_card h3{margin-top:0;font-family:var(--f-display);font-weight:700;font-size:19px}.foda_card h3::before{display:none}
+.foda_card .foda_ico{position:absolute;right:16px;top:14px;width:42px;height:42px;font-size:17px}
+.foda_card ul{padding-left:20px;color:var(--ink-2);font-size:14.5px}
+.foda_f{border-color:#2e7d32}.foda_f .foda_ico{background:var(--ok-bg);color:var(--ok)}
+.foda_o{border-color:var(--indigo)}.foda_o .foda_ico{background:var(--info-bg);color:var(--info)}
+.foda_d{border-color:#ffb300}.foda_d .foda_ico{background:var(--warn-bg);color:var(--warn)}
+.foda_a{border-color:#e53935}.foda_a .foda_ico{background:var(--bad-bg);color:var(--bad)}
+.foot{max-width:1320px;margin:0 auto;padding:0 24px 50px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;color:var(--ink-3);font-size:13px}
+.foot b{font:900 13px var(--f-sub);color:var(--orange-text)}
+.dhead{background:var(--bg);box-shadow:var(--neu-sm)}.dhead .cover_in{padding:22px 28px}.dhead .cover_top{margin:0}
+@media(max-width:980px){.cover_grid{grid-template-columns:minmax(0,1fr)}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.layout{grid-template-columns:minmax(0,1fr);padding:20px 12px}.toc{position:static;max-height:none}.toc ol{display:flex;flex-wrap:wrap;gap:2px 6px}.foda{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.sec{padding:18px 18px 22px}.sec h2{font-size:22px;gap:12px}.h2_ico{width:40px;height:40px;font-size:16px}.cover_in{padding:22px 16px 40px}.cover_top{margin-bottom:30px}.pill{padding:9px 14px;font-size:13px}.sec_resumen>ol>li{padding:14px 14px 12px 56px}.kpi b{font-size:28px}}
+.dato{background:var(--bg);border-radius:22px;box-shadow:var(--neu);padding:14px 40px 34px}.dato h1{font:700 30px/1.15 var(--f-display);margin:20px 0}.dato h2{font:800 22px var(--f-sub);margin:34px 0 10px;padding-top:18px;border-top:1px solid var(--line)}@media(max-width:640px){.dato{padding:8px 16px 24px}}</style>
+</head>
+<body>
+<header class="dhead"><div class="cover_in"><div class="cover_top"><img class="cover_logo" src="https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a70bbec17f7fc765c2ea5d9_logo-actuaria.svg" alt="Actuaria Consultores"><a class="pill" href="../index.html"><i class="fa-solid fa-arrow-left"></i> Volver al informe</a></div></div></header>
+<div class="layout solo"><main><article class="dato"><h1 id="benchmark-nacional-guayaquil-y-la-costa-de-ecuador">Benchmark nacional: Guayaquil y la Costa de Ecuador</h1>
+<p>Fecha de captura: 2026-12-23. Solo información pública, sin sesión, sin formularios, sin mensajes. Etiquetas: <strong><span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></strong> = lo leí en la fuente citada; <strong><span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span></strong> = deducción mía, con la razón; <strong><span class="tag tag-info"><i class="fa-solid fa-circle-question"></i>no encontrado</span></strong> = no apareció en las fuentes accesibles (no equivale a «no existe»).</p>
+<p>Zona: Guayaquil, Samborondón, Durán, Manta, Portoviejo, Machala, Esmeraldas, Santo Domingo y resto de la Costa. No repite el detalle de Actuaria (cliente), Volrisk, Iceberg Actuarial, Logaritmo, Risko, HR&amp;SS, Patco ni ABALT; de estas solo aporta lo que tiene que ver con Guayaquil.</p>
+<hr>
+<h2 id="resumen">Resumen</h2>
+<ul>
+<li><strong>Hallazgo central: en la Costa no encontré ninguna firma actuarial propia con sitio web y oferta visible para jubilación patronal/desahucio.</strong> Esto es un resultado de búsqueda, no una prueba de que no existan: el buscador disponible tiene poco alcance y los registros oficiales (SB, SCVS) no son consultables desde aquí. <span class="tag tag-info"><i class="fa-solid fa-circle-question"></i>no encontrado</span></li>
+<li>La competencia visible en Guayaquil viene de <strong>firmas de Quito con oficina allí</strong> (Actuaria y ABALT) y de firmas de Quito que <strong>dicen atender el país</strong> (Iceberg, Logaritmo, Volrisk con eventos en Guayaquil). <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">ver tabla</small></li>
+<li>ABALT es la que más pesa en Guayaquil: oficina propia en Urdesa, más de 60 profesionales entre Quito y Guayaquil, auditoría + contabilidad + impuestos + estudio actuarial en un solo contrato. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en abaltecuador.com</small></li>
+<li>Aparecieron tres razones sociales de Guayaquil con «actuarial» en el nombre o en el anuncio (ENIIF Consulting, Cálculos Actuariales del Pacífico «Actupacsa», Contadores Auditores Asesores Actuariales «Coofia»). De ninguna encontré sitio web operativo ni oferta verificable. Amenaza baja o indeterminada.</li>
+<li>Las auditoras locales de Guayaquil (Jaramillo Asesores, Forvis Mazars, Moore) no muestran servicio actuarial en lo que pude leer; son <strong>canal de referidos</strong> más que competencia. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">ausencia en portadas; Moore: sitio bloqueado</small></li>
+<li>Mercado: Guayas lideró las ventas de las compañías en 2025 (US$ 73.202 millones de 165.890 millones reportados, cerca del 44 %) y el Gran Guayaquil concentra, según la Cámara de Comercio de Guayaquil, el 32,3 % de las empresas constituidas del país. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en El Comercio y Expreso</small> Es un mercado grande con poca oferta actuarial local visible.</li>
+<li>La reforma de la jubilación patronal se discute con mesas de diálogo también en Guayaquil, Samborondón y Durán (agosto de 2025). <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en El Comercio</small></li>
+</ul>
+<hr>
+<h2 id="tabla-de-firmas-y-pistas-encontradas">Tabla de firmas y pistas encontradas</h2>
+<div class="tabla"><table><thead><tr>
+<th>#</th>
+<th>Firma</th>
+<th>Tipo</th>
+<th>Presencia en la zona</th>
+<th>Servicio actuarial visible</th>
+<th>Amenaza para Actuaria</th>
+<th>Etiqueta</th>
+</tr>
+</thead><tbody><tr>
+<td>1</td>
+<td><strong>Actuaria Consultores</strong> (cliente)</td>
+<td>Firma actuarial</td>
+<td>Oficina en Guayaquil (según su sitio: Av. José Santiago Castillo y Av. Francisco de Orellana, Edif. Millenium, Of. 1107)</td>
+<td>Sí, completo</td>
+<td>n/a</td>
+<td>verificado por extracto del buscador de actuaria.com; no abrí la página</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>ABALT Auditores &amp; Consultores</strong></td>
+<td>Auditora con estudio actuarial (ya conocida)</td>
+<td>Oficina propia en Guayaquil (Lomas de Urdesa, Av. Lomas 1ra, Edificio Terraquil, of. 02)</td>
+<td>Sí: jubilación patronal, desahucio, otros beneficios, NIC 19 y sección 28 NIIF pymes</td>
+<td><strong><span class="tag tag-warn"><i class="fa-solid fa-gauge-high"></i>Media</span></strong> (ver ficha)</td>
+<td>verificado</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>Patco Consultores</strong> (ya conocida)</td>
+<td>Firma actuarial pequeña</td>
+<td>Sin oficina en Guayaquil visible; clientes de Guayaquil (Banco de Guayaquil, Comisión de Tránsito del Guayas), datos de 2012</td>
+<td>Sí, sitio de 2013</td>
+<td><span class="tag tag-ok"><i class="fa-solid fa-shield-halved"></i>Baja</span></td>
+<td>verificado</td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>Volrisk</strong> (ya conocida)</td>
+<td>Firma actuarial</td>
+<td>Sin oficina en Guayaquil; «almuerzos corporativos» en Quito y Guayaquil</td>
+<td>Sí</td>
+<td><span class="tag tag-warn"><i class="fa-solid fa-gauge-high"></i>Media</span> en seguros/salud de Guayaquil</td>
+<td>verificado en el archivo existente <code>volrisk-risko.md</code></td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>ENIIF Consulting</strong> (sitio declarado: grupocampos.org)</td>
+<td>Consultora NIIF/actuarial</td>
+<td>Edificio Induauto, Av. Quito 806 y 9 de Octubre, 4.º piso, of. 402, Guayaquil (según el anuncio)</td>
+<td>Anuncia cálculo de jubilación patronal y desahucio</td>
+<td><span class="tag tag-ok"><i class="fa-solid fa-shield-halved"></i>Baja</span> / indeterminada</td>
+<td>listado verificado; sitio web sin respuesta</td>
+</tr>
+<tr>
+<td>6</td>
+<td><strong>Cálculos Actuariales del Pacífico S.A. (Actupacsa)</strong></td>
+<td>Razón social con «actuariales»</td>
+<td>Calle Miguel H. Alcívar 4, Guayaquil; constituida el 14-abr-2011</td>
+<td>No encontré oferta; EMIS la clasifica en otra actividad</td>
+<td><span class="tag tag-ok"><i class="fa-solid fa-shield-halved"></i>Baja</span> / indeterminada</td>
+<td>verificado en EMIS; actividad real: no encontrado</td>
+</tr>
+<tr>
+<td>7</td>
+<td><strong>Contadores, Auditores, Asesores Actuariales Coofia S.A.</strong></td>
+<td>Contabilidad y auditoría</td>
+<td>Calle Pichincha 333 (edificio Bolsa de Valores), Guayaquil; constituida el 13-jul-1994</td>
+<td>No encontré oferta actuarial</td>
+<td><span class="tag tag-ok"><i class="fa-solid fa-shield-halved"></i>Baja</span></td>
+<td>verificado en EMIS; oferta: no encontrado</td>
+</tr>
+<tr>
+<td>8</td>
+<td><strong>Jaramillo Asesores</strong> (PrimeGlobal)</td>
+<td>Auditoría e impuestos</td>
+<td>Trade Building, piso 4, of. 432, Guayaquil</td>
+<td>No aparece «actuarial» en su portada</td>
+<td><span class="tag tag-ok"><i class="fa-solid fa-shield-halved"></i>Baja</span> (posible referidor)</td>
+<td>verificado</td>
+</tr>
+<tr>
+<td>9</td>
+<td><strong>Forvis Mazars Ecuador</strong></td>
+<td>Red internacional de auditoría</td>
+<td>Oficinas en Quito y Guayaquil</td>
+<td>No aparece «actuarial» en la portada</td>
+<td><span class="tag tag-ok"><i class="fa-solid fa-shield-halved"></i>Baja</span></td>
+<td>verificado (portada)</td>
+</tr>
+<tr>
+<td>10</td>
+<td><strong>Moore Ecuador</strong></td>
+<td>Red de auditoría</td>
+<td>Oficina en Guayaquil (según buscador)</td>
+<td>No determinado (sitio devolvió 403)</td>
+<td><span class="tag tag-ok"><i class="fa-solid fa-shield-halved"></i>Baja</span></td>
+<td>inferido</td>
+</tr>
+<tr>
+<td>11</td>
+<td><strong>Census Consultores</strong></td>
+<td>Estudio jurídico y tributario</td>
+<td>Guayaquil, vía a Samborondón</td>
+<td>No: es legal y tributario</td>
+<td>Ninguna directa</td>
+<td>verificado por extracto de Legal 500</td>
+</tr>
+<tr>
+<td>12</td>
+<td><strong>Serviactuarial</strong></td>
+<td>Posible firma pequeña</td>
+<td>Ubicación no confirmada</td>
+<td>No determinado</td>
+<td>Indeterminada</td>
+<td>pista de buscador (ZoomInfo: 1 a 10 empleados); sitio bloqueado</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2 id="fichas">Fichas</h2>
+<h3 id="1-abalt-en-guayaquil-la-presencia-mas-solida">1. ABALT en Guayaquil (la presencia más sólida)</h3>
+<p>Ya está en el benchmark de Quito; aquí solo lo que cambia en la zona.</p>
+<div class="tabla"><table><thead><tr>
+<th>Aspecto</th>
+<th>Hallazgo</th>
+<th>Fuente</th>
+<th>Etiqueta</th>
+</tr>
+</thead><tbody><tr>
+<td>Oficinas</td>
+<td>Quito: Av. Naciones Unidas y Amazonas, Edif. UNIQUE, of. 22. <strong>Guayaquil: Lomas de Urdesa, Av. Lomas 1ra, Edificio Terraquil, of. 02.</strong> Contacto de Guayaquil con nombre y celular propio.</td>
+<td><a href="https://www.abaltecuador.com/" target="_blank" rel="noopener">https://www.abaltecuador.com/</a></td>
+<td>verificado</td>
+</tr>
+<tr>
+<td>Tamaño declarado</td>
+<td>«+17 años en Ecuador», «466 clientes atendidos en 2025 y 442 en curso en 2026», «23 países en la red ABALT International», «+60 profesionales en Quito y Guayaquil».</td>
+<td><a href="https://www.abaltecuador.com/" target="_blank" rel="noopener">https://www.abaltecuador.com/</a></td>
+<td>verificado que lo declaran</td>
+</tr>
+<tr>
+<td>Calificaciones</td>
+<td>Registro Nacional de Auditores Externos (SCVS) n.º 1215 y 823; calificada por la SEPS como auditor; elegible para auditar instituciones de educación superior (CES); socio de la Asociación Interamericana de Contabilidad. <strong>No vi calificación actuarial (SB o SCVS) en la sección de calificaciones.</strong></td>
+<td><a href="https://www.abaltecuador.com/" target="_blank" rel="noopener">https://www.abaltecuador.com/</a></td>
+<td>verificado lo que lista; no encontrado el registro actuarial</td>
+</tr>
+<tr>
+<td>Servicio actuarial</td>
+<td>Página propia: estudio de jubilación patronal, desahucio y otros beneficios post-empleo, informe NIC 19 o sección 28 NIIF pymes con hipótesis y sensibilidad, registro contable de provisiones e impuesto diferido, control tributario en la conciliación, soporte ante la auditoría externa. Corte al 31 de diciembre; recomienda contratar entre noviembre y diciembre. Proceso en 4 pasos. Método de la unidad de crédito proyectada.</td>
+<td><a href="https://www.abaltecuador.com/servicios/estudios-actuariales" target="_blank" rel="noopener">https://www.abaltecuador.com/servicios/estudios-actuariales</a></td>
+<td>verificado</td>
+</tr>
+<tr>
+<td>Tecnología</td>
+<td>Sitio propio (no WordPress, Wix ni Webflow en el HTML), <strong>Google Analytics 4</strong> con ID G-LPLN2GLXZE; no se ve GTM, Meta Pixel ni Clarity. Redes: LinkedIn, Facebook, X.</td>
+<td>código fuente de <a href="https://www.abaltecuador.com/" target="_blank" rel="noopener">https://www.abaltecuador.com/</a></td>
+<td>verificado</td>
+</tr>
+<tr>
+<td>Precios</td>
+<td>No publica; botón «Solicitar propuesta».</td>
+<td><a href="https://www.abaltecuador.com/servicios/estudios-actuariales" target="_blank" rel="noopener">https://www.abaltecuador.com/servicios/estudios-actuariales</a></td>
+<td>verificado</td>
+</tr>
+<tr>
+<td>Debilidades visibles</td>
+<td>Sin calculadora ni portal; el actuarial es uno de diez servicios (no es su centro); la página no nombra al actuario que firma ni su calificación.</td>
+<td>mismas páginas</td>
+<td>verificado lo visible; inferido el peso del servicio</td>
+</tr>
+<tr>
+<td><strong>Amenaza</strong></td>
+<td><strong><span class="tag tag-warn"><i class="fa-solid fa-gauge-high"></i>Media</span>.</strong> Es la única firma de las encontradas con oficina física en Guayaquil y un argumento de «un solo proveedor para auditoría, impuestos y estudio»; compite por el cliente que ya les compra la auditoría. No muestra credenciales actuariales públicas ni herramientas digitales.</td>
+<td></td>
+<td>inferido</td>
+</tr>
+</tbody></table></div>
+<h3 id="2-patco-huella-en-guayaquil-referencia-historica">2. Patco: huella en Guayaquil (referencia histórica)</h3>
+<ul>
+<li>Su página de experiencia lista como clientes al <strong>Banco de Guayaquil</strong> (estudio de reservas de jubilación patronal y desahucio, diciembre de 2012) y a la <strong>Comisión de Tránsito del Guayas</strong> (estudio matemático actuarial, febrero de 2012), y dice mantener «alrededor de 300 clientes por año». <a href="https://www.patco.com.ec/experiencia.html" target="_blank" rel="noopener">https://www.patco.com.ec/experiencia.html</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">que lo declaran; fechas de 2011 a 2013</small></li>
+<li>Sitio con «Copyright 2013», sin oficina declarada en Guayaquil. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></li>
+<li>Amenaza para Actuaria en la zona: baja; probablemente compite por referencia y precio, no por web. <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span></li>
+</ul>
+<h3 id="3-volrisk-presencia-en-guayaquil-por-eventos">3. Volrisk: presencia en Guayaquil por eventos</h3>
+<ul>
+<li>Hace «almuerzos corporativos» en Quito y Guayaquil sobre jubilación patronal y medicina prepagada; sin oficina en Guayaquil. Fuente y detalle: <code>datos/volrisk-risko.md</code>. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en ese archivo</small></li>
+</ul>
+<h3 id="4-eniif-consulting-anuncio-en-aiyellow">4. ENIIF Consulting (anuncio en AiYellow)</h3>
+<div class="tabla"><table><thead><tr>
+<th>Aspecto</th>
+<th>Hallazgo</th>
+<th>Fuente</th>
+<th>Etiqueta</th>
+</tr>
+</thead><tbody><tr>
+<td>Qué dice ser</td>
+<td>«Consultores en Estudios Actuariales. Especialistas en asesoría y consultoría de cálculos matemáticos actuariales; implementación de NIIF (plan de capacitación, conciliación del patrimonio); estudios actuariales: cálculo de jubilación patronal e indemnización por desahucio.» Palabras clave: NIC 19, sección 28, SRI, Supercias.</td>
+<td><a href="https://www.aiyellow.com/eniifconsultores/" target="_blank" rel="noopener">https://www.aiyellow.com/eniifconsultores/</a></td>
+<td>verificado que el anuncio lo dice</td>
+</tr>
+<tr>
+<td>Dirección</td>
+<td>Edificio Induauto, Av. Quito 806 y Av. 9 de Octubre, piso 4, oficina 402, Guayaquil. Teléfono 04 604 7007.</td>
+<td>mismo anuncio</td>
+<td>verificado</td>
+</tr>
+<tr>
+<td>Sitio web</td>
+<td>El anuncio enlaza a <code>grupocampos.org/index.php</code>; <strong>no respondió</strong> a mis pedidos (varios intentos) y <code>eniif.com</code> tampoco.</td>
+<td><a href="https://www.grupocampos.org/index.php" target="_blank" rel="noopener">https://www.grupocampos.org/index.php</a></td>
+<td>no encontrado un sitio activo</td>
+</tr>
+<tr>
+<td>Prueba social</td>
+<td>El anuncio muestra 4,4 estrellas con 241 calificaciones, pero las reseñas visibles están en portugués, fechadas en septiembre de 2020 y firmadas por nombres que no parecen de Ecuador. No las uso como prueba social de la zona.</td>
+<td>mismo anuncio</td>
+<td>verificado lo que muestra; inferida su poca relevancia</td>
+</tr>
+<tr>
+<td>Tamaño, años, precios, calificación SB/SCVS, tecnología, redes</td>
+<td>No encontrado.</td>
+<td></td>
+<td>no encontrado</td>
+</tr>
+<tr>
+<td><strong>Amenaza</strong></td>
+<td><strong><span class="tag tag-ok"><i class="fa-solid fa-shield-halved"></i>Baja</span> / indeterminada.</strong> No hay evidencia de operación actual; el anuncio es de un directorio y podría estar desactualizado.</td>
+<td></td>
+<td>inferido</td>
+</tr>
+</tbody></table></div>
+<h3 id="5-calculos-actuariales-del-pacifico-s-a-actupacsa">5. Cálculos Actuariales del Pacífico S.A. (Actupacsa)</h3>
+<ul>
+<li>EMIS: sede en Calle Miguel H. Alcívar 4, Guayaquil; constituida el 14 de abril de 2011; perfil actualizado el 7 de abril de 2026. <strong>El texto de EMIS la describe como dedicada al «comercio al por mayor de medicamentos»</strong>, mientras otra página de EMIS la clasifica en consultoría de gestión: la clasificación es contradictoria y no sé a qué se dedica hoy. <a href="https://www.emis.com/php/company-profile/EC/Calculos_Actuariales_del_Pacifico_SA_Actupacsa_en_4122119.html" target="_blank" rel="noopener">https://www.emis.com/php/company-profile/EC/Calculos_Actuariales_del_Pacifico_SA_Actupacsa_en_4122119.html</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">lo que dice EMIS; actividad real: no encontrado</small></li>
+<li>Un extracto de buscador de ese perfil menciona 7 empleados (2024) y una baja de ventas de 34,74 % en 2025; <strong>no pude ver esas cifras al abrir la página (están tras pago)</strong>, así que no las doy por confirmadas. [no verificado]</li>
+<li>Sin sitio web, sin redes, sin oferta. <strong>Amenaza: baja / indeterminada.</strong> El nombre indica origen actuarial, pero no hay prueba de que preste hoy estudios.</li>
+</ul>
+<h3 id="6-contadores-auditores-asesores-actuariales-coofia-s-a">6. Contadores, Auditores, Asesores Actuariales Coofia S.A.</h3>
+<ul>
+<li>EMIS: Calle Pichincha 333, Guayaquil (edificio Bolsa de Valores, piso 104 según una de las páginas); constituida el 13 de julio de 1994; actividad principal: contabilidad, impuestos, teneduría y nómina. <a href="https://www.emis.com/php/company-profile/EC/Contadores_Auditores_Asesores_Actuariales_Coofia_SA_en_4121803.html" target="_blank" rel="noopener">https://www.emis.com/php/company-profile/EC/Contadores_Auditores_Asesores_Actuariales_Coofia_SA_en_4121803.html</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></li>
+<li>Oferta actuarial, sitio, redes y tamaño: no encontrado. <strong>Amenaza: baja.</strong> <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span><small class="tag_rest">la actividad declarada es contable</small></li>
+</ul>
+<h3 id="7-auditoras-de-guayaquil-sin-servicio-actuarial-visible">7. Auditoras de Guayaquil sin servicio actuarial visible</h3>
+<ul>
+<li><strong>Jaramillo Asesores</strong> (miembro de PrimeGlobal): «firma de auditoría, impuestos y asesoría contable en Guayaquil»; oficina en Trade Building, piso 4, of. 432; socio gerente Gabriel Jaramillo Lema. Sitio WordPress con Elementor y Site Kit de Google; redes en Instagram, Facebook y LinkedIn. En la portada no aparece «actuarial» ni «jubilación». <a href="https://jaramillo.com.ec/" target="_blank" rel="noopener">https://jaramillo.com.ec/</a> · <a href="https://www.primeglobal.net/firms/jaramillo-asesores" target="_blank" rel="noopener">https://www.primeglobal.net/firms/jaramillo-asesores</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></li>
+<li><strong>Forvis Mazars Ecuador:</strong> oficinas en Quito y Guayaquil; la portada no menciona servicios actuariales. <a href="https://www.forvismazars.com/ec/es" target="_blank" rel="noopener">https://www.forvismazars.com/ec/es</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">en portada; el sitio carga con JavaScript y mi lectura fue parcial</small></li>
+<li><strong>Moore Ecuador:</strong> aparece con oficina en Guayaquil en el sitio global (<a href="https://www.moore-global.com/locations/latin-america/ecuador/moore-ecuador-guayaquil/" target="_blank" rel="noopener">https://www.moore-global.com/locations/latin-america/ecuador/moore-ecuador-guayaquil/</a>), pero mi lectura devolvió 403. Su única mención relacionada que encontré es un boletín sobre aportes al IESS. [oficina inferida por el buscador; servicios: no encontrado]</li>
+<li><strong>BDO y Grant Thornton Ecuador:</strong> BDO declara presencia en Quito y Guayaquil; ni en BDO ni en Grant Thornton aparece «actuarial» en la portada o servicios. <a href="https://www.bdo.ec/es-ec/servicios" target="_blank" rel="noopener">https://www.bdo.ec/es-ec/servicios</a> · <a href="https://www.grantthornton.ec/" target="_blank" rel="noopener">https://www.grantthornton.ec/</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">ausencia en lo leído; no equivale a ausencia de servicio</small></li>
+<li>Lectura: son quienes revisan los informes de nuestros clientes y pueden recomendar proveedor; ver «Big Four y redes» en <code>datos/logaritmo-y-otros.md</code>. <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span></li>
+</ul>
+<h3 id="8-descartadas-y-pistas-sin-confirmar">8. Descartadas y pistas sin confirmar</h3>
+<ul>
+<li><strong>Census Consultores</strong> (Guayaquil, vía a Samborondón): estudio jurídico y tributario (devoluciones de ISD e IVA, aranceles); sin servicio actuarial. <a href="https://legal500.com/firms/240074-census-consultores/c-ecuador/about" target="_blank" rel="noopener">https://legal500.com/firms/240074-census-consultores/c-ecuador/about</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">por extracto</small></li>
+<li><strong>Serviactuarial:</strong> un extracto de ZoomInfo la ubica en Ecuador con 1 a 10 empleados y enlaza a <code>egasyasociados.com</code>, que mi red bloquea; ZoomInfo devolvió «Just a moment». No sé si está en la Costa ni qué ofrece. [no verificado]</li>
+<li><strong>Andeanecuador Consultores Estratégicos:</strong> nombrada en una tesis de la PUCE junto con Actuaria y Logaritmo; no encontré su sitio ni su ciudad. <span class="tag tag-info"><i class="fa-solid fa-circle-question"></i>no encontrado</span></li>
+<li><strong>Big Four (Deloitte, EY, KPMG, PwC):</strong> no encontré página actuarial de Ecuador (las páginas actuariales que salen son de Colombia, Panamá, Perú, México, Chile). Con oficinas en Guayaquil o sin ellas, no hay evidencia de oferta local. <span class="tag tag-info"><i class="fa-solid fa-circle-question"></i>no encontrado</span></li>
+</ul>
+<hr>
+<h2 id="dato-de-mercado-de-la-zona">Dato de mercado de la zona</h2>
+<p>Con fuentes; las cifras son de empresas en general, <strong>no hay un conteo público de empresas que necesiten estudio actuarial</strong> (ver «Lo que no pude obtener»).</p>
+<div class="tabla"><table><thead><tr>
+<th>Dato</th>
+<th>Cifra</th>
+<th>Fuente</th>
+<th>Etiqueta</th>
+</tr>
+</thead><tbody><tr>
+<td>Compañías activas en Ecuador, 2025</td>
+<td>172.641 (149.165 con información financiera presentada al corte)</td>
+<td><a href="https://www.elcomercio.com/lideres/ranking-empresarial-ventas-millones-dolares/" target="_blank" rel="noopener">https://www.elcomercio.com/lideres/ranking-empresarial-ventas-millones-dolares/</a></td>
+<td>verificado</td>
+</tr>
+<tr>
+<td>Ventas 2025 de las compañías que reportaron</td>
+<td>US$ 165.890 millones; <strong>Guayas lideró con US$ 73.202 millones (≈ 44 % del total, cálculo mío)</strong></td>
+<td>misma nota</td>
+<td>verificado; el porcentaje es calculado</td>
+</tr>
+<tr>
+<td>Tamaño de las que reportaron</td>
+<td>69,21 % micro, 21,64 % pequeñas, 6,4 % medianas, 2,72 % grandes</td>
+<td>misma nota</td>
+<td>verificado</td>
+</tr>
+<tr>
+<td>Sectores con más ventas</td>
+<td>comercio, manufactura, agricultura y ganadería, transporte, minería</td>
+<td>misma nota</td>
+<td>verificado</td>
+</tr>
+<tr>
+<td>Peso del Gran Guayaquil (Guayaquil, Durán, Daule, Samborondón)</td>
+<td>más del 50 % del PIB de la Costa; cerca del 30 % del PIB nacional; <strong>32,3 % de las empresas constituidas del país</strong>; empleo formal 51,4 % (promedio nacional 43,2 %); 88 % de las transacciones de comercio exterior no petrolero (cifras de la Cámara de Comercio de Guayaquil)</td>
+<td><a href="https://www.expreso.ec/actualidad/economia/gran-guayaquil-impulsa-50-producto-interno-bruto-costa-251014.html" target="_blank" rel="noopener">https://www.expreso.ec/actualidad/economia/gran-guayaquil-impulsa-50-producto-interno-bruto-costa-251014.html</a></td>
+<td>verificado que la Cámara lo afirma</td>
+</tr>
+<tr>
+<td>Empleo por sector en la zona</td>
+<td>24 % comercio, 17 % manufactura, 9,1 % construcción, 8,85 % alojamiento y comida, 8,45 % transporte</td>
+<td>misma nota</td>
+<td>verificado</td>
+</tr>
+<tr>
+<td>Industria</td>
+<td>Guayaquil: 3.643 sociedades industriales, <strong>32 % del total nacional</strong> (registros de la Superintendencia de Compañías)</td>
+<td><a href="https://www.vistazo.com/negocios/2026-07-23-industrias-guayaquil-economia-ecuador-PD11125390" target="_blank" rel="noopener">https://www.vistazo.com/negocios/2026-07-23-industrias-guayaquil-economia-ecuador-PD11125390</a></td>
+<td>verificado</td>
+</tr>
+<tr>
+<td>Aporte de Guayaquil al PIB</td>
+<td>Entre 21 % y 23 % según fuente y año; Quito y Guayaquil se alternan el primer lugar en las cuentas cantonales del BCE</td>
+<td><a href="https://primicias.ec/economia/guayaquil-mayor-aporte-economico-pib-banco-central-ecuador-88068" target="_blank" rel="noopener">https://primicias.ec/economia/guayaquil-mayor-aporte-economico-pib-banco-central-ecuador-88068</a> · <a href="https://www.eluniverso.com/opinion/editoriales/guayaquil-y-quito-dos-economias-enlazadas-nota/" target="_blank" rel="noopener">https://www.eluniverso.com/opinion/editoriales/guayaquil-y-quito-dos-economias-enlazadas-nota/</a></td>
+<td>cifra exacta: no verificada (los extractos de búsqueda traen 21,22 %; la nota de Primicias que abrí no la contiene)</td>
+</tr>
+</tbody></table></div>
+<p><strong>Sectores que demandan estos estudios en la zona</strong> <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span><small class="tag_rest">de las cifras anteriores</small>: comercio, manufactura, acuicultura y agroexportación, logística y puerto, construcción y servicios con plantilla grande. La obligación de jubilación patronal y desahucio aplica a todo empleador del Código del Trabajo (arts. 216 y 185, citados por ABALT en <a href="https://www.abaltecuador.com/servicios/estudios-actuariales" target="_blank" rel="noopener">https://www.abaltecuador.com/servicios/estudios-actuariales</a>), así que la demanda crece con el número de empleadores formales, no solo con las grandes.</p>
+<p><strong>Lo propio de Guayaquil</strong></p>
+<ul>
+<li><strong>La Superintendencia de Compañías, Valores y Seguros tiene su matriz de atención en Guayaquil</strong> (Centro Financiero Público, 9 de Octubre 200 y Pichincha; la intendencia regional de Quito está en Roca 660 y Amazonas), y los trámites de calificación de actuarios para seguros y medicina prepagada se atienden también allí. <a href="https://www.gob.ec/scvs/tramites/calificacion-personas-naturales-juridicas-presenten-servicios-actuariales-empresas-seguros-companias-reaseguros-empresas-medicina-prepagada" target="_blank" rel="noopener">https://www.gob.ec/scvs/tramites/calificacion-personas-naturales-juridicas-presenten-servicios-actuariales-empresas-seguros-companias-reaseguros-empresas-medicina-prepagada</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">por extracto del buscador; mi descarga directa de gob.ec falló</small>. Para una firma con oficina en Guayaquil, esa cercanía con el regulador es un argumento de venta posible. <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span></li>
+<li><strong>Requisito de la calificación SCVS para firmas:</strong> documentar al menos tres años de servicios actuariales a entidades que operen en Ecuador (extracto de la misma página). La calificación de la SB para el sistema de seguridad social es otro trámite: <a href="https://www.gob.ec/sb/tramites/calificacion-actuarios" target="_blank" rel="noopener">https://www.gob.ec/sb/tramites/calificacion-actuarios</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">por extracto</small>. Ninguno de los dos publica un listado de firmas calificadas. <span class="tag tag-info"><i class="fa-solid fa-circle-question"></i>no encontrado</span></li>
+<li><strong>Reforma de la jubilación patronal:</strong> el Ministerio del Trabajo realizó la quinta mesa de diálogo el 21 de agosto de 2025 con trabajadores, empleadores y Estado de <strong>Guayaquil, Samborondón y Durán</strong>. <a href="https://www.elcomercio.com/actualidad/ministerio-del-trabajo-avanza-en-la-reforma-a-la-jubilacion-patronal-en-ecuador/" target="_blank" rel="noopener">https://www.elcomercio.com/actualidad/ministerio-del-trabajo-avanza-en-la-reforma-a-la-jubilacion-patronal-en-ecuador/</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span>. La Cámara de Comercio de Guayaquil entregó al Ministerio nueve propuestas laborales, entre ellas una revisión técnica del porcentaje del desahucio (extracto de <a href="https://kchcomunicacion.com/?p=381293" target="_blank" rel="noopener">https://kchcomunicacion.com/?p=381293</a>, no leí la página). Para una firma local, la reforma es tema de contenido y de eventos en la zona. <span class="tag tag-warn"><i class="fa-solid fa-lightbulb"></i>inferido</span></li>
+<li><strong>Servicio público alternativo en la Costa:</strong> el Ministerio del Trabajo calcula gratis la jubilación patronal de trabajadores individuales, con atención presencial en Portoviejo (Regional 4), Manta y Machala, entre otras (extracto de <a href="https://www.gob.ec/mt/tramites/requerimiento-calculo-valor-correspondiente-jubilacion-patronal-trabajadores-codigo-trabajo" target="_blank" rel="noopener">https://www.gob.ec/mt/tramites/requerimiento-calculo-valor-correspondiente-jubilacion-patronal-trabajadores-codigo-trabajo</a>; no pude abrir la página). No sustituye al estudio de empresa. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">por extracto</small></li>
+<li><strong>Caso de demanda visible:</strong> un trabajo de la ESPOL sobre la Fundación Terminal Terrestre de Guayaquil dice que no estimaba provisiones de jubilación patronal y desahucio desde 2023 y propone bases de cálculo actuarial. <a href="https://idear.espol.edu.ec/sites/default/files/posters/edicion_x/Auditor%C3%ADa%20y%20Control%20de%20Gesti%C3%B3n_Emmy%20Guill%C3%A9n-Tah%C3%ADs%20Mu%C3%B1oz_Desaf%C3%ADos%20actuariales%20Terminal%20Terrestre%20de%20Guayaquil%20%281%29.pdf" target="_blank" rel="noopener">https://idear.espol.edu.ec/sites/default/files/posters/edicion_x/Auditor%C3%ADa%20y%20Control%20de%20Gesti%C3%B3n_Emmy%20Guill%C3%A9n-Tah%C3%ADs%20Mu%C3%B1oz_Desaf%C3%ADos%20actuariales%20Terminal%20Terrestre%20de%20Guayaquil%20%281%29.pdf</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">por extracto; no leí el PDF</small>. Es un ejemplo de que hay entidades sin estudio, no una cifra de mercado.</li>
+</ul>
+<p><strong>Otros contextos locales con riesgo para vender o prestar servicio</strong> (Primicias, 2023 a 2024): inseguridad y extorsión que golpean al comercio y la industria de Guayaquil y Durán. <a href="https://primicias.ec/economia/guayaquil-mayor-aporte-economico-pib-banco-central-ecuador-88068" target="_blank" rel="noopener">https://primicias.ec/economia/guayaquil-mayor-aporte-economico-pib-banco-central-ecuador-88068</a> <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span></p>
+<hr>
+<h2 id="manta-portoviejo-machala-esmeraldas-santo-domingo">Manta, Portoviejo, Machala, Esmeraldas, Santo Domingo</h2>
+<p>En ninguna de las búsquedas por estas ciudades apareció una firma actuarial o auditora con oferta de estudios de jubilación patronal. Los resultados fueron servicios del Ministerio del Trabajo, tesis y una nota de ranking de empresas de Manabí (<a href="https://www.eldiario.ec/lamarea/las-25-principales-empresas-de-manabi-en-2024-ranking-por-ingresos-y-empleos-20250520/" target="_blank" rel="noopener">https://www.eldiario.ec/lamarea/las-25-principales-empresas-de-manabi-en-2024-ranking-por-ingresos-y-empleos-20250520/</a>, que no leí). <strong><span class="tag tag-info"><i class="fa-solid fa-circle-question"></i>no encontrado</span></strong>; no equivale a que no existan firmas pequeñas, contadores o actuarios independientes sin presencia web.</p>
+<hr>
+<h2 id="lo-que-no-pude-obtener">Lo que no pude obtener</h2>
+<ul>
+<li>Un listado oficial de firmas y actuarios calificados por la SB o la SCVS, por ciudad. Solo existen los trámites, y mi equipo no pudo abrir gob.ec directamente (usé extractos del buscador).</li>
+<li>Sitio operativo de ENIIF Consulting / Grupo Campos, de Actupacsa, de Coofia y de Serviactuarial; actividad real y tamaño de las tres primeras (EMIS lo deja tras pago).</li>
+<li>Si Moore, Forvis Mazars, BDO, Grant Thornton, Deloitte, EY, KPMG o PwC prestan estudios actuariales desde Guayaquil: no encontré evidencia, y Moore, PwC y Crowe bloquearon mi lectura.</li>
+<li>Seguidores y actividad en redes de Jaramillo y ABALT; Core Web Vitals; si ABALT carga etiquetas dentro de GTM (no se ve GTM directo).</li>
+<li>Número de aseguradoras, empresas de medicina prepagada y fondos de pensiones con sede en Guayaquil (hay listados de D&amp;B en el buscador que no abrí); número de empleadores de Guayas que ya contratan estudios actuariales.</li>
+<li>Precios de cualquier firma de la zona (ninguna los publica en lo que leí).</li>
+<li>Cualquier firma o actuario independiente de Manta, Portoviejo, Machala, Esmeraldas o Santo Domingo.</li>
+<li>Herramientas: WebFetch bloqueado y context-mode caído; usé WebSearch (cobertura limitada, solo EE. UU.) y scripts de Node con <code>fetch</code>. DuckDuckGo pidió captcha. Si alguien de Actuaria tiene acceso a Google en modo incógnito desde Guayaquil, una búsqueda de «estudio actuarial Guayaquil» y «jubilación patronal Guayaquil» completaría este barrido.</li>
+</ul>
+<h2 id="fuentes-principales">Fuentes principales</h2>
+<ul>
+<li><a href="https://www.abaltecuador.com/" target="_blank" rel="noopener">https://www.abaltecuador.com/</a> · <a href="https://www.abaltecuador.com/servicios/estudios-actuariales" target="_blank" rel="noopener">https://www.abaltecuador.com/servicios/estudios-actuariales</a></li>
+<li><a href="https://www.patco.com.ec/experiencia.html" target="_blank" rel="noopener">https://www.patco.com.ec/experiencia.html</a></li>
+<li><a href="https://www.aiyellow.com/eniifconsultores/" target="_blank" rel="noopener">https://www.aiyellow.com/eniifconsultores/</a> · <a href="https://www.aiyellow.com/search/EC/especialistas+estudios+actuariales?lang=es" target="_blank" rel="noopener">https://www.aiyellow.com/search/EC/especialistas+estudios+actuariales?lang=es</a></li>
+<li><a href="https://www.emis.com/php/company-profile/EC/Calculos_Actuariales_del_Pacifico_SA_Actupacsa_en_4122119.html" target="_blank" rel="noopener">https://www.emis.com/php/company-profile/EC/Calculos_Actuariales_del_Pacifico_SA_Actupacsa_en_4122119.html</a> · <a href="https://www.emis.com/php/company-profile/EC/Contadores_Auditores_Asesores_Actuariales_Coofia_SA_en_4121803.html" target="_blank" rel="noopener">https://www.emis.com/php/company-profile/EC/Contadores_Auditores_Asesores_Actuariales_Coofia_SA_en_4121803.html</a></li>
+<li><a href="https://jaramillo.com.ec/" target="_blank" rel="noopener">https://jaramillo.com.ec/</a> · <a href="https://www.primeglobal.net/firms/jaramillo-asesores" target="_blank" rel="noopener">https://www.primeglobal.net/firms/jaramillo-asesores</a> · <a href="https://www.forvismazars.com/ec/es" target="_blank" rel="noopener">https://www.forvismazars.com/ec/es</a> · <a href="https://www.bdo.ec/es-ec/servicios" target="_blank" rel="noopener">https://www.bdo.ec/es-ec/servicios</a> · <a href="https://www.grantthornton.ec/" target="_blank" rel="noopener">https://www.grantthornton.ec/</a></li>
+<li><a href="https://www.elcomercio.com/lideres/ranking-empresarial-ventas-millones-dolares/" target="_blank" rel="noopener">https://www.elcomercio.com/lideres/ranking-empresarial-ventas-millones-dolares/</a> · <a href="https://www.expreso.ec/actualidad/economia/gran-guayaquil-impulsa-50-producto-interno-bruto-costa-251014.html" target="_blank" rel="noopener">https://www.expreso.ec/actualidad/economia/gran-guayaquil-impulsa-50-producto-interno-bruto-costa-251014.html</a> · <a href="https://www.vistazo.com/negocios/2026-07-23-industrias-guayaquil-economia-ecuador-PD11125390" target="_blank" rel="noopener">https://www.vistazo.com/negocios/2026-07-23-industrias-guayaquil-economia-ecuador-PD11125390</a></li>
+<li><a href="https://www.elcomercio.com/actualidad/ministerio-del-trabajo-avanza-en-la-reforma-a-la-jubilacion-patronal-en-ecuador/" target="_blank" rel="noopener">https://www.elcomercio.com/actualidad/ministerio-del-trabajo-avanza-en-la-reforma-a-la-jubilacion-patronal-en-ecuador/</a></li>
+<li><a href="https://www.gob.ec/scvs/tramites/calificacion-personas-naturales-juridicas-presenten-servicios-actuariales-empresas-seguros-companias-reaseguros-empresas-medicina-prepagada" target="_blank" rel="noopener">https://www.gob.ec/scvs/tramites/calificacion-personas-naturales-juridicas-presenten-servicios-actuariales-empresas-seguros-companias-reaseguros-empresas-medicina-prepagada</a> · <a href="https://www.gob.ec/sb/tramites/calificacion-actuarios" target="_blank" rel="noopener">https://www.gob.ec/sb/tramites/calificacion-actuarios</a></li>
+</ul>
+</article></main></div>
+<footer class="foot"><span><b>Actuaria Consultores</b> · Datos de respaldo</span><span>23-dic-2026 · Sin indexar</span></footer>
+</body></html>
