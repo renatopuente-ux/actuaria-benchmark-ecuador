@@ -1,0 +1,231 @@
+{
+  "home": {
+    "status": 200,
+    "title": "Consultoría Actuarial Ecuador | Actuaria Consultores",
+    "description": null,
+    "h1": "Convertimos la incertidumbre técnica en decisiones rentables.",
+    "generator": null,
+    "webflow": true,
+    "gtm": [
+      "GTM-WVB8ND3W"
+    ],
+    "schemaTypes": [
+      "Organization",
+      "ImageObject",
+      "PostalAddress",
+      "ContactPoint",
+      "Country",
+      "Review",
+      "Person"
+    ],
+    "bytes": 163188
+  },
+  "sitemap": {
+    "total": 634,
+    "porSeccion": {
+      "en/post": 281,
+      "post": 281,
+      "calculadoras": 12,
+      "en/calculadoras": 12,
+      "equipo": 3,
+      "en/equipo": 3,
+      "en/": 1,
+      "(home)": 1,
+      "en/beneficios-laborales": 1,
+      "beneficios-laborales": 1,
+      "en/seguros-y-medicina": 1,
+      "seguros-y-medicina": 1,
+      "en/analisis-de-datos": 1,
+      "analisis-de-datos": 1,
+      "en/riesgos-y-finanzas": 1,
+      "riesgos-y-finanzas": 1,
+      "en/blog": 1,
+      "blog": 1,
+      "en/12-calculadoras-especializadas": 1,
+      "12-calculadoras-especializadas": 1,
+      "en/nosotros": 1,
+      "nosotros": 1,
+      "en/seguridad-de-la-informacion": 1,
+      "seguridad-de-la-informacion": 1,
+      "en/contacto": 1
+    }
+  },
+  "menu": [
+    {
+      "href": "/beneficios-laborales",
+      "texto": " Beneficios Laborales"
+    },
+    {
+      "href": "/seguros-y-medicina",
+      "texto": " Seguros y Salud"
+    },
+    {
+      "href": "/analisis-de-datos",
+      "texto": " Análisis de Datos"
+    },
+    {
+      "href": "/riesgos-y-finanzas",
+      "texto": " Riesgos y Finanzas"
+    },
+    {
+      "href": "/calculadoras/jubilacion-patronal",
+      "texto": " Jubilación patronal"
+    },
+    {
+      "href": "/calculadoras/despido-intempestivo",
+      "texto": " Despido intempestivo"
+    },
+    {
+      "href": "/calculadoras/desahucio",
+      "texto": " Desahucio"
+    },
+    {
+      "href": "/calculadoras/jubilacion-vejez-iess",
+      "texto": " Jubilación por vejez IESS"
+    },
+    {
+      "href": "/calculadoras/fondo-pensiones-iess",
+      "texto": " Fondo de pensiones IESS"
+    },
+    {
+      "href": "/calculadoras/aportes-iess",
+      "texto": " Aportes al IESS"
+    },
+    {
+      "href": "/calculadoras/decimo-tercer-sueldo",
+      "texto": " Décimo tercer sueldo"
+    },
+    {
+      "href": "/calculadoras/decimo-cuarto-sueldo",
+      "texto": " Décimo cuarto sueldo"
+    },
+    {
+      "href": "/calculadoras/vacaciones",
+      "texto": " Vacaciones"
+    },
+    {
+      "href": "/calculadoras/fondos-de-reserva",
+      "texto": " Fondos de reserva"
+    },
+    {
+      "href": "/calculadoras/ahorro-programado",
+      "texto": " Ahorro programado"
+    },
+    {
+      "href": "/calculadoras/impuesto-a-la-renta",
+      "texto": " Impuesto a la renta"
+    },
+    {
+      "href": "/12-calculadoras-especializadas",
+      "texto": " Todas las calculadoras"
+    },
+    {
+      "href": "/coeficientes-jp-am99",
+      "texto": " Coeficientes JP-AM99"
+    },
+    {
+      "href": "/nosotros",
+      "texto": " Nuestro equipo"
+    },
+    {
+      "href": "/nosotros#trabaja-con-nosotros",
+      "texto": " Trabaja con nosotros"
+    },
+    {
+      "href": "/blog",
+      "texto": "Blog"
+    },
+    {
+      "href": "/",
+      "texto": "ES"
+    },
+    {
+      "href": "/en",
+      "texto": "EN"
+    },
+    {
+      "href": "/contacto",
+      "texto": "Contacto "
+    },
+    {
+      "href": "/contacto",
+      "texto": "Cotizar"
+    },
+    {
+      "href": "/blog",
+      "texto": "Ver todas las noticias "
+    },
+    {
+      "href": "https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6aa18df8abae1f93dd1f54ed_certificacion-iso-9001-2015.pdf",
+      "texto": "Ver credencial"
+    },
+    {
+      "href": "https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6ac7cff3be23c6396ed1219a_certificacion-iso-iec-27001-2022.pdf",
+      "texto": "Ver credencial"
+    },
+    {
+      "href": "mailto:info@actuaria.com",
+      "texto": "info@actuaria.com"
+    },
+    {
+      "href": "tel:+59323923400",
+      "texto": "Teléfono: (+593-2) 392-3400"
+    },
+    {
+      "href": "https://api.whatsapp.com/send/?phone=593979133351&amp;text=Hola+Actuaria%2C+necesito+m%C3%A1s+informaci%C3%B3n+https%3A%2F%2Factuaria.com%2F&amp;type=phone_number&amp;app_absent=0",
+      "texto": "Whatsapp: (+593-9) 7913-3351"
+    },
+    {
+      "href": "mailto:info@actuaria.com",
+      "texto": "Correo: info@actuaria.com"
+    },
+    {
+      "href": "https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6abbe9ef7715a35b07817866_codigo-conducta-empresarial.pdf",
+      "texto": "Código de Conducta Empresarial"
+    },
+    {
+      "href": "https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6abbe9f0b559bd0f608baca7_politica-igualdad-genero.pdf",
+      "texto": "Política de Igualdad de Género"
+    },
+    {
+      "href": "https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6abbe9eff0ec45724fcbcbd6_codigo-buen-gobierno-corporativo.pdf",
+      "texto": "Código de Buen Gobierno Corporativo"
+    },
+    {
+      "href": "/seguridad-de-la-informacion",
+      "texto": "Seguridad de la Información"
+    },
+    {
+      "href": "https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6aa18df6459360730d2f79e4_politica-privacidad-proteccion-datos.pdf",
+      "texto": "Política de Privacidad y Protección de Datos Personales"
+    },
+    {
+      "href": "https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6aa18df799ec7f9fe8ef9d73_politica-prevencion-lavado-activos-antisoborno.pdf",
+      "texto": "Protección de Lavado de Activos y Antisoborno"
+    },
+    {
+      "href": "https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6aa18df7b31c8c53ca3393b3_politica-seguridad.pdf",
+      "texto": "Política de Seguridad"
+    },
+    {
+      "href": "https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6aa18df8abae1f93dd1f54ed_certificacion-iso-9001-2015.pdf",
+      "texto": "Certificación ISO 9001:2015"
+    },
+    {
+      "href": "https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6ac7cff3be23c6396ed1219a_certificacion-iso-iec-27001-2022.pdf",
+      "texto": "Certificación ISO/IEC 27001:2022"
+    },
+    {
+      "href": "tel:+59323923400",
+      "texto": " +593 2392 3400"
+    },
+    {
+      "href": "mailto:info@actuaria.com?subject=Informaci%C3%B3n",
+      "texto": " info@actuaria.com"
+    },
+    {
+      "href": "https://api.whatsapp.com/send/?phone=593979133351&amp;text=Hola+Actuaria%2C+necesito+m%C3%A1s+informaci%C3%B3n+https%3A%2F%2Factuaria.com%2F&amp;type=phone_number&amp;app_absent=0",
+      "texto": ""
+    }
+  ]
+}
