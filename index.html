@@ -158,10 +158,18 @@ tbody tr{transition:background .2s}tbody tr:hover td{background:rgba(76,100,217,
 .hlink{opacity:0;border:0;background:none;color:var(--orange);cursor:pointer;font-size:.6em;padding:4px 8px;border-radius:8px;transition:opacity .2s,background .2s,transform .2s;margin-left:2px}
 h2:hover .hlink,h3:hover .hlink,.hlink:focus-visible{opacity:1}.hlink:hover{background:rgba(223,94,45,.12);transform:scale(1.15)}
 @media(hover:none){.hlink{opacity:.35}}
-/* --- banners --- */
-.banner{position:relative;margin:0 0 22px;border-radius:18px;overflow:hidden;aspect-ratio:21/8;background:var(--navy);box-shadow:var(--neu-sm)}
-.banner img{width:100%;height:100%;object-fit:cover;display:block;cursor:zoom-in;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
-.banner:hover img{transform:scale(1.05)}
+/* --- section header with photo --- */
+.hero{position:relative;margin:0 0 24px;border-radius:18px;overflow:hidden;min-height:clamp(200px,27vw,290px);display:flex;align-items:flex-end;background:linear-gradient(120deg,#151f47 0%,#1d2c63 55%,#3061aa 120%);box-shadow:var(--neu-sm)}
+.hero_img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.hero:hover .hero_img{transform:scale(1.04)}
+.hero_veil{position:absolute;inset:0;background:linear-gradient(90deg,rgba(21,31,71,.9) 0%,rgba(21,31,71,.62) 48%,rgba(21,31,71,.08) 88%),linear-gradient(0deg,rgba(21,31,71,.55) 0%,rgba(21,31,71,0) 55%)}
+.hero_plain .hero_veil{background:radial-gradient(circle at 85% 20%,rgba(223,94,45,.28),rgba(223,94,45,0) 45%)}
+.hero_in{position:relative;z-index:1;padding:26px 32px 28px;max-width:78%}
+.hero_num{display:flex;align-items:center;gap:12px;margin:0 0 14px;font:900 11px var(--f-sub);letter-spacing:.22em;text-transform:uppercase;color:var(--orange-soft)}
+.hero_num b{display:inline-grid;place-items:center;min-width:42px;height:42px;padding:0 10px;border-radius:999px;background:var(--orange);color:#fff;font:700 18px var(--f-display);letter-spacing:0}
+.sec .hero h2{color:#fff;margin:0;font-size:clamp(22px,3.1vw,32px);text-shadow:0 2px 18px rgba(0,0,0,.35)}
+.hero .h2_ico{background:rgba(255,255,255,.16);color:var(--orange-soft);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.hero .hlink{color:var(--orange-soft)}
 /* --- slider --- */
 .slider{margin:6px 0 26px}
 .slider_head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px}
@@ -220,7 +228,7 @@ h2:hover .hlink,h3:hover .hlink,.hlink:focus-visible{opacity:1}.hlink:hover{back
 .lb button:hover{background:var(--orange);transform:scale(1.08)}
 .lb_x{top:14px;right:14px}.lb_p{left:12px;top:50%;margin-top:-23px}.lb_n{right:12px;top:50%;margin-top:-23px}
 @media(max-width:900px){.slide{flex-basis:92%}.slider_btn{display:none}.lb{padding:56px 12px 80px}.lb_cap{padding:0 12px}.lb_p,.lb_n{top:auto;bottom:14px;margin:0}.lb_p{left:12px}.lb_n{right:12px}}
-@media(max-width:640px){.banner{aspect-ratio:16/9}.secnav{grid-template-columns:1fr}.secnav a.next,.secnav a.prev{grid-column:1}.slide figcaption span{font-size:13px}}
+@media(max-width:640px){.hero_in{max-width:100%;padding:20px 18px 22px}.hero_veil{background:linear-gradient(0deg,rgba(21,31,71,.92) 0%,rgba(21,31,71,.55) 60%,rgba(21,31,71,.15) 100%)}.secnav{grid-template-columns:1fr}.secnav a.next,.secnav a.prev{grid-column:1}.slide figcaption span{font-size:13px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .rv{opacity:1;transform:none}.cover h1 span::after{transform:none}}
 </style>
 </head>
@@ -256,8 +264,7 @@ h2:hover .hlink,h3:hover .hlink,.hlink:focus-visible{opacity:1}.hlink:hover{back
 
 <section class="sec sec_resumen" id="resumen-ejecutivo">
   <div class="sheet_head"><img src="https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a70bbec17f7fc765c2ea5d9_logo-actuaria.svg" alt="Actuaria"><span>Benchmark nacional · 23-dic-2026</span></div>
-  <p class="eyebrow">Sección 01</p>
-  <h2><span class="h2_ico"><i class="fa-solid fa-chart-line"></i></span>Resumen ejecutivo</h2>
+  <header class="hero rv hero_plain"><div class="hero_veil"></div><div class="hero_in"><p class="hero_num"><b>01</b><span>Sección</span></p><h2><span class="h2_ico"><i class="fa-solid fa-chart-line"></i></span>Resumen ejecutivo</h2></div></header>
   
 <ol>
 <li><strong>El mercado visible es pequeño y casi toda la oferta sale de Quito.</strong> Hay 9 a 10 firmas con oferta explícita de estudios actuariales y otras 4 a 5 con contenido pero sin servicio visible. Solo 5 son firmas actuariales «puras»: Actuaria, Volrisk, Iceberg, Logaritmo y Risko. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">inferido</small></li>
@@ -276,8 +283,7 @@ h2:hover .hlink,h3:hover .hlink,.hlink:focus-visible{opacity:1}.hlink:hover{back
 </section>
 <section class="sec" id="mapa-de-la-competencia-nacional">
   <div class="sheet_head"><img src="https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a70bbec17f7fc765c2ea5d9_logo-actuaria.svg" alt="Actuaria"><span>Benchmark nacional · 23-dic-2026</span></div>
-  <figure class="banner rv"><img src="media/ilustraciones/mapa-800.webp" srcset="media/ilustraciones/mapa-800.webp 800w, media/ilustraciones/mapa.webp 1400w" sizes="(max-width:900px) 100vw, 910px" data-full="media/ilustraciones/mapa.webp" width="1400" height="788" loading="lazy" decoding="async" data-zoom alt="Velero blanco con detalles naranja frente a la costa ecuatoriana, con una navegante que estudia la carta náutica y un volcán nevado al fondo"></figure><p class="eyebrow">Sección 02</p>
-  <h2><span class="h2_ico"><i class="fa-solid fa-map-location-dot"></i></span>Mapa de la competencia nacional</h2>
+  <header class="hero rv"><img class="hero_img" src="media/ilustraciones/mapa-800.webp" srcset="media/ilustraciones/mapa-800.webp 800w, media/ilustraciones/mapa.webp 1400w" sizes="(max-width:900px) 100vw, 910px" width="1400" height="788" loading="lazy" decoding="async" alt="Velero blanco con detalles naranja frente a la costa ecuatoriana, con una navegante que estudia la carta náutica y un volcán nevado al fondo"><div class="hero_veil"></div><div class="hero_in"><p class="hero_num"><b>02</b><span>Sección</span></p><h2><span class="h2_ico"><i class="fa-solid fa-map-location-dot"></i></span>Mapa de la competencia nacional</h2></div></header>
   
 <div class="tabla"><table style="min-width:780px"><thead><tr>
 <th>Firma</th>
@@ -376,8 +382,7 @@ h2:hover .hlink,h3:hover .hlink,.hlink:focus-visible{opacity:1}.hlink:hover{back
 </section>
 <section class="sec" id="comparacion-lado-a-lado">
   <div class="sheet_head"><img src="https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a70bbec17f7fc765c2ea5d9_logo-actuaria.svg" alt="Actuaria"><span>Benchmark nacional · 23-dic-2026</span></div>
-  <figure class="banner rv"><img src="media/ilustraciones/regata-800.webp" srcset="media/ilustraciones/regata-800.webp 800w, media/ilustraciones/regata.webp 1400w" sizes="(max-width:900px) 100vw, 910px" data-full="media/ilustraciones/regata.webp" width="1400" height="788" loading="lazy" decoding="async" data-zoom alt="Regata de cinco veleros en mar abierto, con el velero blanco y naranja ligeramente adelante"></figure><p class="eyebrow">Sección 03</p>
-  <h2><span class="h2_ico"><i class="fa-solid fa-table-columns"></i></span>Comparación lado a lado</h2>
+  <header class="hero rv"><img class="hero_img" src="media/ilustraciones/regata-800.webp" srcset="media/ilustraciones/regata-800.webp 800w, media/ilustraciones/regata.webp 1400w" sizes="(max-width:900px) 100vw, 910px" width="1400" height="788" loading="lazy" decoding="async" alt="Regata de cinco veleros en mar abierto, con el velero blanco y naranja ligeramente adelante"><div class="hero_veil"></div><div class="hero_in"><p class="hero_num"><b>03</b><span>Sección</span></p><h2><span class="h2_ico"><i class="fa-solid fa-table-columns"></i></span>Comparación lado a lado</h2></div></header>
   <figure class="cmp_fig rv">
   <div class="compare" data-compare style="--pos:50%">
     <img class="compare_base" src="media/capturas/iceberg-calculadora.webp" width="1440" height="900" loading="lazy" decoding="async" alt="Calculadora de jubilación patronal de Iceberg">
@@ -529,8 +534,7 @@ h2:hover .hlink,h3:hover .hlink,.hlink:focus-visible{opacity:1}.hlink:hover{back
 </section>
 <section class="sec" id="cada-competidor-en-detalle">
   <div class="sheet_head"><img src="https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a70bbec17f7fc765c2ea5d9_logo-actuaria.svg" alt="Actuaria"><span>Benchmark nacional · 23-dic-2026</span></div>
-  <p class="eyebrow">Sección 04</p>
-  <h2><span class="h2_ico"><i class="fa-solid fa-building"></i></span>Cada competidor en detalle</h2>
+  <header class="hero rv hero_plain"><div class="hero_veil"></div><div class="hero_in"><p class="hero_num"><b>04</b><span>Sección</span></p><h2><span class="h2_ico"><i class="fa-solid fa-building"></i></span>Cada competidor en detalle</h2></div></header>
   <div class="slider rv" data-slider id="capturas-competencia" aria-roledescription="carrusel" aria-label="Así se ven hoy · capturas del 23-dic-2026">
   <div class="slider_head"><span class="slider_title"><i class="fa-solid fa-images"></i>Así se ven hoy · capturas del 23-dic-2026</span><span class="slider_count" aria-live="polite">1 / 8</span></div>
   <div class="slider_wrap">
@@ -605,8 +609,7 @@ h2:hover .hlink,h3:hover .hlink,.hlink:focus-visible{opacity:1}.hlink:hover{back
 </section>
 <section class="sec" id="competencia-por-zona">
   <div class="sheet_head"><img src="https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a70bbec17f7fc765c2ea5d9_logo-actuaria.svg" alt="Actuaria"><span>Benchmark nacional · 23-dic-2026</span></div>
-  <figure class="banner rv"><img src="media/ilustraciones/sierra-800.webp" srcset="media/ilustraciones/sierra-800.webp 800w, media/ilustraciones/sierra.webp 1400w" sizes="(max-width:900px) 100vw, 910px" data-full="media/ilustraciones/sierra.webp" width="1400" height="788" loading="lazy" decoding="async" data-zoom alt="Velero blanco y naranja en una laguna andina, con un volcán nevado y un pueblo al fondo: terreno abierto"></figure><p class="eyebrow">Sección 05</p>
-  <h2><span class="h2_ico"><i class="fa-solid fa-building"></i></span>Competencia por zona</h2>
+  <header class="hero rv"><img class="hero_img" src="media/ilustraciones/sierra-800.webp" srcset="media/ilustraciones/sierra-800.webp 800w, media/ilustraciones/sierra.webp 1400w" sizes="(max-width:900px) 100vw, 910px" width="1400" height="788" loading="lazy" decoding="async" alt="Velero blanco y naranja en una laguna andina, con un volcán nevado y un pueblo al fondo: terreno abierto"><div class="hero_veil"></div><div class="hero_in"><p class="hero_num"><b>05</b><span>Sección</span></p><h2><span class="h2_ico"><i class="fa-solid fa-building"></i></span>Competencia por zona</h2></div></header>
   
 <div class="tabla"><table style="min-width:630px"><thead><tr>
 <th>Zona</th>
@@ -657,8 +660,7 @@ h2:hover .hlink,h3:hover .hlink,.hlink:focus-visible{opacity:1}.hlink:hover{back
 </section>
 <section class="sec" id="tamano-del-mercado-nacional">
   <div class="sheet_head"><img src="https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a70bbec17f7fc765c2ea5d9_logo-actuaria.svg" alt="Actuaria"><span>Benchmark nacional · 23-dic-2026</span></div>
-  <p class="eyebrow">Sección 06</p>
-  <h2><span class="h2_ico"><i class="fa-solid fa-magnifying-glass-chart"></i></span>Tamaño del mercado nacional</h2>
+  <header class="hero rv hero_plain"><div class="hero_veil"></div><div class="hero_in"><p class="hero_num"><b>06</b><span>Sección</span></p><h2><span class="h2_ico"><i class="fa-solid fa-magnifying-glass-chart"></i></span>Tamaño del mercado nacional</h2></div></header>
   
 <h3 id="6-1-universo-de-empresas">6.1 Universo de empresas</h3>
 <div class="tabla"><table style="min-width:600px"><thead><tr>
@@ -845,8 +847,7 @@ h2:hover .hlink,h3:hover .hlink,.hlink:focus-visible{opacity:1}.hlink:hover{back
 </section>
 <section class="sec" id="sustitutos-y-presion-desde-abajo">
   <div class="sheet_head"><img src="https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a70bbec17f7fc765c2ea5d9_logo-actuaria.svg" alt="Actuaria"><span>Benchmark nacional · 23-dic-2026</span></div>
-  <figure class="banner rv"><img src="media/ilustraciones/red-800.webp" srcset="media/ilustraciones/red-800.webp 800w, media/ilustraciones/red.webp 1400w" sizes="(max-width:900px) 100vw, 910px" data-full="media/ilustraciones/red.webp" width="1400" height="788" loading="lazy" decoding="async" data-zoom alt="Marinero lanzando una red de pesca que captura pequeñas luces naranjas sobre el mar, como contactos que llegan"></figure><p class="eyebrow">Sección 07</p>
-  <h2><span class="h2_ico"><i class="fa-solid fa-shuffle"></i></span>Sustitutos y presión desde abajo</h2>
+  <header class="hero rv"><img class="hero_img" src="media/ilustraciones/red-800.webp" srcset="media/ilustraciones/red-800.webp 800w, media/ilustraciones/red.webp 1400w" sizes="(max-width:900px) 100vw, 910px" width="1400" height="788" loading="lazy" decoding="async" alt="Marinero lanzando una red de pesca que captura pequeñas luces naranjas sobre el mar, como contactos que llegan"><div class="hero_veil"></div><div class="hero_in"><p class="hero_num"><b>07</b><span>Sección</span></p><h2><span class="h2_ico"><i class="fa-solid fa-shuffle"></i></span>Sustitutos y presión desde abajo</h2></div></header>
   
 <div class="tabla"><table style="min-width:600px"><thead><tr>
 <th>Sustituto</th>
@@ -895,8 +896,7 @@ h2:hover .hlink,h3:hover .hlink,.hlink:focus-visible{opacity:1}.hlink:hover{back
 </section>
 <section class="sec" id="busqueda-y-contexto-regulatorio">
   <div class="sheet_head"><img src="https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a70bbec17f7fc765c2ea5d9_logo-actuaria.svg" alt="Actuaria"><span>Benchmark nacional · 23-dic-2026</span></div>
-  <p class="eyebrow">Sección 08</p>
-  <h2><span class="h2_ico"><i class="fa-solid fa-magnifying-glass-chart"></i></span>Búsqueda y contexto regulatorio</h2>
+  <header class="hero rv hero_plain"><div class="hero_veil"></div><div class="hero_in"><p class="hero_num"><b>08</b><span>Sección</span></p><h2><span class="h2_ico"><i class="fa-solid fa-magnifying-glass-chart"></i></span>Búsqueda y contexto regulatorio</h2></div></header>
   
 <p><strong>Búsqueda.</strong> Las consultas genéricas («estudio actuarial jubilación patronal Ecuador», «estudio actuarial Quito», «actuarios Ecuador») las ocupan el IESS, la prensa y los repositorios universitarios. Las consultas con nombre de ciudad <strong>no discriminan</strong>: para Cuenca, Ambato, Manta, Machala y Loja devuelven lo mismo que para el país, y cuando salen firmas son siempre las mismas, sin nada que las vincule con la ciudad. Las firmas compiten en consultas transaccionales («calculadora jubilación patronal», «consultora actuarial», «cuánto cuesta»): ahí <strong>Logaritmo es primera en precio</strong>, Actuaria primera en calculadoras con exclusión de dominios académicos, Volrisk domina «consultora actuarial» y Iceberg «cotización Quito». El dominio antiguo <code>actuaria.com.ec</code> sigue indexado en «mejor empresa» y su ruta <code>/es/conocenos/</code> responde 404: conviene confirmar que redirija con 301. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">con la API de búsqueda; <strong>no</strong> es el ranking real de Google</small></p>
 <p><strong>Regulación y demanda.</strong></p>
@@ -913,8 +913,7 @@ h2:hover .hlink,h3:hover .hlink,.hlink:focus-visible{opacity:1}.hlink:hover{back
 </section>
 <section class="sec" id="foda-de-actuaria-frente-a-este-mercado">
   <div class="sheet_head"><img src="https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a70bbec17f7fc765c2ea5d9_logo-actuaria.svg" alt="Actuaria"><span>Benchmark nacional · 23-dic-2026</span></div>
-  <p class="eyebrow">Sección 09</p>
-  <h2><span class="h2_ico"><i class="fa-solid fa-bullseye"></i></span>FODA de Actuaria frente a este mercado</h2>
+  <header class="hero rv hero_plain"><div class="hero_veil"></div><div class="hero_in"><p class="hero_num"><b>09</b><span>Sección</span></p><h2><span class="h2_ico"><i class="fa-solid fa-bullseye"></i></span>FODA de Actuaria frente a este mercado</h2></div></header>
   <div class="slider rv" data-slider id="capturas-actuaria" aria-roledescription="carrusel" aria-label="Lo nuestro · capturas del 23-dic-2026">
   <div class="slider_head"><span class="slider_title"><i class="fa-solid fa-images"></i>Lo nuestro · capturas del 23-dic-2026</span><span class="slider_count" aria-live="polite">1 / 3</span></div>
   <div class="slider_wrap">
@@ -979,8 +978,7 @@ h2:hover .hlink,h3:hover .hlink,.hlink:focus-visible{opacity:1}.hlink:hover{back
 </section>
 <section class="sec" id="que-copiar-que-vigilar-que-evitar">
   <div class="sheet_head"><img src="https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a70bbec17f7fc765c2ea5d9_logo-actuaria.svg" alt="Actuaria"><span>Benchmark nacional · 23-dic-2026</span></div>
-  <figure class="banner rv"><img src="media/ilustraciones/precio-800.webp" srcset="media/ilustraciones/precio-800.webp 800w, media/ilustraciones/precio.webp 1400w" sizes="(max-width:900px) 100vw, 910px" data-full="media/ilustraciones/precio.webp" width="1400" height="788" loading="lazy" decoding="async" data-zoom alt="Mujer colgando una etiqueta de precio en blanco del cabo de un velero amarrado en un muelle de madera"></figure><p class="eyebrow">Sección 10</p>
-  <h2><span class="h2_ico"><i class="fa-solid fa-lightbulb"></i></span>Qué copiar, qué vigilar, qué evitar</h2>
+  <header class="hero rv"><img class="hero_img" src="media/ilustraciones/precio-800.webp" srcset="media/ilustraciones/precio-800.webp 800w, media/ilustraciones/precio.webp 1400w" sizes="(max-width:900px) 100vw, 910px" width="1400" height="788" loading="lazy" decoding="async" alt="Mujer colgando una etiqueta de precio en blanco del cabo de un velero amarrado en un muelle de madera"><div class="hero_veil"></div><div class="hero_in"><p class="hero_num"><b>10</b><span>Sección</span></p><h2><span class="h2_ico"><i class="fa-solid fa-lightbulb"></i></span>Qué copiar, qué vigilar, qué evitar</h2></div></header>
   
 <h3 id="copiar-con-mejora">Copiar (con mejora)</h3>
 <ol>
@@ -1021,8 +1019,7 @@ h2:hover .hlink,h3:hover .hlink,.hlink:focus-visible{opacity:1}.hlink:hover{back
 </section>
 <section class="sec" id="lo-que-no-pude-obtener-y-como-cerrarlo">
   <div class="sheet_head"><img src="https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a70bbec17f7fc765c2ea5d9_logo-actuaria.svg" alt="Actuaria"><span>Benchmark nacional · 23-dic-2026</span></div>
-  <p class="eyebrow">Sección 11</p>
-  <h2><span class="h2_ico"><i class="fa-solid fa-circle-question"></i></span>Lo que no pude obtener (y cómo cerrarlo)</h2>
+  <header class="hero rv hero_plain"><div class="hero_veil"></div><div class="hero_in"><p class="hero_num"><b>11</b><span>Sección</span></p><h2><span class="h2_ico"><i class="fa-solid fa-circle-question"></i></span>Lo que no pude obtener (y cómo cerrarlo)</h2></div></header>
   
 <div class="tabla"><table style="min-width:600px"><thead><tr>
 <th>Pendiente</th>
@@ -1085,8 +1082,7 @@ h2:hover .hlink,h3:hover .hlink,.hlink:focus-visible{opacity:1}.hlink:hover{back
 </section>
 <section class="sec" id="metodo-y-limites">
   <div class="sheet_head"><img src="https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a70bbec17f7fc765c2ea5d9_logo-actuaria.svg" alt="Actuaria"><span>Benchmark nacional · 23-dic-2026</span></div>
-  <p class="eyebrow">Sección 12</p>
-  <h2><span class="h2_ico"><i class="fa-solid fa-flask"></i></span>Método y límites</h2>
+  <header class="hero rv hero_plain"><div class="hero_veil"></div><div class="hero_in"><p class="hero_num"><b>12</b><span>Sección</span></p><h2><span class="h2_ico"><i class="fa-solid fa-flask"></i></span>Método y límites</h2></div></header>
   
 <ul>
 <li><strong>Fuentes:</strong> sitios públicos de cada firma (HTML, sitemaps, robots, metadatos), directorios corporativos (EMIS, AiYellow, ConnectAmericas), normas y estadísticas oficiales (INEC, SCVS, Superintendencia de Bancos, SEPS), prensa y una API de búsqueda web. Cuatro agentes de investigación cubrieron Guayaquil y la Costa, la Sierra y el Austro, los jugadores nacionales y regionales, y la búsqueda y la demanda por ciudad, además de los cuatro del informe de Quito. Yo leí sus resultados y verifiqué en vivo la línea base de Actuaria y los enlaces citados.</li>
