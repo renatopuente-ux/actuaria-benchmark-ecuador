@@ -160,8 +160,8 @@ h2:hover .hlink,h3:hover .hlink,.hlink:focus-visible{opacity:1}.hlink:hover{back
 @media(hover:none){.hlink{opacity:.35}}
 /* --- section header with photo --- */
 .hero{position:relative;margin:0 0 24px;border-radius:18px;overflow:hidden;min-height:clamp(200px,27vw,290px);display:flex;align-items:flex-end;background:linear-gradient(120deg,#151f47 0%,#1d2c63 55%,#3061aa 120%);box-shadow:var(--neu-sm)}
-.hero_img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
-.hero:hover .hero_img{transform:scale(1.04)}
+.hero_img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transform:scale(var(--z,1));transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.hero:hover .hero_img{transform:scale(calc(var(--z,1)*1.04))}
 .hero_veil{position:absolute;inset:0;background:linear-gradient(90deg,rgba(21,31,71,.9) 0%,rgba(21,31,71,.62) 48%,rgba(21,31,71,.08) 88%),linear-gradient(0deg,rgba(21,31,71,.55) 0%,rgba(21,31,71,0) 55%)}
 .hero_plain .hero_veil{background:radial-gradient(circle at 85% 20%,rgba(223,94,45,.28),rgba(223,94,45,0) 45%)}
 .hero_in{position:relative;z-index:1;padding:26px 32px 28px;max-width:78%}
@@ -264,7 +264,7 @@ h2:hover .hlink,h3:hover .hlink,.hlink:focus-visible{opacity:1}.hlink:hover{back
 
 <section class="sec sec_resumen" id="resumen-ejecutivo">
   <div class="sheet_head"><img src="https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a70bbec17f7fc765c2ea5d9_logo-actuaria.svg" alt="Actuaria"><span>Benchmark nacional · 23-dic-2026</span></div>
-  <header class="hero rv hero_plain"><div class="hero_veil"></div><div class="hero_in"><p class="hero_num"><b>01</b><span>Sección</span></p><h2><span class="h2_ico"><i class="fa-solid fa-chart-line"></i></span>Resumen ejecutivo</h2></div></header>
+  <header class="hero rv"><img class="hero_img" style="object-position:72% 20%;transform-origin:72% 20%;--z:1.25" src="media/ilustraciones/sierra-800.webp" srcset="media/ilustraciones/sierra-800.webp 800w, media/ilustraciones/sierra.webp 1400w" sizes="(max-width:900px) 100vw, 910px" width="1400" height="788" loading="lazy" decoding="async" alt=""><div class="hero_veil"></div><div class="hero_in"><p class="hero_num"><b>01</b><span>Sección</span></p><h2><span class="h2_ico"><i class="fa-solid fa-chart-line"></i></span>Resumen ejecutivo</h2></div></header>
   
 <ol>
 <li><strong>El mercado visible es pequeño y casi toda la oferta sale de Quito.</strong> Hay 9 a 10 firmas con oferta explícita de estudios actuariales y otras 4 a 5 con contenido pero sin servicio visible. Solo 5 son firmas actuariales «puras»: Actuaria, Volrisk, Iceberg, Logaritmo y Risko. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">inferido</small></li>
@@ -534,7 +534,7 @@ h2:hover .hlink,h3:hover .hlink,.hlink:focus-visible{opacity:1}.hlink:hover{back
 </section>
 <section class="sec" id="cada-competidor-en-detalle">
   <div class="sheet_head"><img src="https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a70bbec17f7fc765c2ea5d9_logo-actuaria.svg" alt="Actuaria"><span>Benchmark nacional · 23-dic-2026</span></div>
-  <header class="hero rv hero_plain"><div class="hero_veil"></div><div class="hero_in"><p class="hero_num"><b>04</b><span>Sección</span></p><h2><span class="h2_ico"><i class="fa-solid fa-building"></i></span>Cada competidor en detalle</h2></div></header>
+  <header class="hero rv"><img class="hero_img" style="object-position:100% 55%;transform-origin:100% 55%;--z:1.5" src="media/ilustraciones/regata-800.webp" srcset="media/ilustraciones/regata-800.webp 800w, media/ilustraciones/regata.webp 1400w" sizes="(max-width:900px) 100vw, 910px" width="1400" height="788" loading="lazy" decoding="async" alt=""><div class="hero_veil"></div><div class="hero_in"><p class="hero_num"><b>04</b><span>Sección</span></p><h2><span class="h2_ico"><i class="fa-solid fa-building"></i></span>Cada competidor en detalle</h2></div></header>
   <div class="slider rv" data-slider id="capturas-competencia" aria-roledescription="carrusel" aria-label="Así se ven hoy · capturas del 23-dic-2026">
   <div class="slider_head"><span class="slider_title"><i class="fa-solid fa-images"></i>Así se ven hoy · capturas del 23-dic-2026</span><span class="slider_count" aria-live="polite">1 / 8</span></div>
   <div class="slider_wrap">
@@ -660,7 +660,7 @@ h2:hover .hlink,h3:hover .hlink,.hlink:focus-visible{opacity:1}.hlink:hover{back
 </section>
 <section class="sec" id="tamano-del-mercado-nacional">
   <div class="sheet_head"><img src="https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a70bbec17f7fc765c2ea5d9_logo-actuaria.svg" alt="Actuaria"><span>Benchmark nacional · 23-dic-2026</span></div>
-  <header class="hero rv hero_plain"><div class="hero_veil"></div><div class="hero_in"><p class="hero_num"><b>06</b><span>Sección</span></p><h2><span class="h2_ico"><i class="fa-solid fa-magnifying-glass-chart"></i></span>Tamaño del mercado nacional</h2></div></header>
+  <header class="hero rv"><img class="hero_img" style="object-position:100% 25%;transform-origin:100% 25%;--z:1.4" src="media/ilustraciones/mapa-800.webp" srcset="media/ilustraciones/mapa-800.webp 800w, media/ilustraciones/mapa.webp 1400w" sizes="(max-width:900px) 100vw, 910px" width="1400" height="788" loading="lazy" decoding="async" alt=""><div class="hero_veil"></div><div class="hero_in"><p class="hero_num"><b>06</b><span>Sección</span></p><h2><span class="h2_ico"><i class="fa-solid fa-magnifying-glass-chart"></i></span>Tamaño del mercado nacional</h2></div></header>
   
 <h3 id="6-1-universo-de-empresas">6.1 Universo de empresas</h3>
 <div class="tabla"><table style="min-width:600px"><thead><tr>
@@ -896,7 +896,7 @@ h2:hover .hlink,h3:hover .hlink,.hlink:focus-visible{opacity:1}.hlink:hover{back
 </section>
 <section class="sec" id="busqueda-y-contexto-regulatorio">
   <div class="sheet_head"><img src="https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a70bbec17f7fc765c2ea5d9_logo-actuaria.svg" alt="Actuaria"><span>Benchmark nacional · 23-dic-2026</span></div>
-  <header class="hero rv hero_plain"><div class="hero_veil"></div><div class="hero_in"><p class="hero_num"><b>08</b><span>Sección</span></p><h2><span class="h2_ico"><i class="fa-solid fa-magnifying-glass-chart"></i></span>Búsqueda y contexto regulatorio</h2></div></header>
+  <header class="hero rv"><img class="hero_img" style="object-position:50% 28%;transform-origin:50% 28%;--z:1.2" src="media/ilustraciones/red-800.webp" srcset="media/ilustraciones/red-800.webp 800w, media/ilustraciones/red.webp 1400w" sizes="(max-width:900px) 100vw, 910px" width="1400" height="788" loading="lazy" decoding="async" alt=""><div class="hero_veil"></div><div class="hero_in"><p class="hero_num"><b>08</b><span>Sección</span></p><h2><span class="h2_ico"><i class="fa-solid fa-magnifying-glass-chart"></i></span>Búsqueda y contexto regulatorio</h2></div></header>
   
 <p><strong>Búsqueda.</strong> Las consultas genéricas («estudio actuarial jubilación patronal Ecuador», «estudio actuarial Quito», «actuarios Ecuador») las ocupan el IESS, la prensa y los repositorios universitarios. Las consultas con nombre de ciudad <strong>no discriminan</strong>: para Cuenca, Ambato, Manta, Machala y Loja devuelven lo mismo que para el país, y cuando salen firmas son siempre las mismas, sin nada que las vincule con la ciudad. Las firmas compiten en consultas transaccionales («calculadora jubilación patronal», «consultora actuarial», «cuánto cuesta»): ahí <strong>Logaritmo es primera en precio</strong>, Actuaria primera en calculadoras con exclusión de dominios académicos, Volrisk domina «consultora actuarial» y Iceberg «cotización Quito». El dominio antiguo <code>actuaria.com.ec</code> sigue indexado en «mejor empresa» y su ruta <code>/es/conocenos/</code> responde 404: conviene confirmar que redirija con 301. <span class="tag tag-ok"><i class="fa-solid fa-circle-check"></i>verificado</span><small class="tag_rest">con la API de búsqueda; <strong>no</strong> es el ranking real de Google</small></p>
 <p><strong>Regulación y demanda.</strong></p>
@@ -913,7 +913,7 @@ h2:hover .hlink,h3:hover .hlink,.hlink:focus-visible{opacity:1}.hlink:hover{back
 </section>
 <section class="sec" id="foda-de-actuaria-frente-a-este-mercado">
   <div class="sheet_head"><img src="https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a70bbec17f7fc765c2ea5d9_logo-actuaria.svg" alt="Actuaria"><span>Benchmark nacional · 23-dic-2026</span></div>
-  <header class="hero rv hero_plain"><div class="hero_veil"></div><div class="hero_in"><p class="hero_num"><b>09</b><span>Sección</span></p><h2><span class="h2_ico"><i class="fa-solid fa-bullseye"></i></span>FODA de Actuaria frente a este mercado</h2></div></header>
+  <header class="hero rv"><img class="hero_img" style="object-position:20% 0%;transform-origin:20% 0%;--z:1.3" src="media/ilustraciones/regata-800.webp" srcset="media/ilustraciones/regata-800.webp 800w, media/ilustraciones/regata.webp 1400w" sizes="(max-width:900px) 100vw, 910px" width="1400" height="788" loading="lazy" decoding="async" alt=""><div class="hero_veil"></div><div class="hero_in"><p class="hero_num"><b>09</b><span>Sección</span></p><h2><span class="h2_ico"><i class="fa-solid fa-bullseye"></i></span>FODA de Actuaria frente a este mercado</h2></div></header>
   <div class="slider rv" data-slider id="capturas-actuaria" aria-roledescription="carrusel" aria-label="Lo nuestro · capturas del 23-dic-2026">
   <div class="slider_head"><span class="slider_title"><i class="fa-solid fa-images"></i>Lo nuestro · capturas del 23-dic-2026</span><span class="slider_count" aria-live="polite">1 / 3</span></div>
   <div class="slider_wrap">
@@ -1019,7 +1019,7 @@ h2:hover .hlink,h3:hover .hlink,.hlink:focus-visible{opacity:1}.hlink:hover{back
 </section>
 <section class="sec" id="lo-que-no-pude-obtener-y-como-cerrarlo">
   <div class="sheet_head"><img src="https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a70bbec17f7fc765c2ea5d9_logo-actuaria.svg" alt="Actuaria"><span>Benchmark nacional · 23-dic-2026</span></div>
-  <header class="hero rv hero_plain"><div class="hero_veil"></div><div class="hero_in"><p class="hero_num"><b>11</b><span>Sección</span></p><h2><span class="h2_ico"><i class="fa-solid fa-circle-question"></i></span>Lo que no pude obtener (y cómo cerrarlo)</h2></div></header>
+  <header class="hero rv"><img class="hero_img" style="object-position:0% 38%;transform-origin:0% 38%;--z:1.5" src="media/ilustraciones/sierra-800.webp" srcset="media/ilustraciones/sierra-800.webp 800w, media/ilustraciones/sierra.webp 1400w" sizes="(max-width:900px) 100vw, 910px" width="1400" height="788" loading="lazy" decoding="async" alt=""><div class="hero_veil"></div><div class="hero_in"><p class="hero_num"><b>11</b><span>Sección</span></p><h2><span class="h2_ico"><i class="fa-solid fa-circle-question"></i></span>Lo que no pude obtener (y cómo cerrarlo)</h2></div></header>
   
 <div class="tabla"><table style="min-width:600px"><thead><tr>
 <th>Pendiente</th>
@@ -1082,7 +1082,7 @@ h2:hover .hlink,h3:hover .hlink,.hlink:focus-visible{opacity:1}.hlink:hover{back
 </section>
 <section class="sec" id="metodo-y-limites">
   <div class="sheet_head"><img src="https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a70bbec17f7fc765c2ea5d9_logo-actuaria.svg" alt="Actuaria"><span>Benchmark nacional · 23-dic-2026</span></div>
-  <header class="hero rv hero_plain"><div class="hero_veil"></div><div class="hero_in"><p class="hero_num"><b>12</b><span>Sección</span></p><h2><span class="h2_ico"><i class="fa-solid fa-flask"></i></span>Método y límites</h2></div></header>
+  <header class="hero rv"><img class="hero_img" style="object-position:40% 72%;transform-origin:40% 72%;--z:1.8" src="media/ilustraciones/precio-800.webp" srcset="media/ilustraciones/precio-800.webp 800w, media/ilustraciones/precio.webp 1400w" sizes="(max-width:900px) 100vw, 910px" width="1400" height="788" loading="lazy" decoding="async" alt=""><div class="hero_veil"></div><div class="hero_in"><p class="hero_num"><b>12</b><span>Sección</span></p><h2><span class="h2_ico"><i class="fa-solid fa-flask"></i></span>Método y límites</h2></div></header>
   
 <ul>
 <li><strong>Fuentes:</strong> sitios públicos de cada firma (HTML, sitemaps, robots, metadatos), directorios corporativos (EMIS, AiYellow, ConnectAmericas), normas y estadísticas oficiales (INEC, SCVS, Superintendencia de Bancos, SEPS), prensa y una API de búsqueda web. Cuatro agentes de investigación cubrieron Guayaquil y la Costa, la Sierra y el Austro, los jugadores nacionales y regionales, y la búsqueda y la demanda por ciudad, además de los cuatro del informe de Quito. Yo leí sus resultados y verifiqué en vivo la línea base de Actuaria y los enlaces citados.</li>
