@@ -160,8 +160,8 @@ h2:hover .hlink,h3:hover .hlink,.hlink:focus-visible{opacity:1}.hlink:hover{back
 @media(hover:none){.hlink{opacity:.35}}
 /* --- section header with photo --- */
 .hero{position:relative;margin:0 0 24px;border-radius:18px;overflow:hidden;min-height:clamp(200px,27vw,290px);display:flex;align-items:flex-end;background:linear-gradient(120deg,#151f47 0%,#1d2c63 55%,#3061aa 120%);box-shadow:var(--neu-sm)}
-.hero_img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
-.hero:hover .hero_img{transform:scale(1.04)}
+.hero_img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transform:scale(var(--z,1));transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.hero:hover .hero_img{transform:scale(calc(var(--z,1)*1.04))}
 .hero_veil{position:absolute;inset:0;background:linear-gradient(90deg,rgba(21,31,71,.9) 0%,rgba(21,31,71,.62) 48%,rgba(21,31,71,.08) 88%),linear-gradient(0deg,rgba(21,31,71,.55) 0%,rgba(21,31,71,0) 55%)}
 .hero_plain .hero_veil{background:radial-gradient(circle at 85% 20%,rgba(223,94,45,.28),rgba(223,94,45,0) 45%)}
 .hero_in{position:relative;z-index:1;padding:26px 32px 28px;max-width:78%}
